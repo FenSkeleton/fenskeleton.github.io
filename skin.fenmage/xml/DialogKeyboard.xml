@@ -15,7 +15,7 @@
 				<bottom>0</bottom>
 				<width>100%</width>
 				<height>300%</height>
-				<texture flipy="true">frame/osdfade.png</texture>
+				<texture colordiffuse="dialog_tint">colors/white.png</texture>
 			</control>
 			<control type="image">
 				<left>-35</left>
@@ -444,7 +444,7 @@
 						<height>120</height>
 						<onup>160</onup>
 						<ondown>100</ondown>
-						<texturefocus colordiffuse="button_focus">buttons/roundbutton-fo.png</texturefocus>
+						<texturefocus border="3">skeleton-focus.png</texturefocus>
 						<texturenofocus />
 						<textureradioonfocus colordiffuse="focused_text">icons/keyboard/letters.png</textureradioonfocus>
 						<textureradioonnofocus colordiffuse="unfocused_text">icons/keyboard/letters.png</textureradioonnofocus>
@@ -460,7 +460,7 @@
 						<height>120</height>
 						<onup>161</onup>
 						<ondown>101</ondown>
-						<texturefocus colordiffuse="button_focus">buttons/roundbutton-fo.png</texturefocus>
+						<texturefocus border="3">skeleton-focus.png</texturefocus>
 						<texturenofocus />
 						<textureradioonfocus colordiffuse="focused_text">icons/keyboard/capslock.png</textureradioonfocus>
 						<textureradioonnofocus colordiffuse="accent_color">icons/keyboard/capslock.png</textureradioonnofocus>
@@ -477,7 +477,7 @@
 						<height>120</height>
 						<onup>162</onup>
 						<ondown>102</ondown>
-						<texturefocus colordiffuse="button_focus">buttons/roundbutton-fo.png</texturefocus>
+						<texturefocus border="3">skeleton-focus.png</texturefocus>
 						<texturenofocus />
 						<textureradioonfocus colordiffuse="focused_text">icons/keyboard/shift.png</textureradioonfocus>
 						<textureradioonnofocus colordiffuse="accent_color">icons/keyboard/shift.png</textureradioonnofocus>
@@ -509,7 +509,7 @@
 						<height>120</height>
 						<ondown>107</ondown>
 						<onup>167</onup>
-						<texturefocus colordiffuse="button_focus">buttons/roundbutton-fo.png</texturefocus>
+						<texturefocus border="3">skeleton-focus.png</texturefocus>
 						<texturenofocus />
 						<textureradioonfocus colordiffuse="focused_text">icons/keyboard/arrowleft.png</textureradioonfocus>
 						<textureradioonnofocus colordiffuse="unfocused_text">icons/keyboard/arrowleft.png</textureradioonnofocus>
@@ -525,7 +525,7 @@
 						<height>120</height>
 						<ondown>108</ondown>
 						<onup>168</onup>
-						<texturefocus colordiffuse="button_focus">buttons/roundbutton-fo.png</texturefocus>
+						<texturefocus border="3">skeleton-focus.png</texturefocus>
 						<texturenofocus />
 						<textureradioonfocus colordiffuse="focused_text">icons/keyboard/arrowright.png</textureradioonfocus>
 						<textureradioonnofocus colordiffuse="unfocused_text">icons/keyboard/arrowright.png</textureradioonnofocus>
@@ -541,7 +541,7 @@
 						<height>120</height>
 						<onup>169</onup>
 						<ondown>109</ondown>
-						<texturefocus colordiffuse="button_focus">buttons/roundbutton-fo.png</texturefocus>
+						<texturefocus border="3">skeleton-focus.png</texturefocus>
 						<texturenofocus />
 						<textureradioonfocus colordiffuse="focused_text">icons/keyboard/backspace.png</textureradioonfocus>
 						<textureradioonnofocus colordiffuse="unfocused_text">icons/keyboard/backspace.png</textureradioonnofocus>
@@ -636,7 +636,7 @@
 							<left>10</left>
 							<width>480</width>
 							<height>60</height>
-							<texture diffuse="masks/focus.png" colordiffuse="button_focus">colors/grey.png</texture>
+							<texture border="3">skeleton-focus.png</texture>
 							<include>Animation_FocusTextureFade</include>
 						</control>
 						<control type="label">

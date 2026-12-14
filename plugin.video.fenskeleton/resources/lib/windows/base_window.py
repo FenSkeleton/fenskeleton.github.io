@@ -424,7 +424,7 @@ class ExtrasUtils:
 				            <width min="30" max="1160">auto</width>
 				            <height>20</height>
 				            <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-				            <textcolor>FFCCCCCC</textcolor>
+				            <textcolor>FFFFFFFF</textcolor>
 				            <label>{heading_label}</label>
 				            <visible>!Control.HasFocus({container_no})</visible>
 				        </control>
@@ -432,7 +432,7 @@ class ExtrasUtils:
 				            <width min="30" max="1160">auto</width>
 				            <height>20</height>
 				            <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-				            <textcolor>FFCCCCCC</textcolor>
+				            <textcolor>FFFFFFFF</textcolor>
 				            <label>{highlight_label}</label>
 				            <visible>Control.HasFocus({container_no})</visible>
 				        </control>
@@ -470,7 +470,7 @@ class ExtrasUtils:
 				                    <top>5</top>
 				                    <height>350</height>
 				                    <width>236</width>
-				                    <texture colordiffuse="FFCCCCCC">fenskeleton_diffuse/poster-50.png</texture>
+				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
 				                    <visible>Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})</visible>
 				                </control>
 				                <control type="image">
@@ -490,9 +490,9 @@ class ExtrasUtils:
 				            <height>15</height>
 				            <onup>{container_no}</onup>
 				            <ondown>{n_container_no}</ondown>
-				            <texturesliderbackground colordiffuse="FF1F2020">fenskeleton_common/white.png</texturesliderbackground>
-				            <texturesliderbar colordiffuse="FF555556">fenskeleton_common/white.png</texturesliderbar>
-				            <texturesliderbarfocus colordiffuse="FFCCCCCC">fenskeleton_common/white.png</texturesliderbarfocus>
+				            <texturesliderbackground colordiffuse="FF243649">fenskeleton_common/white.png</texturesliderbackground>
+				            <texturesliderbar colordiffuse="FF94A3B8">fenskeleton_common/white.png</texturesliderbar>
+				            <texturesliderbarfocus colordiffuse="FF7DD3FC">fenskeleton_common/white.png</texturesliderbarfocus>
 				            <showonepage>false</showonepage>
 				            <orientation>Horizontal</orientation>
 				            <visible>String.IsEqual(Window.Property(enable_scrollbars),true) + [Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})]</visible>
@@ -502,7 +502,7 @@ class ExtrasUtils:
 				            <left>20</left>
 				            <width>25</width>
 				            <height>25</height>
-				            <texture colordiffuse="CCCCCCCC" background="true">fenskeleton_common/arrow_left.png</texture>
+				            <texture colordiffuse="FF7DD3FC" background="true">fenskeleton_common/arrow_left.png</texture>
 				            <visible>[Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})] + Container({container_no}).HasPrevious</visible>
 				        </control>
 				        <control type="image">
@@ -510,7 +510,7 @@ class ExtrasUtils:
 				            <left>1135</left>
 				            <width>25</width>
 				            <height>25</height>
-				            <texture colordiffuse="CCCCCCCC" background="true" flipx="true">fenskeleton_common/arrow_left.png</texture>
+				            <texture colordiffuse="FF7DD3FC" background="true" flipx="true">fenskeleton_common/arrow_left.png</texture>
 				            <visible>[Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})] + Container({container_no}).HasNext</visible>
 				        </control>
 				    </control>
@@ -527,7 +527,7 @@ class ExtrasUtils:
 				            <width max="1160">auto</width>
 				            <height>20</height>
 				            <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-				            <textcolor>FFCCCCCC</textcolor>
+				            <textcolor>FFFFFFFF</textcolor>
 				            <align>left</align>
 				            <aligny>bottom</aligny>
 				            <label>{heading_label}</label>
@@ -555,7 +555,7 @@ class ExtrasUtils:
 				                    <font>font12</font> <!-- Fenlight-Skeleton_26 -->
 				                    <align>center</align>
 				                    <aligny>top</aligny>
-				                    <textcolor>FFCCCCCC</textcolor>
+				                    <textcolor>FFFFFFFF</textcolor>
 				                    <label>$INFO[ListItem.Property(text)]</label>
 				                    <autoscroll>false</autoscroll>
 				                </control>
@@ -564,7 +564,7 @@ class ExtrasUtils:
 				                <control type="image">
 				                    <height>360</height>
 				                    <width>580</width>
-				                    <texture colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texture>
+				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
 				                </control>
 				                <control type="textbox">
 				                    <top>15</top>
@@ -574,7 +574,7 @@ class ExtrasUtils:
 				                    <font>font12</font> <!-- Fenlight-Skeleton_26 -->
 				                    <align>center</align>
 				                    <aligny>top</aligny>
-				                    <textcolor>FF1F2020</textcolor>
+				                    <textcolor>FFFFFFFF</textcolor>
 				                    <label>$INFO[ListItem.Property(text)]</label>
 				                    <autoscroll>false</autoscroll>
 				                </control>
@@ -586,9 +586,9 @@ class ExtrasUtils:
 				            <height>15</height>
 				            <onup>{container_no}</onup>
 				            <ondown>{n_container_no}</ondown>
-				            <texturesliderbackground colordiffuse="FF1F2020">fenskeleton_common/white.png</texturesliderbackground>
-				            <texturesliderbar colordiffuse="FF555556">fenskeleton_common/white.png</texturesliderbar>
-				            <texturesliderbarfocus colordiffuse="FFCCCCCC">fenskeleton_common/white.png</texturesliderbarfocus>
+				            <texturesliderbackground colordiffuse="FF243649">fenskeleton_common/white.png</texturesliderbackground>
+				            <texturesliderbar colordiffuse="FF94A3B8">fenskeleton_common/white.png</texturesliderbar>
+				            <texturesliderbarfocus colordiffuse="FF7DD3FC">fenskeleton_common/white.png</texturesliderbarfocus>
 				            <showonepage>false</showonepage>
 				            <orientation>Horizontal</orientation>
 				            <visible>String.IsEqual(Window.Property(enable_scrollbars),true) + [Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})]</visible>
@@ -598,7 +598,7 @@ class ExtrasUtils:
 				            <left>20</left>
 				            <width>25</width>
 				            <height>25</height>
-				            <texture colordiffuse="CCCCCCCC" background="true">fenskeleton_common/arrow_left.png</texture>
+				            <texture colordiffuse="FF7DD3FC" background="true">fenskeleton_common/arrow_left.png</texture>
 				            <visible>[Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})] + Container({container_no}).HasPrevious</visible>
 				        </control>
 				        <control type="image">
@@ -606,7 +606,7 @@ class ExtrasUtils:
 				            <left>1125</left>
 				            <width>25</width>
 				            <height>25</height>
-				            <texture colordiffuse="CCCCCCCC" background="true" flipx="true">fenskeleton_common/arrow_left.png</texture>
+				            <texture colordiffuse="FF7DD3FC" background="true" flipx="true">fenskeleton_common/arrow_left.png</texture>
 				            <visible>[Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})] + Container({container_no}).HasNext</visible>
 				        </control>
 				    </control>
@@ -623,7 +623,7 @@ class ExtrasUtils:
                             <width max="1160">auto</width>
                             <height>20</height>
                             <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                            <textcolor>FFCCCCCC</textcolor>
+                            <textcolor>FFFFFFFF</textcolor>
                             <align>left</align>
                             <aligny>bottom</aligny>
                             <label>{heading_label}</label>
@@ -634,7 +634,7 @@ class ExtrasUtils:
                             <height>390</height>
                             <onup>{p_container_no}</onup>
                             <ondown>{n_container_no}</ondown>
-                            <texturefocus colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texturefocus>
+                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                         </control>
                         <control type="textbox">
@@ -645,7 +645,7 @@ class ExtrasUtils:
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <align>center</align>
                             <aligny>center</aligny>
-                            <textcolor>FFCCCCCC</textcolor>
+                            <textcolor>FFFFFFFF</textcolor>
                             <label>$INFO[Window.Property({content_lookup})]</label>
                             <autoscroll>false</autoscroll>
                             <visible>!Control.HasFocus({container_no})</visible>
@@ -658,7 +658,7 @@ class ExtrasUtils:
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <align>center</align>
                             <aligny>center</aligny>
-                            <textcolor>FF1F2020</textcolor>
+                            <textcolor>FFFFFFFF</textcolor>
                             <label>$INFO[Window.Property(plot)]</label>
                             <autoscroll>false</autoscroll>
                             <visible>Control.HasFocus({container_no})</visible>
@@ -677,7 +677,7 @@ class ExtrasUtils:
             <width>1920</width>
             <height>1080</height>
             <control type="image">
-                <texture colordiffuse="FF000000">fenskeleton_common/white.png</texture>
+                <texture colordiffuse="FF111B2B">fenskeleton_common/white.png</texture>
             </control>
             <control type="image" id="202">
                 <aspectratio>scale</aspectratio>
@@ -693,7 +693,7 @@ class ExtrasUtils:
                     <width>60</width>
                     <height>60</height>
                     <aspectratio aligny="top">keep</aspectratio>
-                    <texture>$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
+                    <texture colordiffuse="FF7DD3FC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
                 </control>
                 <control type="group">
                     <visible>String.IsEqual(ListItem.Property(info_alert),)</visible>
@@ -703,7 +703,7 @@ class ExtrasUtils:
                         <width max="300">auto</width>
                         <height>20</height>
                         <font>font37</font> <!-- Fenlight-Skeleton_38 -->
-                        <textcolor>FFCCCCCC</textcolor>
+                        <textcolor>FFFFFFFF</textcolor>
                         <align>right</align>
                         <aligny>center</aligny>
                         <label>[B]$INFO[System.Time][/B]</label>
@@ -714,7 +714,7 @@ class ExtrasUtils:
                         <width max="350">auto</width>
                         <height>20</height>
                         <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                        <textcolor>FFCCCCCC</textcolor>
+                        <textcolor>FFFFFFFF</textcolor>
                         <align>right</align>
                         <aligny>center</aligny>
                         <label>$INFO[System.Date]</label>
@@ -736,7 +736,7 @@ class ExtrasUtils:
                         <width max="600">auto</width>
                         <height>20</height>
                         <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                        <textcolor>FFCCCCCC</textcolor>
+                        <textcolor>FFFFFFFF</textcolor>
                         <align>right</align>
                         <aligny>bottom</aligny>
                         <label>$INFO[ListItem.Property(info_alert)]</label>
@@ -769,7 +769,7 @@ class ExtrasUtils:
                         <width max="1130">auto</width>
                         <height>30</height>
                         <font>font60</font> <!-- Fenlight-Skeleton_60_BOLD -->
-                        <textcolor>FFCCCCCC</textcolor>
+                        <textcolor>FFFFFFFF</textcolor>
                         <align>center</align>
                         <aligny>bottom</aligny>
                         <label>[B]$INFO[Window.Property(title)][/B]</label>
@@ -787,7 +787,7 @@ class ExtrasUtils:
                         <width max="1150">auto</width>
                         <height>25</height>
                         <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                        <textcolor>FFCCCCCC</textcolor>
+                        <textcolor>FFFFFFFF</textcolor>
                         <align>center</align>
                         <label>[I]$INFO[Window.Property(genre)][/I]</label>
                     </control>
@@ -808,7 +808,7 @@ class ExtrasUtils:
                             <width max="1026">auto</width>
                             <height>32</height>
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
-                            <textcolor>FFCCCCCC</textcolor>
+                            <textcolor>FFFFFFFF</textcolor>
                             <align>left</align>
                         </control>
                     </control>
@@ -817,7 +817,7 @@ class ExtrasUtils:
                         <width max="1150">auto</width>
                         <height>25</height>
                         <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                        <textcolor>FFCCCCCC</textcolor>
+                        <textcolor>FFFFFFFF</textcolor>
                         <align>center</align>
                     </control>
                     <control type="grouplist">
@@ -843,7 +843,7 @@ class ExtrasUtils:
                                 <width max="75">auto</width>
                                 <height>32</height>
                                 <font>font13</font> <!-- Fenlight-Skeleton_30 -->
-                                <textcolor>FFCCCCCC</textcolor>
+                                <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
                             </control>
@@ -865,7 +865,7 @@ class ExtrasUtils:
                                 <width max="75">auto</width>
                                 <height>32</height>
                                 <font>font13</font> <!-- Fenlight-Skeleton_30 -->
-                                <textcolor>FFCCCCCC</textcolor>
+                                <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
                             </control>
@@ -887,7 +887,7 @@ class ExtrasUtils:
                                 <width max="75">auto</width>
                                 <height>32</height>
                                 <font>font13</font> <!-- Fenlight-Skeleton_30 -->
-                                <textcolor>FFCCCCCC</textcolor>
+                                <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
                             </control>
@@ -909,7 +909,7 @@ class ExtrasUtils:
                                 <width max="75">auto</width>
                                 <height>32</height>
                                 <font>font13</font> <!-- Fenlight-Skeleton_30 -->
-                                <textcolor>FFCCCCCC</textcolor>
+                                <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
                             </control>
@@ -931,7 +931,7 @@ class ExtrasUtils:
                                 <width max="75">auto</width>
                                 <height>32</height>
                                 <font>font13</font> <!-- Fenlight-Skeleton_30 -->
-                                <textcolor>FFCCCCCC</textcolor>
+                                <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
                             </control>
@@ -961,9 +961,9 @@ class ExtrasUtils:
                             <ondown>14</ondown>
                             <label>$INFO[Window.Property(button10.label)]</label>
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
-                            <textcolor>FFCCCCCC</textcolor>
-                            <focusedcolor>FF1F2020</focusedcolor>
-                            <texturefocus colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texturefocus>
+                            <textcolor>FFFFFFFF</textcolor>
+                            <focusedcolor>FFFFFFFF</focusedcolor>
+                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -978,9 +978,9 @@ class ExtrasUtils:
                             <ondown>15</ondown>
                             <label>$INFO[Window.Property(button11.label)]</label>
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
-                            <textcolor>FFCCCCCC</textcolor>
-                            <focusedcolor>FF1F2020</focusedcolor>
-                            <texturefocus colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texturefocus>
+                            <textcolor>FFFFFFFF</textcolor>
+                            <focusedcolor>FFFFFFFF</focusedcolor>
+                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -995,9 +995,9 @@ class ExtrasUtils:
                             <ondown>16</ondown>
                             <label>$INFO[Window.Property(button12.label)]</label>
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
-                            <textcolor>FFCCCCCC</textcolor>
-                            <focusedcolor>FF1F2020</focusedcolor>
-                            <texturefocus colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texturefocus>
+                            <textcolor>FFFFFFFF</textcolor>
+                            <focusedcolor>FFFFFFFF</focusedcolor>
+                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -1012,9 +1012,9 @@ class ExtrasUtils:
                             <ondown>17</ondown>
                             <label>$INFO[Window.Property(button13.label)]</label>
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
-                            <textcolor>FFCCCCCC</textcolor>
-                            <focusedcolor>FF1F2020</focusedcolor>
-                            <texturefocus colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texturefocus>
+                            <textcolor>FFFFFFFF</textcolor>
+                            <focusedcolor>FFFFFFFF</focusedcolor>
+                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -1031,9 +1031,9 @@ class ExtrasUtils:
                             <ondown>{first_container}</ondown>
                             <label>$INFO[Window.Property(button14.label)]</label>
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
-                            <textcolor>FFCCCCCC</textcolor>
-                            <focusedcolor>FF1F2020</focusedcolor>
-                            <texturefocus colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texturefocus>
+                            <textcolor>FFFFFFFF</textcolor>
+                            <focusedcolor>FFFFFFFF</focusedcolor>
+                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -1048,9 +1048,9 @@ class ExtrasUtils:
                             <ondown>{first_container}</ondown>
                             <label>$INFO[Window.Property(button15.label)]</label>
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
-                            <textcolor>FFCCCCCC</textcolor>
-                            <focusedcolor>FF1F2020</focusedcolor>
-                            <texturefocus colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texturefocus>
+                            <textcolor>FFFFFFFF</textcolor>
+                            <focusedcolor>FFFFFFFF</focusedcolor>
+                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>                         <align>center</align>
                             <aligny>center</aligny>
                         </control>
@@ -1064,9 +1064,9 @@ class ExtrasUtils:
                             <ondown>{first_container}</ondown>
                             <label>$INFO[Window.Property(button16.label)]</label>
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
-                            <textcolor>FFCCCCCC</textcolor>
-                            <focusedcolor>FF1F2020</focusedcolor>
-                            <texturefocus colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texturefocus>
+                            <textcolor>FFFFFFFF</textcolor>
+                            <focusedcolor>FFFFFFFF</focusedcolor>
+                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -1081,9 +1081,9 @@ class ExtrasUtils:
                             <ondown>{first_container}</ondown>
                             <label>$INFO[Window.Property(button17.label)]</label>
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
-                            <textcolor>FFCCCCCC</textcolor>
-                            <focusedcolor>FF1F2020</focusedcolor>
-                            <texturefocus colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texturefocus>
+                            <textcolor>FFFFFFFF</textcolor>
+                            <focusedcolor>FFFFFFFF</focusedcolor>
+                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -1112,7 +1112,7 @@ class ExtrasUtils:
                             <width min="30" max="1160">auto</width>
                             <height>20</height>
                             <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                            <textcolor>FFCCCCCC</textcolor>
+                            <textcolor>FFFFFFFF</textcolor>
                             <label>[B]$INFO[Window.Property(more_from_collection.name)] $INFO[Window.Property(more_from_collection.number)][/B]</label>
                             <visible>!Control.HasFocus({container_no})</visible>
                         </control>
@@ -1120,7 +1120,7 @@ class ExtrasUtils:
                             <width min="30" max="1160">auto</width>
                             <height>20</height>
                             <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                            <textcolor>FFCCCCCC</textcolor>
+                            <textcolor>FFFFFFFF</textcolor>
                             <label>[B]$INFO[Window.Property(more_from_collection.name)] | [/B]$INFO[ListItem.Property(name)]$INFO[ListItem.Property(release_date), • ]$INFO[ListItem.Property(vote_average), • ]</label>
                             <visible>Control.HasFocus({container_no})</visible>
                         </control>
@@ -1154,7 +1154,7 @@ class ExtrasUtils:
                                 <font>font12</font> <!-- Fenlight-Skeleton_26 -->
                                 <align>center</align>
                                 <aligny>center</aligny>
-                                <textcolor>FFCCCCCC</textcolor>
+                                <textcolor>FFFFFFFF</textcolor>
                                 <label>$INFO[Window.Property(more_from_collection.overview)]</label>
                                 <autoscroll time="1500" delay="6000" repeat="3000">true</autoscroll>
                             </control>
@@ -1193,7 +1193,7 @@ class ExtrasUtils:
                                     <top>5</top>
                                     <height>350</height>
                                     <width>236</width>
-                                    <texture colordiffuse="FFCCCCCC">fenskeleton_diffuse/poster-50.png</texture>
+                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
                                     <visible>Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})</visible>
                                 </control>
                                 <control type="image">
@@ -1212,9 +1212,9 @@ class ExtrasUtils:
                             <height>15</height>
                             <onup>{container_no}</onup>
                             <ondown>{n_container_no}</ondown>
-                            <texturesliderbackground colordiffuse="FF1F2020">fenskeleton_common/white.png</texturesliderbackground>
-                            <texturesliderbar colordiffuse="FF555556">fenskeleton_common/white.png</texturesliderbar>
-                            <texturesliderbarfocus colordiffuse="FFCCCCCC">fenskeleton_common/white.png</texturesliderbarfocus>
+                            <texturesliderbackground colordiffuse="FF243649">fenskeleton_common/white.png</texturesliderbackground>
+                            <texturesliderbar colordiffuse="FF94A3B8">fenskeleton_common/white.png</texturesliderbar>
+                            <texturesliderbarfocus colordiffuse="FF7DD3FC">fenskeleton_common/white.png</texturesliderbarfocus>
                             <showonepage>false</showonepage>
                             <orientation>Horizontal</orientation>
                             <visible>String.IsEqual(Window.Property(enable_scrollbars),true) + [Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})]</visible>
@@ -1224,7 +1224,7 @@ class ExtrasUtils:
                             <left>480</left>
                             <width>25</width>
                             <height>25</height>
-                            <texture colordiffuse="CCCCCCCC" background="true">fenskeleton_common/arrow_left.png</texture>
+                            <texture colordiffuse="FF7DD3FC" background="true">fenskeleton_common/arrow_left.png</texture>
                             <visible>[Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})] + Container({container_no}).HasPrevious</visible>
                         </control>
                         <control type="image">
@@ -1232,7 +1232,7 @@ class ExtrasUtils:
                             <left>1120</left>
                             <width>25</width>
                             <height>25</height>
-                            <texture colordiffuse="CCCCCCCC" background="true" flipx="true">fenskeleton_common/arrow_left.png</texture>
+                            <texture colordiffuse="FF7DD3FC" background="true" flipx="true">fenskeleton_common/arrow_left.png</texture>
                             <visible>[Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})] + Container({container_no}).HasNext</visible>
                         </control>
                     </control>
@@ -1249,7 +1249,7 @@ class ExtrasUtils:
                             <width min="30" max="1160">auto</width>
                             <height>20</height>
                             <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                            <textcolor>FFCCCCCC</textcolor>
+                            <textcolor>FFFFFFFF</textcolor>
                             <label>{heading_label}</label>
                             <visible>!Control.HasFocus({container_no})</visible>
                         </control>
@@ -1257,7 +1257,7 @@ class ExtrasUtils:
                             <width min="30" max="1160">auto</width>
                             <height>20</height>
                             <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                            <textcolor>FFCCCCCC</textcolor>
+                            <textcolor>FFFFFFFF</textcolor>
                             <label>{highlight_label}</label>
                             <visible>Control.HasFocus({container_no})</visible>
                         </control>
@@ -1294,7 +1294,7 @@ class ExtrasUtils:
                                     <top>32</top>
                                     <height>296</height>
                                     <width>393</width>
-                                    <texture colordiffuse="FFCCCCCC">fenskeleton_diffuse/landscape.png</texture>
+                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
                                     <visible>Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})</visible>
                                 </control>
                                 <control type="image">
@@ -1314,9 +1314,9 @@ class ExtrasUtils:
                             <height>15</height>
                             <onup>{container_no}</onup>
                             <ondown>{n_container_no}</ondown>
-                            <texturesliderbackground colordiffuse="FF1F2020">fenskeleton_common/white.png</texturesliderbackground>
-                            <texturesliderbar colordiffuse="FF555556">fenskeleton_common/white.png</texturesliderbar>
-                            <texturesliderbarfocus colordiffuse="FFCCCCCC">fenskeleton_common/white.png</texturesliderbarfocus>
+                            <texturesliderbackground colordiffuse="FF243649">fenskeleton_common/white.png</texturesliderbackground>
+                            <texturesliderbar colordiffuse="FF94A3B8">fenskeleton_common/white.png</texturesliderbar>
+                            <texturesliderbarfocus colordiffuse="FF7DD3FC">fenskeleton_common/white.png</texturesliderbarfocus>
                             <showonepage>false</showonepage>
                             <orientation>Horizontal</orientation>
                             <visible>String.IsEqual(Window.Property(enable_scrollbars),true) + [Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})]</visible>
@@ -1326,7 +1326,7 @@ class ExtrasUtils:
                             <left>20</left>
                             <width>25</width>
                             <height>25</height>
-                            <texture colordiffuse="CCCCCCCC" background="true">fenskeleton_common/arrow_left.png</texture>
+                            <texture colordiffuse="FF7DD3FC" background="true">fenskeleton_common/arrow_left.png</texture>
                             <visible>[Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})] + Container({container_no}).HasPrevious</visible>
                         </control>
                         <control type="image">
@@ -1334,7 +1334,7 @@ class ExtrasUtils:
                             <left>1125</left>
                             <width>25</width>
                             <height>25</height>
-                            <texture colordiffuse="CCCCCCCC" background="true" flipx="true">fenskeleton_common/arrow_left.png</texture>
+                            <texture colordiffuse="FF7DD3FC" background="true" flipx="true">fenskeleton_common/arrow_left.png</texture>
                             <visible>[Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})] + Container({container_no}).HasNext</visible>
                         </control>
                     </control>
@@ -1351,7 +1351,7 @@ class ExtrasUtils:
                             <width max="1160">auto</width>
                             <height>20</height>
                             <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                            <textcolor>FFCCCCCC</textcolor>
+                            <textcolor>FFFFFFFF</textcolor>
                             <align>left</align>
                             <aligny>bottom</aligny>
                             <label>{heading_label}</label>
@@ -1393,7 +1393,7 @@ class ExtrasUtils:
                                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
                                     <align>center</align>
                                     <aligny>center</aligny>
-                                    <textcolor>FFCCCCCC</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <label>$INFO[ListItem.Property(name)]</label>
                                     <autoscroll>false</autoscroll>
                                 </control>
@@ -1410,7 +1410,7 @@ class ExtrasUtils:
                                 <control type="image">
                                     <width>230</width>
                                     <height>360</height>
-                                    <texture colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texture>
+                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
                                     <visible>Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})</visible>
                                     <animation effect="fade" start="100" end="60" condition="Control.HasFocus({scrollbar_no})">Conditional</animation>
                                 </control>
@@ -1428,7 +1428,7 @@ class ExtrasUtils:
                                     <align>center</align>
                                     <aligny>center</aligny>
                                     <aspectratio>scale</aspectratio>
-                                    <texture colordiffuse="1A1F2020">$INFO[ListItem.Property(thumbnail)]</texture>
+                                    <texture colordiffuse="1A1E2E42">$INFO[ListItem.Property(thumbnail)]</texture>
                                 </control>
                                 <control type="textbox">
                                     <left>5</left>
@@ -1438,7 +1438,7 @@ class ExtrasUtils:
                                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
                                     <align>center</align>
                                     <aligny>center</aligny>
-                                    <textcolor>FF1F2020</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <label>$INFO[ListItem.Property(name)]</label>
                                     <autoscroll>false</autoscroll>
                                     <visible>Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})</visible>
@@ -1451,7 +1451,7 @@ class ExtrasUtils:
                                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
                                     <align>center</align>
                                     <aligny>center</aligny>
-                                    <textcolor>FFCCCCCC</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <label>$INFO[ListItem.Property(name)]</label>
                                     <autoscroll>false</autoscroll>
                                     <visible>![Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})]</visible>
@@ -1473,9 +1473,9 @@ class ExtrasUtils:
                             <height>15</height>
                             <onup>{container_no}</onup>
                             <ondown>{n_container_no}</ondown>
-                            <texturesliderbackground colordiffuse="FF1F2020">fenskeleton_common/white.png</texturesliderbackground>
-                            <texturesliderbar colordiffuse="FF555556">fenskeleton_common/white.png</texturesliderbar>
-                            <texturesliderbarfocus colordiffuse="FFCCCCCC">fenskeleton_common/white.png</texturesliderbarfocus>
+                            <texturesliderbackground colordiffuse="FF243649">fenskeleton_common/white.png</texturesliderbackground>
+                            <texturesliderbar colordiffuse="FF94A3B8">fenskeleton_common/white.png</texturesliderbar>
+                            <texturesliderbarfocus colordiffuse="FF7DD3FC">fenskeleton_common/white.png</texturesliderbarfocus>
                             <showonepage>false</showonepage>
                             <orientation>Horizontal</orientation>
                             <visible>String.IsEqual(Window.Property(enable_scrollbars),true) + [Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})]</visible>
@@ -1485,7 +1485,7 @@ class ExtrasUtils:
                             <left>20</left>
                             <width>25</width>
                             <height>25</height>
-                            <texture colordiffuse="CCCCCCCC" background="true">fenskeleton_common/arrow_left.png</texture>
+                            <texture colordiffuse="FF7DD3FC" background="true">fenskeleton_common/arrow_left.png</texture>
                             <visible>[Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})] + Container({container_no}).HasPrevious</visible>
                         </control>
                         <control type="image">
@@ -1493,7 +1493,7 @@ class ExtrasUtils:
                             <left>1135</left>
                             <width>25</width>
                             <height>25</height>
-                            <texture colordiffuse="CCCCCCCC" background="true" flipx="true">fenskeleton_common/arrow_left.png</texture>
+                            <texture colordiffuse="FF7DD3FC" background="true" flipx="true">fenskeleton_common/arrow_left.png</texture>
                             <visible>[Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})] + Container({container_no}).HasNext</visible>
                         </control>
                     </control>
@@ -1510,7 +1510,7 @@ class ExtrasUtils:
                             <width max="1160">auto</width>
                             <height>20</height>
                             <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                            <textcolor>FFCCCCCC</textcolor>
+                            <textcolor>FFFFFFFF</textcolor>
                             <align>left</align>
                             <aligny>bottom</aligny>
                             <label>[B]Parental Guide $INFO[Window.Property(imdb_parentsguide.number)][/B]</label>
@@ -1535,7 +1535,7 @@ class ExtrasUtils:
                                     <width>224</width>
                                     <height>320</height>
                                     <aspectratio>scale</aspectratio>
-                                    <texture colordiffuse="FFCCCCCC" border="30">$INFO[ListItem.Property(thumbnail)]</texture>
+                                    <texture border="30">$INFO[ListItem.Property(thumbnail)]</texture>
                                 </control>
                                 <control type="textbox">
                                     <left>6</left>
@@ -1545,7 +1545,7 @@ class ExtrasUtils:
                                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
                                     <align>center</align>
                                     <aligny>center</aligny>
-                                    <textcolor>FFCCCCCC</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <label>$INFO[ListItem.Property(name)]</label>
                                     <autoscroll>false</autoscroll>
                                 </control>
@@ -1557,7 +1557,7 @@ class ExtrasUtils:
                                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
                                     <align>center</align>
                                     <aligny>center</aligny>
-                                    <textcolor>FFCCCCCC</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <label>$INFO[ListItem.Property(ranking)]</label>
                                     <autoscroll>false</autoscroll>
                                 </control>
@@ -1566,7 +1566,7 @@ class ExtrasUtils:
                                 <control type="image">
                                     <width>230</width>
                                     <height>360</height>
-                                    <texture colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texture>
+                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
                                 </control>
                                 <control type="image">
                                     <left>6</left>
@@ -1574,7 +1574,7 @@ class ExtrasUtils:
                                     <width>224</width>
                                     <height>320</height>
                                     <aspectratio>scale</aspectratio>
-                                    <texture colordiffuse="FF1F2020" border="30">$INFO[ListItem.Property(thumbnail)]</texture>
+                                    <texture border="30">$INFO[ListItem.Property(thumbnail)]</texture>
                                 </control>
                                 <control type="textbox">
                                     <left>6</left>
@@ -1584,7 +1584,7 @@ class ExtrasUtils:
                                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
                                     <align>center</align>
                                     <aligny>center</aligny>
-                                    <textcolor>FF1F2020</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <label>$INFO[ListItem.Property(name)]</label>
                                     <autoscroll>false</autoscroll>
                                 </control>
@@ -1596,7 +1596,7 @@ class ExtrasUtils:
                                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
                                     <align>center</align>
                                     <aligny>center</aligny>
-                                    <textcolor>FF1F2020</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <label>$INFO[ListItem.Property(ranking)]</label>
                                     <autoscroll>false</autoscroll>
                                 </control>

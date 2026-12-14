@@ -9,16 +9,7 @@
                 <top>0</top>
                 <width>1920</width>
                 <height>1080</height>
-                <texture colordiffuse="FF000000">fenskeleton_common/white.png</texture>
-            </control>
-            <control type="image">
-                <left>0</left>
-                <top>0</top>
-                <width>1920</width>
-                <height>1080</height>
-                <aspectratio>scale</aspectratio>
-                <texture>$INFO[Window.Property(fanart)]</texture>
-                <animation effect="fade" end="25" time="120" tween="sine">WindowOpen</animation>
+                <texture colordiffuse="FF111B2B">fenskeleton_common/white.png</texture>
             </control>
         </control>
         <!-- Logo and Total Results -->
@@ -30,7 +21,7 @@
                 <width>60</width>
                 <height>60</height>
                 <aspectratio aligny="top">keep</aspectratio>
-                <texture>$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
+                <texture colordiffuse="FF7DD3FC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
             </control>
             <control type="label">
                 <left>70</left>
@@ -67,7 +58,7 @@
                     <width max="1210">auto</width>
                     <height>30</height>
                     <font>font60</font> <!-- Fenlight-Skeleton_60_BOLD -->
-                    <textcolor>FFCCCCCC</textcolor>
+                    <textcolor>FFFFFFFF</textcolor>
                     <align>center</align>
                     <aligny>top</aligny>
                     <label>[B]$INFO[Window.Property(title)][/B]</label>
@@ -133,7 +124,7 @@
                                 <width max="950">auto</width>
                                 <height>12</height>
                                 <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                <textcolor>FFCCCCCC</textcolor>
+                                <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
                                 <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)][/UPPERCASE]</label>
@@ -145,7 +136,7 @@
                                 <width max="950">auto</width>
                                 <height>12</height>
                                 <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                <textcolor>FFCCCCCC</textcolor>
+                                <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
                                 <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
@@ -157,7 +148,7 @@
                                 <width max="950">auto</width>
                                 <height>12</height>
                                 <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                <textcolor>FFCCCCCC</textcolor>
+                                <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
                                 <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Title: [/B][/COLOR]$INFO[ListItem.Property(count)] $INFO[ListItem.Property(name)][/UPPERCASE]</label>
@@ -173,7 +164,7 @@
                                 <left>60</left>
                                 <align>left</align>
                                 <aligny>top</aligny>
-                                <texture colordiffuse="FF9c9a9b">fenskeleton_common/info.png</texture>
+                                <texture colordiffuse="FF94A3B8">fenskeleton_common/info.png</texture>
                             </control>
                             <control type="label">
                                 <top>50</top>
@@ -181,7 +172,7 @@
                                 <width max="860">auto</width>
                                 <height>40</height>
                                 <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                                <textcolor>FF9c9a9b</textcolor>
+                                <textcolor>FF94A3B8</textcolor>
                                 <align>center</align>
                                 <aligny>center</aligny>
                                 <label>[B]***START FULL SCRAPE***[/B]</label>
@@ -198,7 +189,7 @@
                                 <animation effect="fade" start="100" end="60" time="0" condition="!Control.HasFocus(2000)">Conditional</animation>
                                 <control type="image">
                                     <width>1180</width>
-                                    <texture colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texture>
+                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
                                 </control>
                                 <control type="image">
                                     <width>200</width>
@@ -214,7 +205,7 @@
                                     <left>20</left>
                                     <control type="label">
                                         <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                                        <textcolor>FF1F2020</textcolor>
+                                        <textcolor>FFFFFFFF</textcolor>
                                         <align>left</align>
                                         <aligny>bottom</aligny>
                                         <label>[B]$INFO[ListItem.Property(quality)][/B]</label>
@@ -222,7 +213,7 @@
                                     <control type="label">
                                         <top>35</top>
                                         <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                        <textcolor>FF1F2020</textcolor>
+                                        <textcolor>FFFFFFFF</textcolor>
                                         <align>left</align>
                                         <aligny>top</aligny>
                                         <label>[B]$INFO[ListItem.Property(provider)][/B]</label>
@@ -234,7 +225,7 @@
                                     <width max="950">auto</width>
                                     <height>12</height>
                                     <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                    <textcolor>FF1F2020</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
                                     <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)][/UPPERCASE]</label>
@@ -246,7 +237,7 @@
                                     <width max="950">auto</width>
                                     <height>12</height>
                                     <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                    <textcolor>FF1F2020</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
                                     <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
@@ -258,7 +249,7 @@
                                     <width max="950">auto</width>
                                     <height>12</height>
                                     <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                    <textcolor>FF1F2020</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
                                     <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Title: [/B][/COLOR]$INFO[ListItem.Property(count)] $INFO[ListItem.Property(name)][/UPPERCASE]</label>
@@ -274,7 +265,7 @@
                                     <left>60</left>
                                     <align>left</align>
                                     <aligny>top</aligny>
-                                    <texture colordiffuse="FF1F2020">fenskeleton_common/info.png</texture>
+                                    <texture colordiffuse="FF7DD3FC">fenskeleton_common/info.png</texture>
                                 </control>
                                 <control type="label">
                                     <top>50</top>
@@ -282,7 +273,7 @@
                                     <width max="860">auto</width>
                                     <height>40</height>
                                     <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                                    <textcolor>FF1F2020</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <align>center</align>
                                     <aligny>center</aligny>
                                     <label>[B]***START FULL SCRAPE***[/B]</label>
@@ -296,7 +287,7 @@
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <texture colordiffuse="FF000000">fenskeleton_common/white.png</texture>
+                    <texture colordiffuse="FF111B2B">fenskeleton_common/white.png</texture>
                     <visible>Control.HasFocus(2060) | Control.HasFocus(2100)</visible>
                     <animation effect="fade" start="0" end="70" time="200" tween="sine">Visible</animation>
                 </control>
@@ -308,7 +299,7 @@
                     <align>center</align>
                     <aligny>center</aligny>
                     <aspectratio>keep</aspectratio>
-                    <texture colordiffuse="FF9c9a9b">$INFO[Container(2000).ListItem.Property(quality_icon)]</texture>
+                    <texture colordiffuse="FF94A3B8">$INFO[Container(2000).ListItem.Property(quality_icon)]</texture>
                     <visible>Control.HasFocus(2060)</visible>
                     <animation effect="fade" start="0" end="100" time="200" tween="sine">Visible</animation>
                 </control>
@@ -319,9 +310,9 @@
                     <height>945</height>
                     <onleft>2000</onleft>
                     <onright>2000</onright>
-                    <texturesliderbackground colordiffuse="FF1F2020">fenskeleton_common/white.png</texturesliderbackground>
-                    <texturesliderbar colordiffuse="FF555556">fenskeleton_common/white.png</texturesliderbar>
-                    <texturesliderbarfocus colordiffuse="FFCCCCCC">fenskeleton_common/white.png</texturesliderbarfocus>
+                    <texturesliderbackground colordiffuse="FF243649">fenskeleton_common/white.png</texturesliderbackground>
+                    <texturesliderbar colordiffuse="FF94A3B8">fenskeleton_common/white.png</texturesliderbar>
+                    <texturesliderbarfocus colordiffuse="FF7DD3FC">fenskeleton_common/white.png</texturesliderbarfocus>
                     <showonepage>false</showonepage>
                     <orientation>vertical</orientation>
                     <visible>Control.IsVisible(2000)</visible>
@@ -347,7 +338,7 @@
                     <width max="1210">auto</width>
                     <height>30</height>
                     <font>font60</font> <!-- Fenlight-Skeleton_60_BOLD -->
-                    <textcolor>FFCCCCCC</textcolor>
+                    <textcolor>FFFFFFFF</textcolor>
                     <align>center</align>
                     <aligny>bottom</aligny>
                     <label>[B]$INFO[Window.Property(title)][/B]</label>
@@ -402,7 +393,7 @@
                                 <width max="725">auto</width>
                                 <height>12</height>
                                 <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                <textcolor>FFCCCCCC</textcolor>
+                                <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
                                 <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)][/UPPERCASE]</label>
@@ -414,7 +405,7 @@
                                 <width max="725">auto</width>
                                 <height>12</height>
                                 <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                <textcolor>FFCCCCCC</textcolor>
+                                <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
                                 <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
@@ -426,7 +417,7 @@
                                 <width max="725">auto</width>
                                 <height>12</height>
                                 <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                <textcolor>FFCCCCCC</textcolor>
+                                <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
                                 <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Title: [/B][/COLOR]$INFO[ListItem.Property(count)] $INFO[ListItem.Property(name)][/UPPERCASE]</label>
@@ -442,7 +433,7 @@
                                 <left>45</left>
                                 <align>left</align>
                                 <aligny>top</aligny>
-                                <texture colordiffuse="FF9c9a9b">fenskeleton_common/info.png</texture>
+                                <texture colordiffuse="FF94A3B8">fenskeleton_common/info.png</texture>
                             </control>
                             <control type="label">
                                 <top>50</top>
@@ -450,7 +441,7 @@
                                 <width max="860">auto</width>
                                 <height>40</height>
                                 <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                                <textcolor>FF9c9a9b</textcolor>
+                                <textcolor>FF94A3B8</textcolor>
                                 <align>center</align>
                                 <aligny>center</aligny>
                                 <label>[B]***START FULL SCRAPE***[/B]</label>
@@ -467,7 +458,7 @@
                                 <height>110</height>
                                 <control type="image">
                                     <width>925</width>
-                                    <texture colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texture>
+                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
                                 </control>
                                 <control type="image">
                                     <width>175</width>
@@ -483,7 +474,7 @@
                                     <left>20</left>
                                     <control type="label">
                                         <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                                        <textcolor>FF1F2020</textcolor>
+                                        <textcolor>FFFFFFFF</textcolor>
                                         <align>left</align>
                                         <aligny>bottom</aligny>
                                         <label>[B]$INFO[ListItem.Property(quality)][/B]</label>
@@ -491,7 +482,7 @@
                                     <control type="label">
                                         <top>35</top>
                                         <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                        <textcolor>FF1F2020</textcolor>
+                                        <textcolor>FFFFFFFF</textcolor>
                                         <align>left</align>
                                         <aligny>top</aligny>
                                         <label>[B]$INFO[ListItem.Property(provider)][/B]</label>
@@ -503,7 +494,7 @@
                                     <width max="725">auto</width>
                                     <height>12</height>
                                     <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                    <textcolor>FF1F2020</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
                                     <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)][/UPPERCASE]</label>
@@ -515,7 +506,7 @@
                                     <width max="725">auto</width>
                                     <height>12</height>
                                     <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                    <textcolor>FF1F2020</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
                                     <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
@@ -527,7 +518,7 @@
                                     <width max="725">auto</width>
                                     <height>12</height>
                                     <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                    <textcolor>FF1F2020</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
                                     <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Title: [/B][/COLOR]$INFO[ListItem.Property(count)] $INFO[ListItem.Property(name)][/UPPERCASE]</label>
@@ -543,7 +534,7 @@
                                     <left>45</left>
                                     <align>left</align>
                                     <aligny>top</aligny>
-                                    <texture colordiffuse="FF1F2020">fenskeleton_common/info.png</texture>
+                                    <texture colordiffuse="FF7DD3FC">fenskeleton_common/info.png</texture>
                                 </control>
                                 <control type="label">
                                     <top>50</top>
@@ -551,7 +542,7 @@
                                     <width max="860">auto</width>
                                     <height>40</height>
                                     <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                                    <textcolor>FF1F2020</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <align>center</align>
                                     <aligny>center</aligny>
                                     <label>[B]***START FULL SCRAPE***[/B]</label>
@@ -567,7 +558,7 @@
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <texture colordiffuse="FF000000">fenskeleton_common/white.png</texture>
+                    <texture colordiffuse="FF111B2B">fenskeleton_common/white.png</texture>
                     <visible>Control.HasFocus(2063) | Control.HasFocus(2100)</visible>
                     <animation effect="fade" start="0" end="70" time="200" tween="sine">Visible</animation>
                 </control>
@@ -579,7 +570,7 @@
                     <align>center</align>
                     <aligny>center</aligny>
                     <aspectratio>keep</aspectratio>
-                    <texture colordiffuse="FF9c9a9b">$INFO[Container(2001).ListItem.Property(quality_icon)]</texture>
+                    <texture colordiffuse="FF94A3B8">$INFO[Container(2001).ListItem.Property(quality_icon)]</texture>
                     <visible>Control.HasFocus(2063)</visible>
                     <animation effect="fade" start="0" end="100" time="200" tween="sine">Visible</animation>
                 </control>
@@ -590,9 +581,9 @@
                     <height>825</height>
                     <onleft>2001</onleft>
                     <onright>2001</onright>
-                    <texturesliderbackground colordiffuse="FF1F2020">fenskeleton_common/white.png</texturesliderbackground>
-                    <texturesliderbar colordiffuse="FF555556">fenskeleton_common/white.png</texturesliderbar>
-                    <texturesliderbarfocus colordiffuse="FFCCCCCC">fenskeleton_common/white.png</texturesliderbarfocus>
+                    <texturesliderbackground colordiffuse="FF243649">fenskeleton_common/white.png</texturesliderbackground>
+                    <texturesliderbar colordiffuse="FF94A3B8">fenskeleton_common/white.png</texturesliderbar>
+                    <texturesliderbarfocus colordiffuse="FF7DD3FC">fenskeleton_common/white.png</texturesliderbarfocus>
                     <showonepage>false</showonepage>
                     <orientation>vertical</orientation>
                     <visible>Control.IsVisible(2001)</visible>
@@ -618,7 +609,7 @@
                     <width max="1210">auto</width>
                     <height>30</height>
                     <font>font60</font> <!-- Fenlight-Skeleton_60_BOLD -->
-                    <textcolor>FFCCCCCC</textcolor>
+                    <textcolor>FFFFFFFF</textcolor>
                     <align>center</align>
                     <aligny>top</aligny>
                     <label>[B]$INFO[Window.Property(title)][/B]</label>
@@ -675,7 +666,7 @@
                                 <width max="1460">auto</width>
                                 <height>12</height>
                                 <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                <textcolor>FFCCCCCC</textcolor>
+                                <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
                                 <scroll>false</scroll>
@@ -687,7 +678,7 @@
                                 <width max="1460">auto</width>
                                 <height>12</height>
                                 <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                                <textcolor>FFCCCCCC</textcolor>
+                                <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
                                 <label>[UPPERCASE]$INFO[ListItem.Property(count)] $INFO[ListItem.Property(name)][/UPPERCASE]</label>
@@ -703,7 +694,7 @@
                                 <left>55</left>
                                 <align>left</align>
                                 <aligny>top</aligny>
-                                <texture colordiffuse="FF9c9a9b">fenskeleton_common/info.png</texture>
+                                <texture colordiffuse="FF94A3B8">fenskeleton_common/info.png</texture>
                             </control>
                             <control type="label">
                                 <top>50</top>
@@ -711,7 +702,7 @@
                                 <width max="1460">auto</width>
                                 <height>40</height>
                                 <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                                <textcolor>FF9c9a9b</textcolor>
+                                <textcolor>FF94A3B8</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
                                 <label>[B]***START FULL SCRAPE***[/B]</label>
@@ -727,7 +718,7 @@
                                 <height>110</height>
                                 <control type="image">
                                     <width>1700</width>
-                                    <texture colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texture>
+                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
                                 </control>
                                 <control type="image">
                                     <width>200</width>
@@ -743,7 +734,7 @@
                                     <left>20</left>
                                     <control type="label">
                                         <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                                        <textcolor>FF1F2020</textcolor>
+                                        <textcolor>FFFFFFFF</textcolor>
                                         <align>left</align>
                                         <aligny>bottom</aligny>
                                         <label>[B]$INFO[ListItem.Property(quality)][/B]</label>
@@ -751,7 +742,7 @@
                                     <control type="label">
                                         <top>35</top>
                                         <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                        <textcolor>FF1F2020</textcolor>
+                                        <textcolor>FFFFFFFF</textcolor>
                                         <align>left</align>
                                         <aligny>top</aligny>
                                         <label>[B]$INFO[ListItem.Property(provider)][/B]</label>
@@ -763,7 +754,7 @@
                                     <width max="1460">auto</width>
                                     <height>12</height>
                                     <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                                    <textcolor>FF1F2020</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
                                     <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
@@ -775,7 +766,7 @@
                                     <width max="1460">auto</width>
                                     <height>12</height>
                                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                                    <textcolor>FF1F2020</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
                                     <label>[UPPERCASE]$INFO[ListItem.Property(count)] $INFO[ListItem.Property(name)][/UPPERCASE]</label>
@@ -791,7 +782,7 @@
                                     <left>55</left>
                                     <align>left</align>
                                     <aligny>top</aligny>
-                                    <texture colordiffuse="FF1F2020">fenskeleton_common/info.png</texture>
+                                    <texture colordiffuse="FF7DD3FC">fenskeleton_common/info.png</texture>
                                 </control>
                                 <control type="label">
                                     <top>50</top>
@@ -799,7 +790,7 @@
                                     <width max="1460">auto</width>
                                     <height>40</height>
                                     <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                                    <textcolor>FF1F2020</textcolor>
+                                    <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
                                     <label>[B]***START FULL SCRAPE***[/B]</label>
@@ -813,7 +804,7 @@
                     <top>0</top>
                     <width>1920</width>
                     <height>1080</height>
-                    <texture colordiffuse="FF000000">fenskeleton_common/white.png</texture>
+                    <texture colordiffuse="FF111B2B">fenskeleton_common/white.png</texture>
                     <visible>Control.HasFocus(2064) | Control.HasFocus(2100)</visible>
                     <animation effect="fade" start="0" end="70" time="200" tween="sine">Visible</animation>
                 </control>
@@ -825,7 +816,7 @@
                     <align>center</align>
                     <aligny>center</aligny>
                     <aspectratio>keep</aspectratio>
-                    <texture colordiffuse="FF9c9a9b">$INFO[Container(2002).ListItem.Property(quality_icon)]</texture>
+                    <texture colordiffuse="FF94A3B8">$INFO[Container(2002).ListItem.Property(quality_icon)]</texture>
                     <visible>Control.HasFocus(2064)</visible>
                     <animation effect="fade" start="0" end="100" time="200" tween="sine">Visible</animation>
                 </control>
@@ -836,9 +827,9 @@
                     <height>945</height>
                     <onleft>2002</onleft>
                     <onright>2002</onright>
-                    <texturesliderbackground colordiffuse="FF1F2020">fenskeleton_common/white.png</texturesliderbackground>
-                    <texturesliderbar colordiffuse="FF555556">fenskeleton_common/white.png</texturesliderbar>
-                    <texturesliderbarfocus colordiffuse="FFCCCCCC">fenskeleton_common/white.png</texturesliderbarfocus>
+                    <texturesliderbackground colordiffuse="FF243649">fenskeleton_common/white.png</texturesliderbackground>
+                    <texturesliderbar colordiffuse="FF94A3B8">fenskeleton_common/white.png</texturesliderbar>
+                    <texturesliderbarfocus colordiffuse="FF7DD3FC">fenskeleton_common/white.png</texturesliderbarfocus>
                     <showonepage>false</showonepage>
                     <orientation>vertical</orientation>
                     <visible>Control.IsVisible(2002)</visible>
@@ -865,7 +856,7 @@
                 <align>left</align>
                 <aligny>top</aligny>
                 <aspectratio aligny="top">keep</aspectratio>
-                <texture colordiffuse="CCCCCCCC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
+                <texture colordiffuse="FF7DD3FC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
             </control>
             <control type="label">
                 <width max="580">auto</width>
@@ -873,8 +864,8 @@
                 <left>110</left>
                 <height>20</height>
                 <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                <textcolor>FFCCCCCC</textcolor>
-                <shadowcolor>FF000000</shadowcolor>
+                <textcolor>FFFFFFFF</textcolor>
+                <shadowcolor>FF111B2B</shadowcolor>
                 <align>center</align>
                 <label>[UPPERCASE][B]actions[/B][/UPPERCASE]</label>
             </control>
@@ -884,7 +875,7 @@
                 <left>788</left>
                 <width>15</width>
                 <height>30</height>
-                <texture colordiffuse="FFCCCCCC">fenskeleton_common/arrow_left.png</texture>
+                <texture colordiffuse="FF7DD3FC">fenskeleton_common/arrow_left.png</texture>
             </control>
             <control type="image">
                 <visible>Control.HasFocus(2100)</visible>
@@ -892,7 +883,7 @@
                 <left>788</left>
                 <width>15</width>
                 <height>30</height>
-                <texture colordiffuse="FFCCCCCC" flipx="true">fenskeleton_common/arrow_left.png</texture>
+                <texture colordiffuse="FF7DD3FC" flipx="true">fenskeleton_common/arrow_left.png</texture>
             </control>
             <!-- Filter List -->
             <control type="fixedlist" id="2100">
@@ -917,7 +908,7 @@
                         <top>45</top>
                         <height>5</height>
                         <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                        <textcolor>FFCCCCCC</textcolor>
+                        <textcolor>FFFFFFFF</textcolor>
                         <aligny>center</aligny>
                         <label>[UPPERCASE]$INFO[ListItem.Property(label)][/UPPERCASE]</label>
                     </control>
@@ -926,7 +917,7 @@
                     <control type="image">
                         <animation effect="fade" start="100" end="50" time="0" condition="!Control.HasFocus(2100)">Conditional</animation>
                         <width>750</width>
-                        <texture colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texture>
+                        <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
                     </control>
                     <control type="label">
                         <left>70</left>
@@ -934,7 +925,7 @@
                         <height>5</height>
                         <width max="610">auto</width>
                         <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                        <textcolor>FF1F2020</textcolor>
+                        <textcolor>FFFFFFFF</textcolor>
                         <aligny>center</aligny>
                         <label>[UPPERCASE]$INFO[ListItem.Property(label)][/UPPERCASE]</label>
                     </control>

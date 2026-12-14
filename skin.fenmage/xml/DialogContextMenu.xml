@@ -50,7 +50,7 @@
 				<align>center</align>
 				<textcolor>unfocused_text</textcolor>
 				<focusedcolor>focused_text</focusedcolor>
-				<texturefocus colordiffuse="button_focus">masks/focus.png</texturefocus>
+				<texturefocus border="3">skeleton-focus.png</texturefocus>
 				<texturenofocus />
 			</control>
 		</control>

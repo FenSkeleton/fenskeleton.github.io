@@ -40,7 +40,7 @@
 							<top>90</top>
 							<width>370</width>
 							<height>480</height>
-							<texture>dialogs/dialog-bg-nobo.png</texture>
+							<texture colordiffuse="dialog_bg">colors/white.png</texture>
 							<!-- <bordertexture border="21" infill="false">overlays/shadow.png</bordertexture> -->
 							<bordersize>20</bordersize>
 							<visible>String.IsEmpty(ListItem.Art(poster)) + [Container.Content(movies) | Container.Content(tvshows)]</visible>
@@ -74,7 +74,7 @@
 								<top>450</top>
 								<width>308</width>
 								<height>100</height>
-								<texture colordiffuse="CCFFFFFF">overlays/overlayfade2.png</texture>
+								<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 								<visible>!String.IsEmpty(ListItem.Art(poster))</visible>
 							</control>
 							<control type="label">
@@ -142,7 +142,7 @@
 							<top>90</top>
 							<width>370</width>
 							<height>480</height>
-							<texture>dialogs/dialog-bg-nobo.png</texture>
+							<texture colordiffuse="dialog_bg">colors/white.png</texture>
 							<!-- <bordertexture border="21" infill="false">overlays/shadow.png</bordertexture> -->
 							<bordersize>20</bordersize>
 							<visible>String.IsEmpty(ListItem.Art(poster)) + [Container.Content(movies) | Container.Content(tvshows)]</visible>
@@ -177,7 +177,7 @@
 								<top>450</top>
 								<width>308</width>
 								<height>100</height>
-								<texture colordiffuse="CCFFFFFF">overlays/overlayfade2.png</texture>
+								<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 								<visible>!String.IsEmpty(ListItem.Art(poster))</visible>
 							</control>
 							<control type="label">

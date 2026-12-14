@@ -60,7 +60,7 @@
 							<include>FocusBounce</include>
 							<width>396</width>
 							<height>245</height>
-							<texture colordiffuse="button_focus">masks/landscape.png</texture>
+							<texture border="3">skeleton-focus.png</texture>
 							<bordersize>15</bordersize>
 							<include>Animation_FocusTextureFade</include>
 						</control>
@@ -99,7 +99,7 @@
 						<control type="image">
 							<width>330</width>
 							<height>140</height>
-							<texture>dialogs/dialog-bg-nobo.png</texture>
+							<texture colordiffuse="dialog_bg">colors/white.png</texture>
 							<bordertexture border="21" infill="false">overlays/shadow.png</bordertexture>
 							<bordersize>20</bordersize>
 						</control>
@@ -121,7 +121,7 @@
 						<control type="image">
 							<width>330</width>
 							<height>140</height>
-							<texture>dialogs/dialog-bg-nobo.png</texture>
+							<texture colordiffuse="dialog_bg">colors/white.png</texture>
 							<bordertexture border="21" infill="false">overlays/shadow.png</bordertexture>
 							<bordersize>20</bordersize>
 						</control>

@@ -8,7 +8,7 @@
 				<top>-10</top>
 				<width>376</width>
 				<height>380</height>
-				<texture>dialogs/dialog-bg-nobo.png</texture>
+				<texture colordiffuse="dialog_bg">colors/white.png</texture>
 				<bordertexture border="21" infill="false">overlays/shadow.png</bordertexture>
 				<bordersize>20</bordersize>
 			</control>
@@ -17,7 +17,7 @@
 				<left>-4</left>
 				<width>384</width>
 				<height>388</height>
-				<texture colordiffuse="button_focus">colors/grey.png</texture>
+				<texture border="3">skeleton-focus.png</texture>
 				<bordertexture border="21" infill="false">overlays/shadow.png</bordertexture>
 				<bordersize>20</bordersize>
 				<visible>$PARAM[focused]</visible>
@@ -58,7 +58,7 @@
 				<left>-4</left>
 				<width>288</width>
 				<height>288</height>
-				<texture diffuse="masks/addons.png" colordiffuse="button_focus">colors/grey.png</texture>
+				<texture border="3">skeleton-focus.png</texture>
 				<bordersize>19</bordersize>
 				<visible>$PARAM[focused] + [Control.IsVisible(54) | Control.IsVisible(500)]</visible>
 				<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -69,7 +69,7 @@
 				<left>-4</left>
 				<width>288</width>
 				<height>288</height>
-				<texture diffuse="masks/addons.png" colordiffuse="button_focus">colors/grey.png</texture>
+				<texture border="3">skeleton-focus.png</texture>
 				<bordersize>19</bordersize>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 				<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -80,7 +80,7 @@
 				<left>-4</left>
 				<width>288</width>
 				<height>288</height>
-				<texture diffuse="masks/addons.png" colordiffuse="button_focus">colors/grey.png</texture>
+				<texture border="3">skeleton-focus.png</texture>
 				<bordersize>19</bordersize>
 				<visible>$PARAM[focused] + [Control.HasFocus(14100) | ControlGroup(400).HasFocus | Control.HasFocus(450)]</visible>
 				<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -172,7 +172,7 @@
 				<left>-4</left>
 				<width>355</width>
 				<height>291</height>
-				<texture colordiffuse="button_focus">masks/landscapeinfo.png</texture>
+				<texture border="3">skeleton-focus.png</texture>
 				<bordersize>19</bordersize>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 				<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -208,7 +208,7 @@
 				<top>133</top>
 				<width>307</width>
 				<height>70</height>
-				<texture>overlays/overlayfade1.png</texture>
+				<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 				<visible>!ListItem.IsParentFolder</visible>
 			</control>
 			<control type="image">
@@ -218,7 +218,7 @@
 				<top>133</top>
 				<width>307</width>
 				<height>70</height>
-				<texture>overlays/overlayfade1.png</texture>
+				<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 				<visible>!ListItem.IsParentFolder</visible>
 			</control>
 			<control type="image">
@@ -228,7 +228,7 @@
 				<top>133</top>
 				<width>307</width>
 				<height>70</height>
-				<texture>overlays/overlayfade1.png</texture>
+				<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 				<visible>!ListItem.IsParentFolder</visible>
 			</control>
 			<control type="label">
@@ -445,7 +445,7 @@
 				<left>-4</left>
 				<width>461</width>
 				<height>352</height>
-				<texture colordiffuse="button_focus">masks/landscapeinfo.png</texture>
+				<texture border="3">skeleton-focus.png</texture>
 				<bordersize>17</bordersize>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 				<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -481,7 +481,7 @@
 				<top>173</top>
 				<width>413</width>
 				<height>91</height>
-				<texture>overlays/overlayfade1.png</texture>
+				<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 				<visible>!ListItem.IsParentFolder</visible>
 			</control>
 			<control type="image">
@@ -491,7 +491,7 @@
 				<top>173</top>
 				<width>413</width>
 				<height>91</height>
-				<texture>overlays/overlayfade1.png</texture>
+				<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 				<visible>!ListItem.IsParentFolder</visible>
 			</control>
 			<control type="image">
@@ -501,7 +501,7 @@
 				<top>173</top>
 				<width>413</width>
 				<height>91</height>
-				<texture>overlays/overlayfade1.png</texture>
+				<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 				<visible>!ListItem.IsParentFolder</visible>
 			</control>
 			<control type="label">
@@ -709,7 +709,7 @@
 					<top>-14</top>
 					<width>243</width>
 					<height>332</height>
-					<texture colordiffuse="button_focus">masks/poster.png</texture>
+					<texture border="3">skeleton-focus.png</texture>
 					<bordersize>19</bordersize>
 					<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -720,7 +720,7 @@
 					<top>-14</top>
 					<width>243</width>
 					<height>332</height>
-					<texture colordiffuse="button_focus">masks/poster.png</texture>
+					<texture border="3">skeleton-focus.png</texture>
 					<bordersize>19</bordersize>
 					<visible>$PARAM[focused] + [Control.IsVisible(54) | Control.IsVisible(500)]</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -784,7 +784,7 @@
 					<top>-14</top>
 					<width>243</width>
 					<height>332</height>
-					<texture colordiffuse="button_focus">masks/poster.png</texture>
+					<texture border="3">skeleton-focus.png</texture>
 					<bordersize>19</bordersize>
 					<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -795,7 +795,7 @@
 					<top>-14</top>
 					<width>243</width>
 					<height>332</height>
-					<texture colordiffuse="button_focus">masks/poster.png</texture>
+					<texture border="3">skeleton-focus.png</texture>
 					<bordersize>19</bordersize>
 					<visible>$PARAM[focused] + [Control.IsVisible(54) | Control.IsVisible(500)]</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -824,7 +824,7 @@
 					<top>214</top>
 					<width>195</width>
 					<height>80</height>
-					<texture colordiffuse="CCFFFFFF">overlays/overlayfade8.png</texture>
+					<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 					<visible>!String.IsEmpty(ListItem.Art(poster))</visible>
 					<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id]) + String.IsEqual(ListItem.DBtype,movie) + !String.IsEmpty(Container($PARAM[id]).ListItem.Property(WatchedProgress)) + !Integer.IsEqual(Container($PARAM[id]).ListItem.Property(WatchedProgress),0)</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -845,7 +845,7 @@
 					<top>214</top>
 					<width>195</width>
 					<height>80</height>
-					<texture colordiffuse="CCFFFFFF">overlays/overlayfade8.png</texture>
+					<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 					<visible>!String.IsEmpty(ListItem.Art(poster))</visible>
 					<visible>$PARAM[focused] + String.IsEqual(ListItem.DBtype,movie) + !String.IsEmpty(Container($PARAM[id]).ListItem.Property(WatchedProgress)) + !Integer.IsEqual(Container($PARAM[id]).ListItem.Property(WatchedProgress),0) + [Control.IsVisible(54) | Control.IsVisible(500)]</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -870,7 +870,7 @@
 					<top>-106</top>
 					<width>195</width>
 					<height>80</height>
-					<texture colordiffuse="CCFFFFFF">overlays/overlayfade8.png</texture>
+					<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 					<visible>!String.IsEmpty(ListItem.Art(poster))</visible>
 					<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -900,7 +900,7 @@
 					<top>-106</top>
 					<width>195</width>
 					<height>80</height>
-					<texture colordiffuse="CCFFFFFF">overlays/overlayfade8.png</texture>
+					<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 					<visible>!String.IsEmpty(ListItem.Art(poster))</visible>
 					<visible>$PARAM[focused] + [Control.IsVisible(54) | Control.IsVisible(500)]</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -965,7 +965,7 @@
 					<top>-14</top>
 					<width>283</width>
 					<height>387</height>
-					<texture colordiffuse="button_focus">masks/poster.png</texture>
+					<texture border="3">skeleton-focus.png</texture>
 					<bordersize>17</bordersize>
 					<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -976,7 +976,7 @@
 					<top>-14</top>
 					<width>283</width>
 					<height>387</height>
-					<texture colordiffuse="button_focus">masks/poster.png</texture>
+					<texture border="3">skeleton-focus.png</texture>
 					<bordersize>17</bordersize>
 					<visible>$PARAM[focused] + [Control.IsVisible(54) | Control.IsVisible(500)]</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -1041,7 +1041,7 @@
 					<top>-14</top>
 					<width>283</width>
 					<height>387</height>
-					<texture colordiffuse="button_focus">masks/poster.png</texture>
+					<texture border="3">skeleton-focus.png</texture>
 					<bordersize>17</bordersize>
 					<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -1052,7 +1052,7 @@
 					<top>-14</top>
 					<width>283</width>
 					<height>387</height>
-					<texture colordiffuse="button_focus">masks/poster.png</texture>
+					<texture border="3">skeleton-focus.png</texture>
 					<bordersize>17</bordersize>
 					<visible>$PARAM[focused] + [Control.IsVisible(54) | Control.IsVisible(500)]</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -1081,7 +1081,7 @@
 					<top>252</top>
 					<width>235</width>
 					<height>97</height>
-					<texture colordiffuse="CCFFFFFF">overlays/overlayfade8.png</texture>
+					<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 					<visible>!String.IsEmpty(ListItem.Art(poster))</visible>
 					<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id]) + String.IsEqual(ListItem.DBtype,movie) + !String.IsEmpty(Container($PARAM[id]).ListItem.Property(WatchedProgress)) + !Integer.IsEqual(Container($PARAM[id]).ListItem.Property(WatchedProgress),0)</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -1102,7 +1102,7 @@
 					<top>252</top>
 					<width>235</width>
 					<height>97</height>
-					<texture colordiffuse="CCFFFFFF">overlays/overlayfade8.png</texture>
+					<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 					<visible>!String.IsEmpty(ListItem.Art(poster))</visible>
 					<visible>$PARAM[focused] + String.IsEqual(ListItem.DBtype,movie) + !String.IsEmpty(Container($PARAM[id]).ListItem.Property(WatchedProgress)) + !Integer.IsEqual(Container($PARAM[id]).ListItem.Property(WatchedProgress),0) + [Control.IsVisible(54) | Control.IsVisible(500)]</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -1149,7 +1149,7 @@
 					<top>-68</top>
 					<width>235</width>
 					<height>97</height>
-					<texture colordiffuse="CCFFFFFF">overlays/overlayfade8.png</texture>
+					<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 					<visible>!String.IsEmpty(ListItem.Art(poster))</visible>
 					<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>
@@ -1179,7 +1179,7 @@
 					<top>-68</top>
 					<width>235</width>
 					<height>97</height>
-					<texture colordiffuse="CCFFFFFF">overlays/overlayfade8.png</texture>
+					<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 					<visible>!String.IsEmpty(ListItem.Art(poster))</visible>
 					<visible>$PARAM[focused] + [Control.IsVisible(54) | Control.IsVisible(500)]</visible>
 					<include condition="$PARAM[focused]">Animation_FocusTextureFade</include>

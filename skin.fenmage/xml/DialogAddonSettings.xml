@@ -36,7 +36,7 @@
 				<align>center</align>
 				<aligny>center</aligny>
 				<font>font25_title</font>
-				<texturefocus colordiffuse="button_focus">masks/categorywidget.png</texturefocus>
+				<texturefocus border="3">skeleton-focus.png</texturefocus>
 				<texturenofocus colordiffuse="button_focus2">masks/categorywidget-unfocused.png</texturenofocus>
 			</control>
 			<control type="grouplist" id="5">
@@ -78,7 +78,7 @@
 			<control type="image" id="11">
 				<description>separator image</description>
 				<height>3</height>
-				<texture colordiffuse="button_focus" border="3">dialogs/separator-grey.png</texture>
+				<texture colordiffuse="border_alpha" border="3">dialogs/separator-grey.png</texture>
 			</control>
 			<control type="edit" id="12">
 				<include>DefaultSettingButton</include>
@@ -130,7 +130,7 @@
 				<textoffsety>0</textoffsety>
 				<textcolor>unfocused_text</textcolor>
 				<focusedcolor>focused_text</focusedcolor>
-				<texturefocus colordiffuse="button_focus">masks/categorywidget.png</texturefocus>
+				<texturefocus border="3">skeleton-focus.png</texturefocus>
 				<texturenofocus />
 				<radioposx>40</radioposx>
 				<radioposy>0</radioposy>

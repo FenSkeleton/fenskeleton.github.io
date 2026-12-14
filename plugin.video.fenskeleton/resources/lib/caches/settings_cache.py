@@ -52,6 +52,11 @@ class SettingsCache:
 		for item in settings_list: self.set_memory_cache(item[0], item[3] or item[2])
 
 	def set_memory_cache(self, setting_id, setting_value):
+		# Render legacy dark panels with the current palette without rewriting saved preferences.
+		if setting_id == 'window_theme' and setting_value and setting_value[2:] == '1F2020':
+			setting_value = setting_value[:2] + '1E2E42'
+		elif setting_id == 'window_theme_contrast' and setting_value == 'FF4F4F4F':
+			setting_value = 'FF243649'
 		kodi_utils.set_property('fenskeleton.%s' % setting_id, setting_value)
 
 	def delete_memory_cache(self, setting_id):
@@ -106,7 +111,11 @@ def sync_settings(params={}):
 	except: pass
 	if currentsettings:
 		c_settings = currentsettings.items()
-		for k, v  in c_settings: settings_cache.set_memory_cache(k, v)
+		for k, v in c_settings:
+			# The original Dark and Medium presets shared the initial contrast value.
+			if k == 'window_theme_contrast' and v == 'FF4a4347' and currentsettings.get('window_theme_name', 'Dark') == 'Dark':
+				v = 'FF243649'
+			settings_cache.set_memory_cache(k, v)
 	for item in d_settings:
 		setting_id = item['setting_id']
 		if setting_id in currentsettings: continue
@@ -210,7 +219,7 @@ def default_settings():
 {'setting_id': 'limit_concurrent_threads', 'setting_type': 'boolean', 'setting_default': 'false'},
 {'setting_id': 'max_threads', 'setting_type': 'action', 'setting_default': '60', 'min_value': '10', 'max_value': '250'},
 #==================== Window Theme
-{'setting_id': 'window_theme', 'setting_type': 'string', 'setting_default': 'CC1F2020'},
+{'setting_id': 'window_theme', 'setting_type': 'string', 'setting_default': 'CC1E2E42'},
 {'setting_id': 'window_theme_opacity', 'setting_type': 'string', 'setting_default': 'CC'},
 #==================== Manage Updates
 {'setting_id': 'update.action', 'setting_type': 'action', 'setting_default': '0', 'settings_options': {'0': 'Prompt', '1': 'Automatic', '2': 'Notification', '3': 'Off'}},
@@ -554,7 +563,7 @@ def default_settings():
 {'setting_id': 'results.limit_number_quality_name', 'setting_type': 'string', 'setting_default': 'Off'},
 {'setting_id': 'results.limit_number_total_name', 'setting_type': 'string', 'setting_default': 'Off'},
 {'setting_id': 'rpdb_format_name', 'setting_type': 'string', 'setting_default': 'Default'},
-{'setting_id': 'window_theme_contrast', 'setting_type': 'string', 'setting_default': 'FF4a4347'},
+{'setting_id': 'window_theme_contrast', 'setting_type': 'string', 'setting_default': 'FF243649'},
 {'setting_id': 'window_theme_name', 'setting_type': 'string', 'setting_default': 'Dark'},
 {'setting_id': 'window_theme_opacity_name', 'setting_type': 'string', 'setting_default': '80%'},
 {'setting_id': 'external_scraper.module', 'setting_type': 'string', 'setting_default': 'empty_setting'},

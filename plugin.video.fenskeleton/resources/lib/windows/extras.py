@@ -32,7 +32,6 @@ class Extras(BaseDialog):
 		self.text_list_ids = (self.reviews_id, self.trivia_id, self.blunders_id, self.parentsguide_id, self.comments_id)
 		self.open_folder_list_ids = (self.in_lists_id,)
 		self.empty_poster = kodi_utils.get_icon('box_office')
-		self.addon_fanart = kodi_utils.addon_fanart()
 		self.button_label_values = kodi_utils.extras_button_label_values()
 		self.set_starting_constants(kwargs)
 		self.set_properties()
@@ -619,7 +618,6 @@ class Extras(BaseDialog):
 			except: pass
 
 	def set_artwork(self):
-		self.set_image(202, self.fanart)
 		if self.clearlogo: self.set_image(201, self.clearlogo)
 		else: self.setProperty('clearlogo', 'false')
 		self.set_image(200, self.poster)
@@ -847,7 +845,6 @@ class Extras(BaseDialog):
 		rpdb_info = settings.rpdb_info('extras')
 		self.rpdb_api_key, self.rpdb_format = rpdb_info['rpdb_api_key'], rpdb_info['rpdb_format']
 		self.poster = self.meta_get('poster') or self.empty_poster
-		self.fanart = self.meta_get('fanart') or self.addon_fanart
 		self.clearlogo = self.meta_get('clearlogo') or ''
 		self.landscape = self.meta_get('landscape') or ''
 		self.rating = str(round(self.meta_get('rating'), 1)) if self.meta_get('rating') not in ('', '%', 0, 0.0, None) else None

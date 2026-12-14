@@ -6,7 +6,7 @@
             <top>0</top>
             <width>1920</width>
             <height>1080</height>
-            <texture colordiffuse="FF000000">fenskeleton_common/white.png</texture>
+            <texture colordiffuse="FF111B2B">fenskeleton_common/white.png</texture>
             <animation effect="fade" end="85" time="120">WindowOpen</animation>
         </control>
         <control type="group">
@@ -39,7 +39,7 @@
                     <height>45</height>
                     <align>left</align>
                     <aspectratio aligny="top">keep</aspectratio>
-                    <texture>$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
+                    <texture colordiffuse="FF7DD3FC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
                 </control>
                 <control type="label">
                     <visible>!String.IsEqual(Window().Property(narrow_window),true)</visible>
@@ -48,8 +48,8 @@
                     <left>110</left>
                     <height>20</height>
                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                    <textcolor>FFCCCCCC</textcolor>
-                    <shadowcolor>FF000000</shadowcolor>
+                    <textcolor>FFFFFFFF</textcolor>
+                    <shadowcolor>FF111B2B</shadowcolor>
                     <align>center</align>
                     <label>[UPPERCASE][B]$INFO[Window().Property(heading)][/B][/UPPERCASE]</label>
                 </control>
@@ -60,8 +60,8 @@
                     <left>110</left>
                     <height>20</height>
                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                    <textcolor>FFCCCCCC</textcolor>
-                    <shadowcolor>FF000000</shadowcolor>
+                    <textcolor>FFFFFFFF</textcolor>
+                    <shadowcolor>FF111B2B</shadowcolor>
                     <align>center</align>
                     <label>[UPPERCASE][B]$INFO[Window().Property(heading)][/B][/UPPERCASE]</label>
                 </control>
@@ -113,7 +113,7 @@
                         <top>45</top>
                         <height>5</height>
                         <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                        <textcolor>FFCCCCCC</textcolor>
+                        <textcolor>FFFFFFFF</textcolor>
                         <aligny>center</aligny>
                         <label>[UPPERCASE]$INFO[ListItem.Property(line1)][/UPPERCASE]</label>
                         <scroll>false</scroll>
@@ -127,7 +127,7 @@
                             <top>25</top>
                             <height>5</height>
                             <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                            <textcolor>FFCCCCCC</textcolor>
+                            <textcolor>FFFFFFFF</textcolor>
                             <aligny>center</aligny>
                             <label>[UPPERCASE][B]$INFO[ListItem.Property(line1)][/B][/UPPERCASE]</label>
                             <scroll>false</scroll>
@@ -136,7 +136,7 @@
                             <top>60</top>
                             <height>5</height>
                             <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                            <textcolor>FFA9A8A8</textcolor>
+                            <textcolor>FF94A3B8</textcolor>
                             <aligny>center</aligny>
                             <label>[UPPERCASE][I]$INFO[ListItem.Property(line2)][/I][/UPPERCASE]</label>
                             <scroll>false</scroll>
@@ -157,7 +157,7 @@
                     <control type="image">
                         <animation effect="fade" start="100" end="50" time="0" condition="!Control.HasFocus(2025)">Conditional</animation>
                         <width>700</width>
-                        <texture colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texture>
+                        <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
                     </control>
                     <control type="label">
                         <description>Only Line1</description>
@@ -167,7 +167,7 @@
                         <height>5</height>
                         <width max="632">auto</width>
                         <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                        <textcolor>FF1F2020</textcolor>
+                        <textcolor>FFFFFFFF</textcolor>
                         <aligny>center</aligny>
                         <label>[UPPERCASE]$INFO[ListItem.Property(line1)][/UPPERCASE]</label>
                         <scroll>Control.HasFocus(2000)</scroll>
@@ -181,7 +181,7 @@
                             <top>25</top>
                             <height>5</height>
                             <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                            <textcolor>FF1F2020</textcolor>
+                            <textcolor>FFFFFFFF</textcolor>
                             <aligny>center</aligny>
                             <label>[UPPERCASE][B]$INFO[ListItem.Property(line1)][/B][/UPPERCASE]</label>
                             <scroll>Control.HasFocus(2000)</scroll>
@@ -190,7 +190,7 @@
                             <top>60</top>
                             <height>5</height>
                             <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                            <textcolor>FF4a4347</textcolor>
+                            <textcolor>FF243649</textcolor>
                             <aligny>center</aligny>
                             <label>[UPPERCASE][I]$INFO[ListItem.Property(line2)][/I][/UPPERCASE]</label>
                             <scroll>Control.HasFocus(2000)</scroll>
@@ -222,9 +222,9 @@
                     <onright>2025</onright>
                     <label>OK</label>
                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                    <textcolor>FFCCCCCC</textcolor>
-                    <focusedcolor>FF1F2020</focusedcolor>
-                    <texturefocus colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texturefocus>
+                    <textcolor>FFFFFFFF</textcolor>
+                    <focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
                     <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme_contrast)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                     <align>center</align>
                     <aligny>center</aligny>
@@ -240,9 +240,9 @@
                     <onright>2025</onright>
                     <label>Cancel</label>
                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                    <textcolor>FFCCCCCC</textcolor>
-                    <focusedcolor>FF1F2020</focusedcolor>
-                    <texturefocus colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texturefocus>
+                    <textcolor>FFFFFFFF</textcolor>
+                    <focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
                     <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme_contrast)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                     <align>center</align>
                     <aligny>center</aligny>
@@ -258,9 +258,9 @@
                     <onright>2025</onright>
                     <label>Select All</label>
                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                    <textcolor>FFCCCCCC</textcolor>
-                    <focusedcolor>FF1F2020</focusedcolor>
-                    <texturefocus colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texturefocus>
+                    <textcolor>FFFFFFFF</textcolor>
+                    <focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
                     <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme_contrast)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                     <align>center</align>
                     <aligny>center</aligny>
@@ -277,9 +277,9 @@
                     <onright>2025</onright>
                     <label>Deselect All</label>
                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                    <textcolor>FFCCCCCC</textcolor>
-                    <focusedcolor>FF1F2020</focusedcolor>
-                    <texturefocus colordiffuse="FFCCCCCC" border="30">fenskeleton_common/circle.png</texturefocus>
+                    <textcolor>FFFFFFFF</textcolor>
+                    <focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
                     <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme_contrast)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                     <align>center</align>
                     <aligny>center</aligny>
@@ -291,9 +291,9 @@
                 <left>740</left>
                 <width>10</width>
                 <height>720</height>
-                <texturesliderbackground colordiffuse="FF1F2020">fenskeleton_common/white.png</texturesliderbackground>
-                <texturesliderbar colordiffuse="FF555556">fenskeleton_common/white.png</texturesliderbar>
-                <texturesliderbarfocus colordiffuse="FFCCCCCC">fenskeleton_common/white.png</texturesliderbarfocus>
+                <texturesliderbackground colordiffuse="FF243649">fenskeleton_common/white.png</texturesliderbackground>
+                <texturesliderbar colordiffuse="FF94A3B8">fenskeleton_common/white.png</texturesliderbar>
+                <texturesliderbarfocus colordiffuse="FF7DD3FC">fenskeleton_common/white.png</texturesliderbarfocus>
                 <onleft>2025</onleft>
                 <onright>10</onright>
                 <showonepage>false</showonepage>

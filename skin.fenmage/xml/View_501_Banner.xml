@@ -76,7 +76,7 @@
 							<top>13</top>
 							<width>834</width>
 							<height>169.5</height>
-							<texture border="8" colordiffuse="button_focus">masks/banner.png</texture>
+							<texture border="3">skeleton-focus.png</texture>
 						</control>
 						<control type="image">
 							<left>0</left>
@@ -106,7 +106,7 @@
 								<top>75</top>
 								<width>818</width>
 								<height>100</height>
-								<texture>overlays/overlayfadebanner.png</texture>
+								<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 								<animation effect="fade" start="0" end="80" time="50">Focus</animation>
 								<visible>!Listitem.IsParentFolder</visible>
 							</control>

@@ -42,7 +42,7 @@
 					<width>526</width>
 					<height>801</height>
 					<aspectratio>stretch</aspectratio>
-					<texture diffuse="masks/poster-50.png" colordiffuse="FF555555">DefaultVideo.png</texture>
+					<texture diffuse="masks/poster-50.png" colordiffuse="accent_color">DefaultVideo.png</texture>
 				</control>
 				<control type="image">
 					<left>10</left>
@@ -79,7 +79,7 @@
 						<onleft>4000</onleft>
 						<onright>4000</onright>
 						<ondown>5000</ondown>
-						<texturefocus colordiffuse="button_focus" border="21">masks/landscape.png</texturefocus>
+						<texturefocus border="3">skeleton-focus.png</texturefocus>
 						<texturenofocus colordiffuse="button_focus2" border="21">masks/landscape-unfocused.png</texturenofocus>
 						<visible>Integer.IsGreater(Container(4000).NumItems,0)</visible>
 					</control>
@@ -352,7 +352,7 @@
 								<width>196</width>
 								<height>287</height>
 								<include>FocusBounce</include>
-								<texture colordiffuse="button_focus">masks/poster.png</texture>
+								<texture border="3">skeleton-focus.png</texture>
 							</control>
 							<control type="image">
 								<top>20</top>
@@ -423,7 +423,7 @@
 								<width>184</width>
 								<height>180</height>
 								<bottom>10</bottom>
-								<texture>overlays/overlayfade.png</texture>
+								<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 								<animation effect="fade" start="100" end="80" time="0" condition="true">Conditional</animation>
 							</control>
 							<control type="textbox">
@@ -465,7 +465,7 @@
 								<width>184</width>
 								<height>180</height>
 								<bottom>10</bottom>
-								<texture>overlays/overlayfade.png</texture>
+								<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 								<animation effect="fade" start="100" end="80" time="0" condition="true">Conditional</animation>
 							</control>
 							<control type="textbox">
@@ -484,7 +484,7 @@
 								<top>16</top>
 								<width>190</width>
 								<height>285</height>
-								<texture border="8" colordiffuse="button_focus">buttons/thumbnail_focused.png</texture>
+								<texture border="3">skeleton-focus.png</texture>
 							</control>
 						</control>
 					</focusedlayout>

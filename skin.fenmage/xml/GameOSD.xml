@@ -139,7 +139,7 @@
 						</itemlayout>
 						<focusedlayout condition="!Control.IsVisible(2200)" width="700" height="80">
 							<control type="image">
-								<texture colordiffuse="button_focus">masks/focus.png</texture>
+								<texture border="3">skeleton-focus.png</texture>
 								<visible>Control.HasFocus(1103)</visible>
 							</control>
 							<control type="image">
@@ -171,7 +171,7 @@
 						</focusedlayout>
 						<focusedlayout condition="Control.IsVisible(2200)" width="688" height="80">
 							<control type="image">
-								<texture colordiffuse="button_focus">masks/focus.png</texture>
+								<texture border="3">skeleton-focus.png</texture>
 								<visible>Control.HasFocus(1103)</visible>
 							</control>
 							<control type="image">

@@ -52,7 +52,7 @@
 					<align>center</align>
 					<aligny>center</aligny>
 					<font>font25_title</font>
-					<texturefocus colordiffuse="button_focus">masks/focus.png</texturefocus>
+					<texturefocus border="3">skeleton-focus.png</texturefocus>
 					<texturenofocus />
 				</control>
 			</control>
@@ -102,7 +102,7 @@
 					<align>center</align>
 					<aligny>center</aligny>
 					<font>font27</font>
-					<texturefocus colordiffuse="button_focus">masks/focus.png</texturefocus>
+					<texturefocus border="3">skeleton-focus.png</texturefocus>
 					<texturenofocus />
 				</control>
 				<control type="label" id="8">
@@ -118,7 +118,7 @@
 				<control type="image" id="9">
 					<description>Feature separator image</description>
 					<height>3</height>
-					<texture colordiffuse="button_focus" border="3">dialogs/separator-grey.png</texture>
+					<texture colordiffuse="border_alpha" border="3">dialogs/separator-grey.png</texture>
 				</control>
 			</control>
 			<control type="grouplist" id="9001">

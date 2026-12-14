@@ -1205,7 +1205,7 @@
 							<include>FocusBounce</include>
 							<width>347</width>
 							<height>120</height>
-							<texture colordiffuse="button_focus">masks/categorywidget.png</texture>
+							<texture border="3">skeleton-focus.png</texture>
 							<bordersize>17</bordersize>
 							<include>Animation_FocusTextureFade</include>
 							<visible>Control.HasFocus($PARAM[list_id])</visible>
@@ -1325,7 +1325,7 @@
 							<include>FocusBounce</include>
 							<width>347</width>
 							<height>120</height>
-							<texture colordiffuse="button_focus">masks/categorywidget.png</texture>
+							<texture border="3">skeleton-focus.png</texture>
 							<bordersize>17</bordersize>
 							<include>Animation_FocusTextureFade</include>
 							<visible>Control.HasFocus($PARAM[list_id])</visible>
@@ -1407,7 +1407,7 @@
 							<textoffsetx>40</textoffsetx>
 							<onclick>$PARAM[button_onclick]</onclick>
 							<align>center</align>
-							<texturefocus border="40" colordiffuse="button_focus">buttons/dfo.png</texturefocus>
+							<texturefocus border="3">skeleton-focus.png</texturefocus>
 							<texturenofocus border="40" colordiffuse="button_focus2">buttons/dnfo.png</texturenofocus>
 							<focusedcolor>focused_text</focusedcolor>
 							<visible>$PARAM[visible_1]</visible>
@@ -1421,7 +1421,7 @@
 							<onclick>$PARAM[button2_onclick]</onclick>
 							<onclick>SetFocus(9000)</onclick>
 							<align>center</align>
-							<texturefocus border="40" colordiffuse="button_focus">buttons/dfo.png</texturefocus>
+							<texturefocus border="3">skeleton-focus.png</texturefocus>
 							<texturenofocus border="40" colordiffuse="button_focus2" >buttons/dnfo.png</texturenofocus>
 							<focusedcolor>focused_text</focusedcolor>
 							<visible>$PARAM[visible_2] + Window.IsActive(home)</visible>
@@ -1435,7 +1435,7 @@
 							<onclick>$PARAM[button3_onclick]</onclick>
 							<onclick>SetFocus(9000)</onclick>
 							<align>center</align>
-							<texturefocus border="40" colordiffuse="button_focus">buttons/dfo.png</texturefocus>
+							<texturefocus border="3">skeleton-focus.png</texturefocus>
 							<texturenofocus border="40" colordiffuse="button_focus2" >buttons/dnfo.png</texturenofocus>
 							<focusedcolor>focused_text</focusedcolor>
 							<visible>$PARAM[visible_3] + Window.IsActive(1121)</visible>
@@ -1637,7 +1637,7 @@
 							<include>FocusBounce</include>
 							<width>279</width>
 							<height>297</height>
-							<texture diffuse="masks/addons.png" colordiffuse="button_focus">colors/grey.png</texture>
+							<texture border="3">skeleton-focus.png</texture>
 							<bordersize>15</bordersize>
 							<include>Animation_FocusTextureFade</include>
 							<visible>Control.HasFocus($PARAM[list_id])</visible>
@@ -1770,7 +1770,7 @@
 							<top>20</top>
 							<width>254</width>
 							<height>280</height>
-							<texture diffuse="masks/addons.png" colordiffuse="button_focus">colors/grey.png</texture>
+							<texture border="3">skeleton-focus.png</texture>
 							<bordersize>15</bordersize>
 							<visible>Control.HasFocus($PARAM[list_id])</visible>
 							<include>Animation_FocusTextureFade</include>
@@ -2041,7 +2041,7 @@
 				<top>100</top>
 				<width>1820</width>
 				<height>920</height>
-				<texture>dialogs/dialog-bg-nobo.png</texture>
+				<texture colordiffuse="dialog_bg">colors/white.png</texture>
 				<bordertexture border="21" infill="false">overlays/shadow.png</bordertexture>
 				<bordersize>20</bordersize>
 			</control>

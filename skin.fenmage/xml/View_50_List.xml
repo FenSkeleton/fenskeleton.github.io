@@ -600,7 +600,7 @@
 					<top>140</top>
 					<width>540</width>
 					<height>270</height>
-					<texture>overlays/overlayfade.png</texture>
+					<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 					<visible>!ListItem.IsParentFolder</visible>
 					<visible>String.IsEqual(ListItem.DbType,episode) + !String.IsEmpty(ListItem.Art(clearlogo))</visible>
 				</control>

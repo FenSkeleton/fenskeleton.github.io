@@ -131,7 +131,7 @@
 					<top>570</top>
 					<width>476</width>
 					<height>150</height>
-					<texture colordiffuse="CCFFFFFF">overlays/overlayfade51.png</texture>
+					<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 					<visible>String.IsEqual(ListItem.DBtype,movie) + !String.IsEmpty(Container($PARAM[id]).ListItem.Property(WatchedProgress)) + !Integer.IsEqual(Container($PARAM[id]).ListItem.Property(WatchedProgress),0)</visible>
 				</control>
 				<control type="label">
@@ -167,7 +167,7 @@
 					<top>570</top>
 					<width>476</width>
 					<height>150</height>
-					<texture colordiffuse="CCFFFFFF">overlays/overlayfade51.png</texture>
+					<texture colordiffuse="primary_content_panel_bg">colors/white.png</texture>
 					<visible>!String.IsEmpty(ListItem.Art(poster))</visible>
 				</control>
 				<control type="label">

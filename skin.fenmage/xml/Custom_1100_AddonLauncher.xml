@@ -4,18 +4,6 @@
 	<backgroundcolor>background</backgroundcolor>
 	<controls>
 		<include>DefaultBackground</include>
-		<control type="multiimage">
-			<depth>DepthBackground</depth>
-			<include>FullScreenDimensions</include>
-			<aspectratio>scale</aspectratio>
-			<fadetime>600</fadetime>
-			<animation effect="zoom" center="auto" end="102,102" time="0" condition="Integer.IsGreater(System.StereoscopicMode,0)">conditional</animation>
-			<animation effect="fade" start="0" end="100" time="400">WindowOpen</animation>
-			<animation effect="fade" start="100" end="0" time="300">WindowClose</animation>
-			<animation effect="fade" time="400">VisibleChange</animation>
-			<imagepath background="true" colordiffuse="bg_overlay">$VAR[AddonsFanartVar]</imagepath>
-			<visible>!Player.HasMedia</visible>
-		</control>
 		<control type="group">
 			<animation effect="fade" start="100" end="0" time="200" tween="sine" condition="$EXP[infodialog_active]">Conditional</animation>
 			<control type="group" id="400">
@@ -96,7 +84,7 @@
 							<left>25</left>
 							<right>25</right>
 							<bottom>0</bottom>
-							<texture colordiffuse="button_focus">masks/focus.png</texture>
+							<texture border="3">skeleton-focus.png</texture>
 							<animation effect="fade" start="100" end="0" time="0" condition="!Control.HasFocus(9000)">Conditional</animation>
 						</control>
 						<control type="label">
@@ -214,16 +202,16 @@
 					<label/>
 					<textoffsetx>40</textoffsetx>
 					<textwidth>230</textwidth>
-					<texturefocus colordiffuse="button_focus">buttons/roundbutton-fo.png</texturefocus>
+					<texturefocus border="3">skeleton-focus.png</texturefocus>
 					<texturenofocus />
 					<radioposx>39</radioposx>
 					<radioposy>0</radioposy>
 					<radiowidth>40</radiowidth>
 					<radioheight>40</radioheight>
-					<textureradioonfocus colordiffuse="focused_text">icons/submenu/add-ons.png</textureradioonfocus>
-					<textureradioonnofocus colordiffuse="unfocused_text">icons/submenu/add-ons.png</textureradioonnofocus>
-					<textureradioofffocus colordiffuse="focused_text">icons/submenu/add-ons.png</textureradioofffocus>
-					<textureradiooffnofocus colordiffuse="unfocused_text">icons/submenu/add-ons.png</textureradiooffnofocus>
+					<textureradioonfocus colordiffuse="accent_color">icons/submenu/add-ons.png</textureradioonfocus>
+					<textureradioonnofocus colordiffuse="accent_color">icons/submenu/add-ons.png</textureradioonnofocus>
+					<textureradioofffocus colordiffuse="accent_color">icons/submenu/add-ons.png</textureradioofffocus>
+					<textureradiooffnofocus colordiffuse="accent_color">icons/submenu/add-ons.png</textureradiooffnofocus>
 				</control>
 				<control type="radiobutton" id="802">
 					<include>FocusBounce</include>
@@ -237,17 +225,17 @@
 					<label/>
 					<textoffsetx>40</textoffsetx>
 					<textwidth>230</textwidth>
-					<texturefocus border="30" colordiffuse="button_focus">buttons/dialogbutton-fo.png</texturefocus>
+					<texturefocus border="3">skeleton-focus.png</texturefocus>
 					<texturenofocus />
 					<radioposx>35</radioposx>
 					<radioposy>0</radioposy>
 					<radiowidth>40</radiowidth>
 					<radioheight>40</radioheight>
 					<enable>Integer.IsGreater(Container(8000).NumItems,0)</enable>
-					<textureradioonfocus colordiffuse="focused_text">icons/submenu/updatelibrary.png</textureradioonfocus>
-					<textureradioonnofocus colordiffuse="unfocused_text">icons/submenu/updatelibrary.png</textureradioonnofocus>
-					<textureradioofffocus colordiffuse="focused_text">icons/submenu/updatelibrary.png</textureradioofffocus>
-					<textureradiooffnofocus colordiffuse="unfocused_text">icons/submenu/updatelibrary.png</textureradiooffnofocus>
+					<textureradioonfocus colordiffuse="accent_color">icons/submenu/updatelibrary.png</textureradioonfocus>
+					<textureradioonnofocus colordiffuse="accent_color">icons/submenu/updatelibrary.png</textureradioonnofocus>
+					<textureradioofffocus colordiffuse="accent_color">icons/submenu/updatelibrary.png</textureradioofffocus>
+					<textureradiooffnofocus colordiffuse="accent_color">icons/submenu/updatelibrary.png</textureradiooffnofocus>
 					<textureradioondisabled colordiffuse="disabled">icons/submenu/updatelibrary.png</textureradioondisabled>
 					<textureradiooffdisabled colordiffuse="disabled">icons/submenu/updatelibrary.png</textureradiooffdisabled>
 				</control>
@@ -262,7 +250,7 @@
 					<label/>
 					<textoffsetx>40</textoffsetx>
 					<textwidth>230</textwidth>
-					<texturefocus colordiffuse="button_focus">buttons/roundbutton-fo.png</texturefocus>
+					<texturefocus border="3">skeleton-focus.png</texturefocus>
 					<texturenofocus />
 					<radioposx>40</radioposx>
 					<radioposy>0</radioposy>

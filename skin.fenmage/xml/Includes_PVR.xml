@@ -132,7 +132,7 @@
 					<top>0</top>
 					<right>25</right>
 					<animation effect="fade" start="100" end="0" time="0">UnFocus</animation>
-					<texture colordiffuse="button_focus">masks/focus.png</texture>
+					<texture border="3">skeleton-focus.png</texture>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
 				</control>
 				<control type="progress">
@@ -220,7 +220,7 @@
 					<left>0</left>
 					<right>0</right>
 					<bottom>0</bottom>
-					<texture colordiffuse="button_focus">masks/focus.png</texture>
+					<texture border="3">skeleton-focus.png</texture>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
 				</control>
 				<control type="image">
@@ -576,7 +576,7 @@
 						<height>60</height>
 						<font>font32_title</font>
 						<label>$INFO[ListItem.ChannelNumberLabel]</label>
-						<textcolor>darkgrey</textcolor>
+						<textcolor>unfocused_text</textcolor>
 						<align>center</align>
 						<aligny>center</aligny>
 					</control>
@@ -586,7 +586,7 @@
 						<height>60</height>
 						<font>font13</font>
 						<label>$INFO[ListItem.ChannelName]</label>
-						<textcolor>darkgrey</textcolor>
+						<textcolor>unfocused_text</textcolor>
 						<aligny>center</aligny>
 						<textoffsetx>10</textoffsetx>
 					</control>
@@ -655,7 +655,7 @@
 						<left>2</left>
 						<width>54</width>
 						<height>54</height>
-						<texture colordiffuse="button_focus">masks/focus-PVR.png</texture>
+						<texture border="3">skeleton-focus.png</texture>
 						<visible>Control.HasFocus($PARAM[control_id])</visible>
 					</control>
 					<!-- unfocused grid (back) -->

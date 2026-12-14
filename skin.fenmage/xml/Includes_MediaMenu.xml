@@ -10,9 +10,9 @@
 		<textcolor>unfocused_text</textcolor>
 		<focusedcolor>focused_text</focusedcolor>
 		<invalidcolor>invalid</invalidcolor>
-		<texturefocus colordiffuse="button_focus">masks/focus.png</texturefocus>
+		<texturefocus border="3">skeleton-focus.png</texturefocus>
 		<texturenofocus />
-		<alttexturefocus colordiffuse="button_focus">masks/focus.png</alttexturefocus>
+		<alttexturefocus border="3">skeleton-focus.png</alttexturefocus>
 		<alttexturenofocus></alttexturenofocus>
 	</include>
 	<include name="PVRQuickNavItemsCommon">
@@ -24,7 +24,7 @@
 				<align>center</align>
 				<aligny>center</aligny>
 				<font></font>
-				<texturefocus colordiffuse="button_focus">buttons/roundbutton-fo.png</texturefocus>
+				<texturefocus border="3">skeleton-focus.png</texturefocus>
 				<texturenofocus />
 				<radioposx>26</radioposx>
 				<radioposy>0</radioposy>
@@ -282,7 +282,7 @@
 			<top>0</top>
 			<width>770</width>
 			<height>100%</height>
-			<texture colordiffuse="button_focus" border="0,0,52,0">lists/contentpanel-fade.png</texture>
+			<texture colordiffuse="secondary_background">colors/white.png</texture>
 		</control>
 		<control type="button" id="6131">
 			<left>0</left>

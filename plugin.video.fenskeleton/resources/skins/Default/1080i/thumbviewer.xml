@@ -7,16 +7,7 @@
             <top>0</top>
             <width>1920</width>
             <height>1080</height>
-            <texture colordiffuse="FF000000">fenskeleton_common/white.png</texture>
-        </control>
-        <control type="image">
-            <left>0</left>
-            <top>0</top>
-            <width>1920</width>
-            <height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture>$INFO[Window.Property(fanart)]</texture>
-            <animation effect="fade" end="35" time="120">WindowOpen</animation>
+            <texture colordiffuse="FF111B2B">fenskeleton_common/white.png</texture>
         </control>
         <control type="group">
             <animation effect="fade" end="100" time="200">WindowOpen</animation>
@@ -27,7 +18,7 @@
                     <width>60</width>
                     <height>60</height>
                     <aspectratio aligny="top">keep</aspectratio>
-                    <texture>$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
+                    <texture colordiffuse="FF7DD3FC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
                 </control>
                 <control type="label">
                     <top>20</top>
@@ -35,7 +26,7 @@
                     <width max="300">auto</width>
                     <height>20</height>
                     <font>font37</font> <!-- Fenlight-Skeleton_38 -->
-                    <textcolor>FFCCCCCC</textcolor>
+                    <textcolor>FFFFFFFF</textcolor>
                     <align>right</align>
                     <aligny>center</aligny>
                     <label>[B]$INFO[System.Time][/B]</label>
@@ -46,7 +37,7 @@
                     <width max="350">auto</width>
                     <height>20</height>
                     <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                    <textcolor>FFCCCCCC</textcolor>
+                    <textcolor>FFFFFFFF</textcolor>
                     <align>right</align>
                     <aligny>center</aligny>
                     <label>$INFO[System.Date]</label>
@@ -101,7 +92,7 @@
                             <top>0</top>
                             <width>320</width>
                             <height>320</height>
-                            <texture colordiffuse="FFCCCCCC" border="12">fenskeleton_common/panel-256-box.png</texture>
+                            <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
                         </control>
                         <control type="image">
                             <left>10</left>
@@ -121,9 +112,9 @@
                 <height>940</height>
                 <onleft>2000</onleft>
                 <onright>2000</onright>
-                <texturesliderbackground colordiffuse="FF1F2020">fenskeleton_common/white.png</texturesliderbackground>
-                <texturesliderbar colordiffuse="FF555556">fenskeleton_common/white.png</texturesliderbar>
-                <texturesliderbarfocus colordiffuse="FFCCCCCC">fenskeleton_common/white.png</texturesliderbarfocus>
+                <texturesliderbackground colordiffuse="FF243649">fenskeleton_common/white.png</texturesliderbackground>
+                <texturesliderbar colordiffuse="FF94A3B8">fenskeleton_common/white.png</texturesliderbar>
+                <texturesliderbarfocus colordiffuse="FF7DD3FC">fenskeleton_common/white.png</texturesliderbarfocus>
                 <showonepage>false</showonepage>
                 <orientation>vertical</orientation>
                 <visible>Control.IsVisible(2000)</visible>

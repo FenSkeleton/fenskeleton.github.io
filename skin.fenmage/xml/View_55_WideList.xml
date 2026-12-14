@@ -278,7 +278,7 @@
 			<control type="image">
 				<left>0</left>
 				<right>0</right>
-				<texture colordiffuse="button_focus">masks/focus-long.png</texture>
+				<texture border="3">skeleton-focus.png</texture>
 				<visible>Control.hasFocus(55)</visible>
 			</control>
 			<control type="label">

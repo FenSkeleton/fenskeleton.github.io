@@ -293,7 +293,7 @@
 					<top>0</top>
 					<right>25</right>
 					<bottom>0</bottom>
-					<texture colordiffuse="button_focus">$PARAM[diffuse]</texture>
+					<texture border="3">skeleton-focus.png</texture>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
 				</control>
 				<control type="group">
@@ -499,7 +499,7 @@
 						<top>0</top>
 						<right>25</right>
 						<bottom>0</bottom>
-						<texture colordiffuse="button_focus">masks/focus-long.png</texture>
+						<texture border="3">skeleton-focus.png</texture>
 						<animation effect="fade" start="100" end="0" time="0" condition="!Control.HasFocus($PARAM[list_id])">Conditional</animation>
 					</control>
 					<control type="image">
@@ -886,7 +886,7 @@
 					<top>0</top>
 					<width>110%</width>
 					<height>130</height>
-					<texture>frame/InfoBar.png</texture>
+					<texture colordiffuse="dialog_tint">colors/white.png</texture>
 					<animation effect="fade" start="100" end="0" time="300" condition="Window.Next(screencalibration)">WindowClose</animation>
 				</control>
 				<control type="grouplist">
@@ -1139,18 +1139,10 @@
 	</include>
 	<include name="ColoredBackgroundImages">
 		<control type="image">
-			<visible>[Skin.HasSetting(no_fanart) | String.IsEmpty(Listitem.Art(fanart))] + !Player.HasMedia + !Skin.HasSetting(TrailerPlaying)</visible>
 			<depth>DepthBackground</depth>
 			<include>FullScreenDimensions</include>
-			<aspectratio>scale</aspectratio>
-			<texture colordiffuse="$VAR[BackgroundBrightnessVar]" fallback="special://skin/extras/backgrounds/redblur.jpg">$VAR[CustomBackgroundImage]</texture>
-		</control>
-		<control type="image">
-			<visible>Player.HasMedia + !Skin.HasSetting(TrailerPlaying)</visible>
-			<depth>DepthBackground</depth>
-			<include>FullScreenDimensions</include>
-			<aspectratio>scale</aspectratio>
-			<texture colordiffuse="CC141414" fallback="special://skin/extras/backgrounds/redblur.jpg">$VAR[CustomBackgroundImage]</texture>
+			<texture colordiffuse="background">colors/white.png</texture>
+			<visible>!Skin.HasSetting(TrailerPlaying) + !Slideshow.IsActive</visible>
 		</control>
 	</include>
 	<include name="DefaultBackground">
@@ -1166,41 +1158,22 @@
 				<visible>!Slideshow.IsActive</visible>
 				<visible>Player.HasAudio + String.IsEmpty(Window(Videos).Property(PlayingBackgroundMedia)) + Visualisation.Enabled</visible>
 			</control>
-			<control type="group">
-				<include>FullScreenDimensions</include>
-				<animation effect="zoom" center="auto" end="102,102" time="0" condition="Integer.IsGreater(System.StereoscopicMode,0)">conditional</animation>
-				<control type="group">
-					<animation effect="fade" start="100" end="bg_alpha" time="0" condition="!Control.IsVisible(31111)">Conditional</animation>
-					<animation effect="fade" start="0" end="100" time="300" condition="Window.Previous(fullscreenvideo) | Window.Previous(FullscreenGame) | Window.Previous(startup)">WindowOpen</animation>
-					<include>ColoredBackgroundImages</include>
-					<include>RainDropAnimationBackground</include>
-				</control>
-				<control type="group" id="31111">
-					<visible>![Window.IsActive(Home) | Window.IsActive(1121)] + [![Player.HasVideo | [Player.HasAudio + Visualisation.Enabled + !String.IsEmpty(Visualisation.Name)]] | !String.IsEmpty(Window(Videos).Property(PlayingBackgroundMedia))]</visible>
+			<control type="group" id="31111">
+				<control type="image" id="32111">
 					<depth>DepthBackground</depth>
-					<animation effect="fade" start="0" end="100" time="400">WindowOpen</animation>
-					<animation effect="fade" start="100" end="0" time="300">WindowClose</animation>
-					<animation effect="fade" time="400">VisibleChange</animation>
-					<control type="image" id="32111">
-						<include>FullScreenDimensions</include>
-						<aspectratio>scale</aspectratio>
-						<fadetime>400</fadetime>
-						<animation effect="fade" time="400">VisibleChange</animation>
-						<texture background="true" colordiffuse="$VAR[FanartBrightnessVar]">$VAR[MediaFanartVar]</texture>
-						<visible>!Control.IsVisible(502) | $EXP[infodialog_active]</visible>
-					</control>
-					<control type="image">
-						<left>-3</left>
-						<top>0</top>
-						<right>1193</right>
-						<height>100%</height>
-						<aspectratio aligny="center">scale</aspectratio>
-						<fadetime>400</fadetime>
-						<include>OpenClose_Left</include>
-						<animation effect="fade" time="400">VisibleChange</animation>
-						<texture background="true" colordiffuse="$VAR[FanartBrightnessVar]">$VAR[PosterVar]</texture>
-						<visible>!Control.IsVisible(32111)</visible>
-					</control>
+					<include>FullScreenDimensions</include>
+					<texture colordiffuse="background">colors/white.png</texture>
+					<visible>!Skin.HasSetting(TrailerPlaying) + !Slideshow.IsActive</visible>
+				</control>
+				<!-- The explicit FanArt view uses the poster as content in its left column. -->
+				<control type="image">
+					<left>-3</left>
+					<top>0</top>
+					<right>1193</right>
+					<height>100%</height>
+					<aspectratio aligny="center">scale</aspectratio>
+					<texture background="true">$VAR[PosterVar]</texture>
+					<visible>Control.IsVisible(502) + !$EXP[infodialog_active] + !Skin.HasSetting(TrailerPlaying)</visible>
 				</control>
 			</control>
 		</definition>
@@ -1219,7 +1192,7 @@
 					<bottom>0</bottom>
 					<width>110%</width>
 					<height>85</height>
-					<texture flipy="true">frame/InfoBar.png</texture>
+					<texture colordiffuse="dialog_tint">colors/white.png</texture>
 				</control>
 				<control type="group">
 					<visible>$PARAM[info_visible]</visible>
@@ -1235,7 +1208,7 @@
 						<height>36</height>
 						<animation effect="rotate" end="-90" center="auto" time="200" reversible="true" condition="Control.IsVisible(51) | Control.IsVisible(53)">Conditional</animation>
 						<texturefocus colordiffuse="button_focus">frame/menu-nofo.png</texturefocus>
-						<texturenofocus colordiffuse="FFCCCCCC">frame/menu-nofo.png</texturenofocus>
+						<texturenofocus colordiffuse="accent_color">frame/menu-nofo.png</texturenofocus>
 						<animation effect="fade" time="200">VisibleChange</animation>
 						<onclick>SetFocus(9000)</onclick>
 						<visible>!Control.IsVisible(6160)</visible>
@@ -1246,7 +1219,7 @@
 						<width>36</width>
 						<height>36</height>
 						<texturefocus colordiffuse="button_focus">icons/menu.png</texturefocus>
-						<texturenofocus colordiffuse="FFCCCCCC">icons/menu.png</texturenofocus>
+						<texturenofocus colordiffuse="accent_color">icons/menu.png</texturenofocus>
 						<animation effect="fade" time="200">VisibleChange</animation>
 						<onclick>SetFocus(9000)</onclick>
 						<visible>Window.IsActive(MyPVRGuide.xml)</visible>
@@ -1291,7 +1264,7 @@
 					<width>54</width>
 					<height>44</height>
 					<aspectratio>keep</aspectratio>
-					<texture colordiffuse="button_focus">frame/item-count.png</texture>
+					<texture colordiffuse="primary_content_panel_bg">frame/item-count.png</texture>
 				</control>
 			</control>
 			<control type="grouplist">
@@ -1305,7 +1278,7 @@
 					<width>54</width>
 					<height>44</height>
 					<aspectratio>keep</aspectratio>
-					<texture colordiffuse="button_focus">frame/item-count.png</texture>
+					<texture colordiffuse="primary_content_panel_bg">frame/item-count.png</texture>
 				</control>
 				<control type="label">
 					<width>auto</width>
@@ -1393,7 +1366,7 @@
 		<definition>
 			<!-- Content Panel Background -->
 			<control type="image">
-				<texture flipx="$PARAM[flipx]" colordiffuse="button_focus2">lists/contentpanel-fade.png</texture>
+				<texture colordiffuse="secondary_background">colors/white.png</texture>
 				<!-- <bordertexture border="21" infill="false">overlays/shadow.png</bordertexture> -->
 				<bordersize>20</bordersize>
 				<width>$PARAM[width]</width>
@@ -1444,7 +1417,7 @@
 					<height>120</height>
 					<label></label>
 					<onclick>ActivateWindow(1103)</onclick>
-					<texturefocus colordiffuse="button_focus">buttons/roundbutton-fo.png</texturefocus>
+					<texturefocus border="3">skeleton-focus.png</texturefocus>
 					<texturenofocus />
 				</control>
 				<control type="image">
@@ -1474,7 +1447,7 @@
 			<onclick>Action(Back)</onclick>
 			<animation effect="fade" start="0" end="100" time="400" condition="Window.Previous(home)">WindowOpen</animation>
 			<animation effect="fade" start="100" end="0" time="300" condition="Window.Next(home)">WindowClose</animation>
-			<texturefocus colordiffuse="button_focus">buttons/roundbutton-fo.png</texturefocus>
+			<texturefocus border="3">skeleton-focus.png</texturefocus>
 			<texturenofocus />
 			<radioposx>30</radioposx>
 			<radiowidth>60</radiowidth>
@@ -1495,7 +1468,7 @@
 			<aligny>center</aligny>
 			<onclick>Dialog.Close(all,true)</onclick>
 			<onclick>Action(FullScreen)</onclick>
-			<texturefocus colordiffuse="button_focus">buttons/roundbutton-fo.png</texturefocus>
+			<texturefocus border="3">skeleton-focus.png</texturefocus>
 			<texturenofocus />
 			<radioposx>30</radioposx>
 			<radiowidth>60</radiowidth>
@@ -1516,7 +1489,7 @@
 			<align>center</align>
 			<aligny>center</aligny>
 			<onfocus>Action(Back)</onfocus>
-			<texturefocus colordiffuse="button_focus">buttons/roundbutton-fo.png</texturefocus>
+			<texturefocus border="3">skeleton-focus.png</texturefocus>
 			<texturenofocus />
 			<radioposx>30</radioposx>
 			<radiowidth>60</radiowidth>
@@ -1573,7 +1546,7 @@
 					<left>-5</left>
 					<width>410</width>
 					<height>270</height>
-					<texture colordiffuse="button_focus">masks/settingspanel.png</texture>
+					<texture border="3">skeleton-focus.png</texture>
 					<bordersize>20</bordersize>
 					<include>Animation_FocusTextureFade</include>
 				</control>
@@ -1605,138 +1578,7 @@
 		<animation effect="fade" time="1300">VisibleChange</animation>
 	</include>
 	
-	<include name="RainDropAnimationBackground">
-		<control type="group">
-			<visible>Skin.HasSetting(HideRainDrops) + ![Player.HasVideo + Player.HasAudio] + Skin.HasSetting(no_fanart)</visible>
-			<include>VisibleFadeEffect</include>
-			<control type="image">
-				<description>Raindrop 9 animation</description>
-				<left>1600</left>
-				<top>400</top>
-				<width>128</width>
-				<height>128</height>
-				<texture colordiffuse="dimgrey" background="true">rain-drop.png</texture>
-				<visible>true</visible>
-				<animation type="conditional" reversible="false" loop="true" condition="true">
-					<effect type="fade" delay="2000" start="0" end="100" time="200"/>
-					<effect type="fade" delay="2500" start="100" end="0" time="500"/>
-					<effect type="zoom" delay="2000" start="30" end="500" time="1000" center="auto" tween="quadratic"/>
-				</animation>
-			</control>
-			<control type="image">
-				<description>Raindrop 1 animation</description>
-				<left>250</left>
-				<top>200</top>
-				<width>128</width>
-				<height>128</height>
-				<texture colordiffuse="dimgrey" background="true">rain-drop.png</texture>
-				<visible>true</visible>
-				<animation type="conditional" reversible="false" loop="true" condition="true">
-					<effect type="fade" start="0" end="100" time="200"/>
-					<effect type="fade" start="100" end="0" delay="2500" time="1000"/>
-					<effect type="zoom" center="auto" start="30" end="1500" delay="0" time="3500" tween="quadratic"/>
-				</animation>
-			</control>
-			<control type="image">
-				<description>Raindrop 2 animation</description>
-				<left>700</left>
-				<top>130</top>
-				<width>128</width>
-				<height>128</height>
-				<texture colordiffuse="dimgrey" background="true">rain-drop.png</texture>
-				<visible>true</visible>
-				<animation type="conditional" reversible="false" loop="true" condition="true">
-					<effect type="fade" delay="400" start="0" end="100" time="200"/>
-					<effect type="fade" delay="1000" start="100" end="0" time="1600"/>
-					<effect type="zoom" delay="400" start="30" end="700" time="3000" center="auto" tween="quadratic"/>
-				</animation>
-			</control>
-			<control type="image">
-				<description>Raindrop 3 animation</description>
-				<left>300</left>
-				<top>700</top>
-				<width>128</width>
-				<height>128</height>
-				<texture colordiffuse="dimgrey" background="true">rain-drop.png</texture>
-				<visible>true</visible>
-				<animation type="conditional" reversible="false" loop="true" condition="true">
-					<effect type="fade" delay="800" start="0" end="100" time="200"/>
-					<effect type="fade" delay="2400" start="100" end="0" time="2000"/>
-					<effect type="zoom" delay="800" start="30" end="1000" time="2500" center="auto" tween="quadratic"/>
-				</animation>
-			</control>
-			<control type="image">
-				<description>Raindrop 4 animation</description>
-				<left>1550</left>
-				<top>800</top>
-				<width>128</width>
-				<height>128</height>
-				<texture colordiffuse="dimgrey" background="true">rain-drop.png</texture>
-				<visible>true</visible>
-				<animation type="conditional" reversible="false" loop="true" condition="true">
-					<effect type="fade" delay="1500" start="0" end="100" time="200"/>
-					<effect type="fade" delay="2100" start="100" end="0" time="800"/>
-					<effect type="zoom" delay="1500" start="30" end="1200" time="2500" center="auto" tween="quadratic"/>
-				</animation>
-			</control>
-			<control type="image">
-				<description>Raindrop 5 animation</description>
-				<left>700</left>
-				<top>550</top>
-				<width>128</width>
-				<height>128</height>
-				<texture colordiffuse="dimgrey" background="true">rain-drop.png</texture>
-				<visible>true</visible>
-				<animation type="conditional" reversible="false" loop="true" condition="true">
-					<effect type="fade" delay="2200" start="0" end="100" time="200"/>
-					<effect type="fade" delay="2400" start="100" end="0" time="3000"/>
-					<effect type="zoom" delay="2200" start="30" end="1400" time="3700" center="auto" tween="quadratic"/>
-				</animation>
-			</control>
-			<control type="image">
-				<description>Raindrop 6 animation</description>
-				<left>1400</left>
-				<top>100</top>
-				<width>128</width>
-				<height>128</height>
-				<texture colordiffuse="dimgrey" background="true">rain-drop.png</texture>
-				<visible>true</visible>
-				<animation type="conditional" reversible="false" loop="true" condition="true">
-					<effect type="fade" delay="1500" start="0" end="100" time="200"/>
-					<effect type="fade" delay="2100" start="100" end="0" time="2000"/>
-					<effect type="zoom" delay="1500" start="30" end="1200" time="3000" center="auto" tween="quadratic"/>
-				</animation>
-			</control>
-			<control type="image">
-				<description>Raindrop 7 animation</description>
-				<left>1150</left>
-				<top>450</top>
-				<width>128</width>
-				<height>128</height>
-				<texture colordiffuse="dimgrey" background="true">rain-drop.png</texture>
-				<visible>true</visible>
-				<animation type="conditional" reversible="false" loop="true" condition="true">
-					<effect type="fade" delay="1000" start="0" end="100" time="200"/>
-					<effect type="fade" delay="700" start="100" end="0" time="3500"/>
-					<effect type="zoom" delay="1000" start="30" end="700" time="1500" center="auto" tween="quadratic"/>
-				</animation>
-			</control>
-			<control type="image">
-				<description>Raindrop 8 animation</description>
-				<left>1000</left>
-				<top>800</top>
-				<width>128</width>
-				<height>128</height>
-				<texture colordiffuse="dimgrey" background="true">rain-drop.png</texture>
-				<visible>true</visible>
-				<animation type="conditional" reversible="false" loop="true" condition="true">
-					<effect type="fade" delay="700" start="0" end="100" time="200"/>
-					<effect type="fade" delay="300" start="100" end="0" time="4000"/>
-					<effect type="zoom" delay="700" start="30" end="900" time="3000" center="auto" tween="quadratic"/>
-				</animation>
-			</control>
-		</control>
-	</include>
+
 	
 	<include name="ProgressBar">
 		<control type="progress">
