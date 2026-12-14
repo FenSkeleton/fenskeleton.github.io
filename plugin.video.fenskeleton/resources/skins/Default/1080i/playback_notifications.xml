@@ -62,7 +62,7 @@
                 <height>45</height>
                 <align>left</align>
                 <aspectratio aligny="top">keep</aspectratio>
-                <texture colordiffuse="FF7DD3FC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
+                <texture fallback="fenskeleton_common/brand.png">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
             </control>
             <!-- HEADING - NEXT EPISODE -->
             <control type="group">
@@ -76,7 +76,7 @@
                     <height>40</height>
                     <label>[B]Next Episode In $INFO[Player.TimeRemaining()][/B]</label>
                     <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                    <textcolor>FF94A3B8</textcolor>
+                    <textcolor>FFD5E2EF</textcolor>
                 </control>
                 <!-- Waiting For Input -->
                 <control type="label">
@@ -86,7 +86,7 @@
                     <height>40</height>
                     <label>[B]Waiting for Input $INFO[Window.Property(pause_timer)][/B]</label>
                     <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                    <textcolor>FF94A3B8</textcolor>
+                    <textcolor>FFD5E2EF</textcolor>
                 </control>
             </control>
             <!-- HEADING - STILL WATCHING -->
@@ -100,7 +100,7 @@
                     <height>40</height>
                     <label>[B]Still Watching?...$INFO[Window.Property(pause_timer)][/B]</label>
                     <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                    <textcolor>FF94A3B8</textcolor>
+                    <textcolor>FFD5E2EF</textcolor>
                 </control>
             </control>
             <!-- HEADING - STINGER -->
@@ -114,7 +114,7 @@
                     <height>40</height>
                     <label>[B]Keep Watching During Credits....[/B]</label>
                     <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                    <textcolor>FF94A3B8</textcolor>
+                    <textcolor>FFD5E2EF</textcolor>
                 </control>
             </control>
             <!-- BODY - NEXT EPISODE -->
@@ -131,7 +131,7 @@
                     <aligny>center</aligny>
                     <label>$INFO[Window.Property(episode_label)]</label>
                     <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                    <textcolor>FF94A3B8</textcolor>
+                    <textcolor>FFD5E2EF</textcolor>
                 </control>
                 <!-- Buttons -->
                 <control type="grouplist">
@@ -202,7 +202,7 @@
                     <aligny>center</aligny>
                     <label>$INFO[Window.Property(episode_label)]</label>
                     <font>font10</font> <!-- Fenlight-Skeleton_21 -->
-                    <textcolor>FF94A3B8</textcolor>
+                    <textcolor>FFD5E2EF</textcolor>
                 </control>
                 <!-- Buttons -->
                 <control type="grouplist">
@@ -269,7 +269,7 @@
                         <aligny>center</aligny>
                         <label>During Credits Stinger</label>
                         <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                        <textcolor>FF94A3B8</textcolor>
+                        <textcolor>FFD5E2EF</textcolor>
                     </control>
                     <control type="image" id="201">
                         <top>40</top>
@@ -290,7 +290,7 @@
                         <aligny>center</aligny>
                         <label>After Credits Stinger</label>
                         <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                        <textcolor>FF94A3B8</textcolor>
+                        <textcolor>FFD5E2EF</textcolor>
                     </control>
                 </control>
             </control>

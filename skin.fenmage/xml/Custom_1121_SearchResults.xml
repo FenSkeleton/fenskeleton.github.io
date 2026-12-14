@@ -147,7 +147,6 @@
 								<animation effect="fade" start="100" end="0" time="0">UnFocus</animation>
 							</control>
 							<control type="label">
-								<include>FocusBounce</include>
 								<left>45</left>
 								<top>0</top>
 								<height>83</height>
@@ -161,7 +160,6 @@
 								<visible>ControlGroup(700).HasFocus</visible>
 							</control>
 							<control type="label">
-								<include>FocusBounce</include>
 								<left>45</left>
 								<top>0</top>
 								<height>83</height>
@@ -259,8 +257,8 @@
 						<top>239</top>
 						<width>410</width>
 						<bottom>60</bottom>
-						<label>$VAR[InfoPanel]</label>
-						<textcolor>unfocused_text</textcolor>
+						<label>$VAR[InfoPanel]$VAR[InfoPanelEpisode]</label>
+						<textcolor>white</textcolor>
 						<autoscroll delay="10000" time="3000" repeat="10000">Skin.HasSetting(autoscroll)</autoscroll>
 						<visible>Skin.HasSetting(Disable.RatingsINF) | String.IsEmpty(Skin.String(mdblist_api_key))</visible>
 					</control>

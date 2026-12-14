@@ -8,7 +8,7 @@
 	<color name="button_focus">FFFACC15</color>
 	<color name="button_focus2">FF1E2E42</color>
 	<color name="focused_text">FFFFFFFF</color>
-	<color name="unfocused_text">FF94A3B8</color>
+	<color name="unfocused_text">FFD5E2EF</color>
 	<color name="accent_color">FF7DD3FC</color>
 	<color name="selected">FFFACC15</color>
 	<color name="primary_content_panel_bg">FF243649</color>
@@ -17,11 +17,11 @@
 	<color name="bg_overlay">4DFFFFFF</color>
 	<color name="black">FF000000</color>
 	<color name="white">FFFFFFFF</color>
-	<color name="grey">FF94A3B8</color>
+	<color name="grey">FFD5E2EF</color>
 	<color name="blue">FF7DD3FC</color>
 	<color name="red">FFCE4421</color>
 	<color name="text_shadow">00000000</color>
 	<color name="border_alpha">607DD3FC</color>
-	<color name="disabled">8894A3B8</color>
+	<color name="disabled">FFA0B2C6</color>
 	<color name="invalid">FFFF0000</color>
 </colors>

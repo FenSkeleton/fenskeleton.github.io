@@ -71,12 +71,11 @@
 						<depth>DepthContentPopout</depth>
 						<top>100</top>
 						<control type="image">
-							<include>FocusBounce</include>
 							<left>13</left>
 							<top>13</top>
 							<width>834</width>
 							<height>169.5</height>
-							<texture border="3">skeleton-focus.png</texture>
+							<texture border="4">skeleton-focus.png</texture>
 						</control>
 						<control type="image">
 							<left>0</left>
@@ -100,7 +99,6 @@
 							<visible>String.IsEmpty(ListItem.Art(banner)) + !Listitem.IsParentFolder</visible>
 						</control>
 						<control type="group">
-							<include>Animation_FocusTextureFade</include>
 							<control type="image">
 								<left>21</left>
 								<top>75</top>

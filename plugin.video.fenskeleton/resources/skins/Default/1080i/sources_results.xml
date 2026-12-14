@@ -21,7 +21,7 @@
                 <width>60</width>
                 <height>60</height>
                 <aspectratio aligny="top">keep</aspectratio>
-                <texture colordiffuse="FF7DD3FC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
+                <texture fallback="fenskeleton_common/brand.png">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
             </control>
             <control type="label">
                 <left>70</left>
@@ -172,7 +172,7 @@
                                 <width max="860">auto</width>
                                 <height>40</height>
                                 <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                                <textcolor>FF94A3B8</textcolor>
+                                <textcolor>FFD5E2EF</textcolor>
                                 <align>center</align>
                                 <aligny>center</aligny>
                                 <label>[B]***START FULL SCRAPE***[/B]</label>
@@ -441,7 +441,7 @@
                                 <width max="860">auto</width>
                                 <height>40</height>
                                 <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                                <textcolor>FF94A3B8</textcolor>
+                                <textcolor>FFD5E2EF</textcolor>
                                 <align>center</align>
                                 <aligny>center</aligny>
                                 <label>[B]***START FULL SCRAPE***[/B]</label>
@@ -702,7 +702,7 @@
                                 <width max="1460">auto</width>
                                 <height>40</height>
                                 <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                                <textcolor>FF94A3B8</textcolor>
+                                <textcolor>FFD5E2EF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
                                 <label>[B]***START FULL SCRAPE***[/B]</label>
@@ -856,7 +856,7 @@
                 <align>left</align>
                 <aligny>top</aligny>
                 <aspectratio aligny="top">keep</aspectratio>
-                <texture colordiffuse="FF7DD3FC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
+                <texture fallback="fenskeleton_common/brand.png">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
             </control>
             <control type="label">
                 <width max="580">auto</width>

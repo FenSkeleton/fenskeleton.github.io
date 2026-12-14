@@ -36,7 +36,7 @@
 				<align>center</align>
 				<aligny>center</aligny>
 				<font>font25_title</font>
-				<texturefocus border="3">skeleton-focus.png</texturefocus>
+				<texturefocus border="4">skeleton-focus.png</texturefocus>
 				<texturenofocus colordiffuse="button_focus2">masks/categorywidget-unfocused.png</texturenofocus>
 			</control>
 			<control type="grouplist" id="5">
@@ -130,7 +130,7 @@
 				<textoffsety>0</textoffsety>
 				<textcolor>unfocused_text</textcolor>
 				<focusedcolor>focused_text</focusedcolor>
-				<texturefocus border="3">skeleton-focus.png</texturefocus>
+				<texturefocus border="4">skeleton-focus.png</texturefocus>
 				<texturenofocus />
 				<radioposx>40</radioposx>
 				<radioposy>0</radioposy>

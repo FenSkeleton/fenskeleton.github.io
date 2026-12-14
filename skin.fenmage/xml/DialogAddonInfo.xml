@@ -16,13 +16,12 @@
 			<control type="group">
 				<include>OpenClose_Right</include>
 				<control type="button" id="5000">
-					<include>FocusBounce</include>
 					<left>625</left>
 					<top>430</top>
 					<width>695</width>
 					<height>375</height>
 					<label></label>
-					<texturefocus border="3">skeleton-focus.png</texturefocus>
+					<texturefocus border="4">skeleton-focus.png</texturefocus>
 					<texturenofocus colordiffuse="button_focus2" border="21">masks/landscape-unfocused.png</texturenofocus>
 					<onup>50</onup>
 					<ondown>9000</ondown>
@@ -107,12 +106,11 @@
 					</itemlayout>
 					<focusedlayout height="225" width="405">
 						<control type="image">
-							<include>FocusBounce</include>
 							<left>4</left>
 							<top>16</top>
 							<width>393</width>
 							<height>228</height>
-							<texture border="3">skeleton-focus.png</texture>
+							<texture border="4">skeleton-focus.png</texture>
 						</control>
 						<control type="image">
 							<left>-12</left>
@@ -146,7 +144,7 @@
 						<width>478</width>
 						<height>375</height>
 						<!-- <aspectratio>scale</aspectratio> -->
-						<texture colordiffuse="button_focus2" border="21">masks/landscape-unfocused.png</texture>
+						<texture colordiffuse="secondary_background">colors/white.png</texture>
 					</control>
 					<control type="group">
 						<left>1340</left>
@@ -273,7 +271,7 @@
 						<aligny>top</aligny>
 						<textcolor>unfocused_text</textcolor>
 						<focusedcolor>focused_text</focusedcolor>
-						<texturefocus border="3">skeleton-focus.png</texturefocus>
+						<texturefocus border="4">skeleton-focus.png</texturefocus>
 						<texturenofocus border="2" colordiffuse="button_focus2">masks/landscape-unfocused.png</texturenofocus>
 						<textoffsetx>35</textoffsetx>
 						<textoffsety>76</textoffsety>

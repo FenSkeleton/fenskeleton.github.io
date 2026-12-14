@@ -13,8 +13,9 @@
 			<control type="label">
 				<left>0</left>
 				<right>0</right>
-				<top>420</top>
-				<height>400</height>
+				<top>400</top>
+				<height>60</height>
+				<aligny>center</aligny>
 				<label>$LOCALIZE[5]</label>
 				<textcolor>unfocused_text</textcolor>
 				<align>center</align>

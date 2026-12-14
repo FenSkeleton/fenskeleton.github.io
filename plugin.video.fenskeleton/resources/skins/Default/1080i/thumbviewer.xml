@@ -18,7 +18,7 @@
                     <width>60</width>
                     <height>60</height>
                     <aspectratio aligny="top">keep</aspectratio>
-                    <texture colordiffuse="FF7DD3FC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
+                    <texture fallback="fenskeleton_common/brand.png">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
                 </control>
                 <control type="label">
                     <top>20</top>

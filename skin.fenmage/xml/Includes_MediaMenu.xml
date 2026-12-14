@@ -10,9 +10,9 @@
 		<textcolor>unfocused_text</textcolor>
 		<focusedcolor>focused_text</focusedcolor>
 		<invalidcolor>invalid</invalidcolor>
-		<texturefocus border="3">skeleton-focus.png</texturefocus>
+		<texturefocus border="4">skeleton-focus.png</texturefocus>
 		<texturenofocus />
-		<alttexturefocus border="3">skeleton-focus.png</alttexturefocus>
+		<alttexturefocus border="4">skeleton-focus.png</alttexturefocus>
 		<alttexturenofocus></alttexturenofocus>
 	</include>
 	<include name="PVRQuickNavItemsCommon">
@@ -24,16 +24,16 @@
 				<align>center</align>
 				<aligny>center</aligny>
 				<font></font>
-				<texturefocus border="3">skeleton-focus.png</texturefocus>
+				<texturefocus border="4">skeleton-focus.png</texturefocus>
 				<texturenofocus />
 				<radioposx>26</radioposx>
 				<radioposy>0</radioposy>
 				<radiowidth>40</radiowidth>
 				<radioheight>40</radioheight>
-				<textureradioonfocus colordiffuse="focused_text">$PARAM[icon]</textureradioonfocus>
-				<textureradioonnofocus colordiffuse="unfocused_text">$PARAM[icon]</textureradioonnofocus>
-				<textureradioofffocus colordiffuse="focused_text">$PARAM[icon]</textureradioofffocus>
-				<textureradiooffnofocus colordiffuse="unfocused_text">$PARAM[icon]</textureradiooffnofocus>
+				<textureradioonfocus colordiffuse="accent_color">$PARAM[icon]</textureradioonfocus>
+				<textureradioonnofocus colordiffuse="accent_color">$PARAM[icon]</textureradioonnofocus>
+				<textureradioofffocus colordiffuse="accent_color">$PARAM[icon]</textureradioofffocus>
+				<textureradiooffnofocus colordiffuse="accent_color">$PARAM[icon]</textureradiooffnofocus>
 				<textureradiooffdisabled colordiffuse="button_focus">$PARAM[icon]</textureradiooffdisabled>
 				<onclick condition="String.IsEmpty(Window.Property(IsRadio))">ActivateWindow(TV$PARAM[area])</onclick>
 				<onclick condition="!String.IsEmpty(Window.Property(IsRadio))">ActivateWindow(Radio$PARAM[area])</onclick>

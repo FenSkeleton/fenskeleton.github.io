@@ -25,7 +25,7 @@
                 <height>45</height>
                 <align>left</align>
                 <aspectratio aligny="top">keep</aspectratio>
-                <texture colordiffuse="FF7DD3FC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
+                <texture fallback="fenskeleton_common/brand.png">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
             </control>
             <control type="group">
                 <left>5</left>
@@ -38,7 +38,7 @@
                     <font>font10</font> <!-- Fenlight-Skeleton_21 -->
                     <align>left</align>
                     <aligny>bottom</aligny>
-                    <textcolor>FF94A3B8</textcolor>
+                    <textcolor>FFD5E2EF</textcolor>
                     <label>[UPPERCASE]Press [B]BACK[/B] to Cancel[/UPPERCASE]</label>
                 </control>
                 <control type="image" id="200">

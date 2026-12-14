@@ -20,7 +20,7 @@
                     <width>60</width>
                     <height>60</height>
                     <aspectratio aligny="top">keep</aspectratio>
-                    <texture colordiffuse="FF7DD3FC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
+                    <texture fallback="fenskeleton_common/brand.png">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
                 </control>
                 <control type="group">
                     <visible>!Control.HasFocus(2050) + !Control.HasFocus(2051) + !Control.HasFocus(2053)</visible>
@@ -103,7 +103,7 @@
                     <width max="1150">auto</width>
                     <height>25</height>
                     <font>font14</font> <!-- Fenlight-Skeleton_33 -->
-                    <textcolor>FF94A3B8</textcolor>
+                    <textcolor>FFD5E2EF</textcolor>
                     <align>center</align>
                     <label>[I]$INFO[Window.Property(place_of_birth)][/I]</label>
                 </control>

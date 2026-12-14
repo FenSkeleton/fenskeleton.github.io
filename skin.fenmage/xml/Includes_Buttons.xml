@@ -7,7 +7,7 @@
 		<textureradiooffnofocus colordiffuse="unfocused_text">$PARAM[texture]</textureradiooffnofocus>
 		<textureradioondisabled colordiffuse="disabled">$PARAM[texture]</textureradioondisabled>
 		<textureradiooffdisabled colordiffuse="disabled">$PARAM[texture]</textureradiooffdisabled>
-		<texturefocus border="3">skeleton-focus.png</texturefocus>
+		<texturefocus border="4">skeleton-focus.png</texturefocus>
 		<width>76</width>
 		<animation center="38,38" effect="zoom" end="100" reversible="false" start="95" time="480" tween="back">Focus</animation>
 		<height>76</height>
@@ -25,7 +25,6 @@
 		<param name="altclick">noop</param>
 		<definition>
 			<control type="togglebutton" id="$PARAM[control_id]">
-				<include>FocusBounce</include>
 				<width>472</width>
 				<height>49</height>
 				<textoffsetx>16</textoffsetx>
@@ -33,8 +32,8 @@
 				<font>font12</font>
 				<textcolor>unfocused_text</textcolor>
 				<focusedcolor>focused_text</focusedcolor>
-				<texturefocus border="3">skeleton-focus.png</texturefocus>
-				<alttexturefocus border="3">skeleton-focus.png</alttexturefocus>
+				<texturefocus border="4">skeleton-focus.png</texturefocus>
+				<alttexturefocus border="4">skeleton-focus.png</alttexturefocus>
 				<texturenofocus />
 				<alttexturenofocus />
 				<onclick>noop</onclick>
@@ -63,7 +62,7 @@
 			<font>font32</font>
 			<textcolor>unfocused_text</textcolor>
 			<focusedcolor>focused_text</focusedcolor>
-			<texturefocus border="3">skeleton-focus.png</texturefocus>
+			<texturefocus border="4">skeleton-focus.png</texturefocus>
 			<texturenofocus />
 		</definition>
 	</include>
@@ -82,7 +81,7 @@
 			<font>font37</font>
 			<invalidcolor>invalid</invalidcolor>
 			<selectedcolor>selected</selectedcolor>
-			<texturefocus border="3">skeleton-focus.png</texturefocus>
+			<texturefocus border="4">skeleton-focus.png</texturefocus>
 			<texturenofocus />
 		</definition>
 	</include>
@@ -97,7 +96,7 @@
 			<font>font14</font>
 			<invalidcolor>invalid</invalidcolor>
 			<selectedcolor>selected</selectedcolor>
-			<texturefocus border="3">skeleton-focus.png</texturefocus>
+			<texturefocus border="4">skeleton-focus.png</texturefocus>
 			<texturenofocus colordiffuse="00FFFFFF">colors/white.png</texturenofocus>
 		</definition>
 	</include>
@@ -112,13 +111,13 @@
 		<textcolor>grey</textcolor>
 	</include>
 	<include name="SettingsItemCommon">
-		<texturenofocus border="40" colordiffuse="button_focus2">buttons/dialogbutton-nofo.png</texturenofocus>
-		<texturefocus border="3">skeleton-focus.png</texturefocus>
+		<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
+		<texturefocus border="4">skeleton-focus.png</texturefocus>
 		<height>100</height>
 		<aligny>center</aligny>
 		<textoffsetx>40</textoffsetx>
-		<alttexturefocus border="3">skeleton-focus.png</alttexturefocus>
-		<alttexturenofocus border="40" colordiffuse="button_focus2">buttons/dialogbutton-nofo.png</alttexturenofocus>
+		<alttexturefocus border="4">skeleton-focus.png</alttexturefocus>
+		<alttexturenofocus colordiffuse="secondary_background">colors/white.png</alttexturenofocus>
 	</include>
 	<include name="SettingsLabelCommon">
 		<height>50</height>
@@ -146,8 +145,8 @@
 				<align>center</align>
 				<textcolor>unfocused_text</textcolor>
 				<focusedcolor>focused_text</focusedcolor>
-				<texturefocus border="3">skeleton-focus.png</texturefocus>
-				<texturenofocus colordiffuse="button_focus2">buttons/dnfo.png</texturenofocus>
+				<texturefocus border="4">skeleton-focus.png</texturefocus>
+				<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
 				<visible>$PARAM[visible]</visible>
 			</control>
 		</definition>
@@ -156,7 +155,7 @@
 		<width>120</width>
 		<height>120</height>
 		<textoffsety>27</textoffsety>
-		<texturefocus border="3">skeleton-focus.png</texturefocus>
+		<texturefocus border="4">skeleton-focus.png</texturefocus>
 		<texturenofocus />
 		<align>center</align>
 		<aligny>top</aligny>
@@ -170,7 +169,7 @@
 				<height>110</height>
 				<align>left</align>
 				<aligny>top</aligny>
-				<texturefocus border="3">skeleton-focus.png</texturefocus>
+				<texturefocus border="4">skeleton-focus.png</texturefocus>
 				<texturenofocus />
 				<textoffsetx>40</textoffsetx>
 				<textoffsety>35</textoffsety>
@@ -185,7 +184,6 @@
 		<param name="visible">true</param>
 		<definition>
 			<control type="radiobutton" id="$PARAM[control_id]">
-				<include>FocusBounce</include>
 				<width>120</width>
 				<height>$PARAM[height]</height>
 				<align>center</align>
@@ -194,16 +192,16 @@
 				<onclick>$PARAM[onclick_2]</onclick>
 				<font></font>
 				<label>$PARAM[label]</label>
-				<texturefocus border="3">skeleton-focus.png</texturefocus>
+				<texturefocus border="4">skeleton-focus.png</texturefocus>
 				<texturenofocus />
 				<radioposx>40</radioposx>
 				<radioposy>0</radioposy>
 				<radiowidth>40</radiowidth>
 				<radioheight>40</radioheight>
-				<textureradioonfocus colordiffuse="focused_text">$PARAM[icon]</textureradioonfocus>
-				<textureradioonnofocus colordiffuse="grey">$PARAM[icon]</textureradioonnofocus>
-				<textureradioofffocus colordiffuse="focused_text">$PARAM[icon]</textureradioofffocus>
-				<textureradiooffnofocus colordiffuse="grey">$PARAM[icon]</textureradiooffnofocus>
+				<textureradioonfocus colordiffuse="accent_color">$PARAM[icon]</textureradioonfocus>
+				<textureradioonnofocus colordiffuse="accent_color">$PARAM[icon]</textureradioonnofocus>
+				<textureradioofffocus colordiffuse="accent_color">$PARAM[icon]</textureradioofffocus>
+				<textureradiooffnofocus colordiffuse="accent_color">$PARAM[icon]</textureradiooffnofocus>
 				<visible>$PARAM[visible]</visible>
 			</control>
 		</definition>
@@ -219,16 +217,16 @@
 				<onclick>$PARAM[onclick]</onclick>
 				<font></font>
 				<label>$PARAM[label]</label>
-				<texturefocus border="3">skeleton-focus.png</texturefocus>
+				<texturefocus border="4">skeleton-focus.png</texturefocus>
 				<texturenofocus />
 				<radioposx>40</radioposx>
 				<radioposy>0</radioposy>
 				<radiowidth>40</radiowidth>
 				<radioheight>40</radioheight>
 				<textureradioonfocus>$PARAM[icon_on]</textureradioonfocus>
-				<textureradioonnofocus colordiffuse="grey">$PARAM[icon_on]</textureradioonnofocus>
+				<textureradioonnofocus colordiffuse="accent_color">$PARAM[icon_on]</textureradioonnofocus>
 				<textureradioofffocus>$PARAM[icon_off]</textureradioofffocus>
-				<textureradiooffnofocus colordiffuse="grey">$PARAM[icon_off]</textureradiooffnofocus>
+				<textureradiooffnofocus colordiffuse="accent_color">$PARAM[icon_off]</textureradiooffnofocus>
 				<selected>$PARAM[selected]</selected>
 			</control>
 		</definition>
@@ -237,24 +235,23 @@
 		<param name="width">220</param>
 		<definition>
 			<width>$PARAM[width]</width>
-			<include>FocusBounce</include>
 			<height>130</height>
 			<align>center</align>
 			<aligny>top</aligny>
 			<textcolor>unfocused_text</textcolor>
 			<focusedcolor>focused_text</focusedcolor>
-			<texturefocus border="3">skeleton-focus.png</texturefocus>
-			<texturenofocus border="2" colordiffuse="button_focus2">masks/landscape-unfocused.png</texturenofocus>
+			<texturefocus border="4">skeleton-focus.png</texturefocus>
+			<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
 			<textoffsetx>22</textoffsetx>
 			<textoffsety>78</textoffsety>
 			<radioposx>87</radioposx>
 			<radioposy>16</radioposy>
 			<radiowidth>48</radiowidth>
 			<font>font12</font>
-			<textureradioonfocus colordiffuse="D0FFFFFF">$PARAM[icon]</textureradioonfocus>
-			<textureradioonnofocus colordiffuse="D0FFFFFF">$PARAM[icon]</textureradioonnofocus>
-			<textureradioofffocus colordiffuse="D0FFFFFF">$PARAM[icon]</textureradioofffocus>
-			<textureradiooffnofocus colordiffuse="D0FFFFFF">$PARAM[icon]</textureradiooffnofocus>
+			<textureradioonfocus colordiffuse="accent_color">$PARAM[icon]</textureradioonfocus>
+			<textureradioonnofocus colordiffuse="accent_color">$PARAM[icon]</textureradioonnofocus>
+			<textureradioofffocus colordiffuse="accent_color">$PARAM[icon]</textureradioofffocus>
+			<textureradiooffnofocus colordiffuse="accent_color">$PARAM[icon]</textureradiooffnofocus>
 			<textureradiooffdisabled colordiffuse="disabled">$PARAM[icon]</textureradiooffdisabled>
 			<textureradioondisabled colordiffuse="disabled">$PARAM[icon]</textureradioondisabled>
 		</definition>
@@ -267,25 +264,24 @@
 		<param name="onclick_3_condition">true</param>
 		<definition>
 			<control type="radiobutton" id="$PARAM[id]">
-				<include>FocusBounce</include>
 				<width>$PARAM[width]</width>
 				<height>130</height>
 				<align>center</align>
 				<aligny>top</aligny>
 				<textcolor>unfocused_text</textcolor>
 				<focusedcolor>focused_text</focusedcolor>
-				<texturefocus border="3">skeleton-focus.png</texturefocus>
-				<texturenofocus border="2" colordiffuse="button_focus2">masks/landscape-unfocused.png</texturenofocus>
+				<texturefocus border="4">skeleton-focus.png</texturefocus>
+				<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
 				<textoffsetx>22</textoffsetx>
 				<textoffsety>78</textoffsety>
 				<radioposx>87</radioposx>
 				<radioposy>16</radioposy>
 				<radiowidth>48</radiowidth>
 				<font>font12</font>
-				<textureradioonfocus colordiffuse="focused_text">$PARAM[icon]</textureradioonfocus>
-				<textureradioonnofocus colordiffuse="unfocused_text">$PARAM[icon]</textureradioonnofocus>
-				<textureradioofffocus colordiffuse="focused_text">$PARAM[icon]</textureradioofffocus>
-				<textureradiooffnofocus colordiffuse="unfocused_text">$PARAM[icon]</textureradiooffnofocus>
+				<textureradioonfocus colordiffuse="accent_color">$PARAM[icon]</textureradioonfocus>
+				<textureradioonnofocus colordiffuse="accent_color">$PARAM[icon]</textureradioonnofocus>
+				<textureradioofffocus colordiffuse="accent_color">$PARAM[icon]</textureradioofffocus>
+				<textureradiooffnofocus colordiffuse="accent_color">$PARAM[icon]</textureradiooffnofocus>
 				<textureradiooffdisabled colordiffuse="disabled">$PARAM[icon]</textureradiooffdisabled>
 				<textureradioondisabled colordiffuse="disabled">$PARAM[icon]</textureradioondisabled>
 				<label>$PARAM[label]</label>
@@ -301,25 +297,24 @@
 		<param name="width">220</param>
 		<definition>
 			<control type="radiobutton" id="$PARAM[id]">
-				<include>FocusBounce</include>
 				<width>$PARAM[width]</width>
 				<height>130</height>
 				<align>center</align>
 				<aligny>top</aligny>
 				<textcolor>unfocused_text</textcolor>
 				<focusedcolor>focused_text</focusedcolor>
-				<texturefocus border="3">skeleton-focus.png</texturefocus>
-				<texturenofocus border="2" colordiffuse="button_focus2">masks/landscape-unfocused.png</texturenofocus>
+				<texturefocus border="4">skeleton-focus.png</texturefocus>
+				<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
 				<textoffsetx>35</textoffsetx>
 				<textoffsety>78</textoffsety>
 				<radioposx>87</radioposx>
 				<radioposy>16</radioposy>
 				<radiowidth>48</radiowidth>
 				<font>font12</font>
-				<textureradioonfocus colordiffuse="focused_text">$PARAM[icon_on]</textureradioonfocus>
-				<textureradioonnofocus colordiffuse="unfocused_text">$PARAM[icon_on]</textureradioonnofocus>
-				<textureradioofffocus colordiffuse="focused_text">$PARAM[icon_off]</textureradioofffocus>
-				<textureradiooffnofocus colordiffuse="unfocused_text">$PARAM[icon_off]</textureradiooffnofocus>
+				<textureradioonfocus colordiffuse="accent_color">$PARAM[icon_on]</textureradioonfocus>
+				<textureradioonnofocus colordiffuse="accent_color">$PARAM[icon_on]</textureradioonnofocus>
+				<textureradioofffocus colordiffuse="accent_color">$PARAM[icon_off]</textureradioofffocus>
+				<textureradiooffnofocus colordiffuse="accent_color">$PARAM[icon_off]</textureradiooffnofocus>
 				<textureradiooffdisabled colordiffuse="disabled">$PARAM[icon_off]</textureradiooffdisabled>
 				<textureradioondisabled colordiffuse="disabled">$PARAM[icon_on]</textureradioondisabled>
 				<selected>$PARAM[selected]</selected>
@@ -359,7 +354,7 @@
 				<top>25</top>
 				<width>550</width>
 				<height>70</height>
-				<texture border="3">skeleton-focus.png</texture>
+				<texture border="4">skeleton-focus.png</texture>
 			</control>
 			<control type="label">
 				<left>0</left>

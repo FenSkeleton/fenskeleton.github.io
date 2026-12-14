@@ -545,7 +545,7 @@
 								<height>220</height>
 								<bottom>90</bottom>
 								<width>97%</width>
-								<texture colordiffuse="button_focus2" border="21">masks/settingspanel-unfocused.png</texture>
+								<texture colordiffuse="secondary_background">colors/white.png</texture>
 							</control>
 							<control type="label">
 								<left>840</left>
@@ -837,7 +837,7 @@
 								<top>3</top>
 								<width>412</width>
 								<height>89</height>
-								<texture border="3">skeleton-focus.png</texture>
+								<texture border="4">skeleton-focus.png</texture>
 								<visible>Control.HasFocus(9000)</visible>
 							</control>
                             <!-- FenSkeleton explicit clean sidemenu icon -->
@@ -1096,7 +1096,7 @@
 							<width>410</width>
 							<bottom>60</bottom>
 							<label>$VAR[InfoPanel]</label>
-							<textcolor>unfocused_text</textcolor>
+							<textcolor>white</textcolor>
 							<autoscroll delay="10000" time="3000" repeat="10000">Skin.HasSetting(autoscroll)</autoscroll>
 						</control>
 						<control type="textbox">
@@ -1105,7 +1105,7 @@
 							<width>410</width>
 							<bottom>60</bottom>
 							<label>$VAR[InfoPanelEpisode]</label>
-							<textcolor>unfocused_text</textcolor>
+							<textcolor>white</textcolor>
 							<autoscroll delay="10000" time="3000" repeat="10000">Skin.HasSetting(autoscroll)</autoscroll>
 						</control>
 						<control type="textbox">
@@ -1137,7 +1137,7 @@
 						<align>center</align>
 						<aligny>center</aligny>
 						<font>font27</font>
-						<textcolor>80FFFFFF</textcolor>
+						<textcolor>unfocused_text</textcolor>
 						<label>$LOCALIZE[19055]</label>
 						<visible>String.IsEmpty(Listitem.Plot) + String.IsEmpty(Listitem.Tagline) + !ListItem.IsCollection + !ListItem.IsParentFolder</visible>
 					</control> -->
@@ -1180,20 +1180,20 @@
 				<top>35</top>
 				<left>35</left>
         <control type="image">
-          <left>19</left>
+          <left>0</left>
           <top>0</top>
           <aspectratio>keep</aspectratio>
-          <width>130</width>
+          <width>56</width>
           <height>56</height>
           <texture colordiffuse="accent_color">special://skin/media/logos/K-logo.png</texture>
         </control>
         <control type="image">
-          <left>59</left>
+          <left>68</left>
           <top>0</top>
           <aspectratio>keep</aspectratio>
-          <width>192</width>
+          <width>222</width>
           <height>56</height>
-          <texture colordiffuse="accent_color">special://skin/media/logos/letters.png</texture>
+          <texture>special://skin/media/logos/letters.png</texture>
         </control>
 			</control>
 		</control>

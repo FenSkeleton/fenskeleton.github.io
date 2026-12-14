@@ -31,8 +31,8 @@
 					<itemgap>30</itemgap>
 					<control type="label">
 						<width max="1350">auto</width>
-						<label>$PARAM[label]</label>
-						<textcolor>unfocused_text</textcolor>
+						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]</label>
+						<textcolor>white</textcolor>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<visible>!Control.HasFocus($PARAM[list_id])</visible>
@@ -40,7 +40,7 @@
 					<!-- RATINGS VISIBLE -->
 					<control type="label">
 						<width max="695">auto</width>
-						<label>$PARAM[label]$PARAM[label_focus]</label>
+						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<scrollspeed>100</scrollspeed>
@@ -49,7 +49,7 @@
 					</control>
 					<control type="label">
 						<width max="695">auto</width>
-						<label>$PARAM[label]$PARAM[label_focus_episodes]</label>
+						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus_episodes]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<scrollspeed>100</scrollspeed>
@@ -68,7 +68,7 @@
 					<!-- RATINGS NOT VISIBLE -->
 					<control type="label">
 						<width max="1350">auto</width>
-						<label>$PARAM[label]$PARAM[label_focus]</label>
+						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<scrollspeed>100</scrollspeed>
@@ -77,7 +77,7 @@
 					</control>
 					<control type="label">
 						<width max="1350">auto</width>
-						<label>$PARAM[label]$PARAM[label_focus_episodes]</label>
+						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus_episodes]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<scrollspeed>100</scrollspeed>
@@ -254,8 +254,8 @@
 					<control type="label" id="$PARAM[list_id]666">
 						<visible>!Container($PARAM[list_id]).IsUpdating</visible>
 						<width max="1350">auto</width>
-						<label>$PARAM[label]</label>
-						<textcolor>unfocused_text</textcolor>
+						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]</label>
+						<textcolor>white</textcolor>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<scrollspeed>100</scrollspeed>
@@ -266,7 +266,7 @@
 					<control type="label" id="$PARAM[list_id]667">
 						<visible>!Container($PARAM[list_id]).IsUpdating</visible>
 						<width max="695">auto</width>
-						<label>$PARAM[label]$PARAM[label_focus]</label>
+						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<scrollspeed>100</scrollspeed>
@@ -277,7 +277,7 @@
 					<control type="label" id="$PARAM[list_id]668">
 						<visible>!Container($PARAM[list_id]).IsUpdating</visible>
 						<width max="695">auto</width>
-						<label>$PARAM[label]$PARAM[label_focus_episodes]</label>
+						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus_episodes]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<visible>$PARAM[visible]</visible>
 						<scroll>true</scroll>
@@ -300,7 +300,7 @@
 					<control type="label" id="$PARAM[list_id]670">
 						<visible>!Container($PARAM[list_id]).IsUpdating</visible>
 						<width max="1350">auto</width>
-						<label>$PARAM[label]$PARAM[label_focus]</label>
+						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<scrollspeed>100</scrollspeed>
@@ -311,7 +311,7 @@
 					<control type="label" id="$PARAM[list_id]671">
 						<visible>!Container($PARAM[list_id]).IsUpdating</visible>
 						<width max="1350">auto</width>
-						<label>$PARAM[label]$PARAM[label_focus_episodes]</label>
+						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus_episodes]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<visible>$PARAM[visible]</visible>
 						<scroll>true</scroll>
@@ -1157,23 +1157,23 @@
 						<control type="image">
 							<width>347</width>
 							<height>120</height>
-							<texture colordiffuse="button_focus2">masks/categorywidget-unfocused.png</texture>
+							<texture colordiffuse="secondary_background">colors/white.png</texture>
 							<bordersize>20</bordersize>
 						</control>
 						<control type="image">
 							<top>23</top>
-							<left>113.5</left>
-							<width>120</width>
-							<height>$PARAM[icon_height]</height>
-							<texture colordiffuse="dialog_bg2" fallback="DefaultFolder.png">$PARAM[icon]</texture>
-							<aspectratio>scale</aspectratio>
+							<left>32</left>
+							<width>46</width>
+							<height>74</height>
+							<texture colordiffuse="accent_color" fallback="DefaultFolder.png">$PARAM[icon]</texture>
+							<aspectratio>keep</aspectratio>
 							<visible>!Skin.HasSetting(NoIconSilhouettes)</visible>
 						</control>
 						<control type="textbox">
 							<visible>!String.IsEqual(ListItem.FolderPath,addons://outdated/)</visible>
-							<left>47</left>
+							<left>83</left>
 							<top>25</top>
-							<width>254</width>
+							<width>232</width>
 							<height>70</height>
 							<label>$INFO[ListItem.Label]</label>
 							<font>font25_narrow</font>
@@ -1184,9 +1184,9 @@
 						</control>
 						<control type="textbox">
 							<visible>String.IsEqual(ListItem.FolderPath,addons://outdated/)</visible>
-							<left>47</left>
+							<left>83</left>
 							<top>25</top>
-							<width>254</width>
+							<width>232</width>
 							<height>70</height>
 							<label>$INFO[ListItem.Label] ($INFO[System.AddonUpdateCount])</label>
 							<font>font25_narrow</font>
@@ -1202,34 +1202,32 @@
 						<depth>DepthContentPopout</depth>
 						<left>70</left>
 						<control type="image">
-							<include>FocusBounce</include>
 							<width>347</width>
 							<height>120</height>
-							<texture border="3">skeleton-focus.png</texture>
+							<texture border="4">skeleton-focus.png</texture>
 							<bordersize>17</bordersize>
-							<include>Animation_FocusTextureFade</include>
 							<visible>Control.HasFocus($PARAM[list_id])</visible>
 						</control>
 						<control type="image">
 							<width>347</width>
 							<height>120</height>
-							<texture colordiffuse="button_focus2">masks/categorywidget-unfocused.png</texture>
+							<texture colordiffuse="secondary_background">colors/white.png</texture>
 							<bordersize>20</bordersize>
 						</control>
 						<control type="image">
 							<top>23</top>
-							<left>113.5</left>
-							<width>120</width>
-							<height>$PARAM[icon_height]</height>
-							<texture colordiffuse="dialog_bg2" fallback="DefaultFolder.png">$PARAM[icon]</texture>
-							<aspectratio>scale</aspectratio>
+							<left>32</left>
+							<width>46</width>
+							<height>74</height>
+							<texture colordiffuse="accent_color" fallback="DefaultFolder.png">$PARAM[icon]</texture>
+							<aspectratio>keep</aspectratio>
 							<visible>!Skin.HasSetting(NoIconSilhouettes)</visible>
 						</control>
 						<control type="textbox">
 							<visible>!String.IsEqual(ListItem.FolderPath,addons://outdated/)</visible>
-							<left>47</left>
+							<left>83</left>
 							<top>25</top>
-							<width>254</width>
+							<width>232</width>
 							<height>70</height>
 							<label>$INFO[ListItem.Label]</label>
 							<textcolor>unfocused_text</textcolor>
@@ -1241,9 +1239,9 @@
 						</control>
 						<control type="textbox">
 							<visible>String.IsEqual(ListItem.FolderPath,addons://outdated/)</visible>
-							<left>47</left>
+							<left>83</left>
 							<top>25</top>
-							<width>254</width>
+							<width>232</width>
 							<height>70</height>
 							<label>$INFO[ListItem.Label] ($INFO[System.AddonUpdateCount])</label>
 							<textcolor>unfocused_text</textcolor>
@@ -1291,22 +1289,22 @@
 						<control type="image">
 							<width>347</width>
 							<height>120</height>
-							<texture colordiffuse="button_focus2">masks/categorywidget-unfocused.png</texture>
+							<texture colordiffuse="secondary_background">colors/white.png</texture>
 							<bordersize>20</bordersize>
 						</control>
 						<control type="image">
 							<top>23</top>
-							<left>113.5</left>
-							<width>120</width>
-							<height>$PARAM[icon_height]</height>
-							<texture colordiffuse="dialog_bg2" fallback="DefaultFolder.png">$PARAM[icon]</texture>
-							<aspectratio>scale</aspectratio>
+							<left>32</left>
+							<width>46</width>
+							<height>74</height>
+							<texture colordiffuse="accent_color" fallback="DefaultFolder.png">$PARAM[icon]</texture>
+							<aspectratio>keep</aspectratio>
 							<visible>!Skin.HasSetting(NoIconSilhouettes)</visible>
 						</control>
 						<control type="textbox">
-							<left>47</left>
+							<left>83</left>
 							<top>25</top>
-							<width>254</width>
+							<width>232</width>
 							<height>70</height>
 							<label>$INFO[ListItem.Label]</label>
 							<textcolor>unfocused_text</textcolor>
@@ -1322,33 +1320,31 @@
 						<depth>DepthContentPopout</depth>
 						<left>70</left>
 						<control type="image">
-							<include>FocusBounce</include>
 							<width>347</width>
 							<height>120</height>
-							<texture border="3">skeleton-focus.png</texture>
+							<texture border="4">skeleton-focus.png</texture>
 							<bordersize>17</bordersize>
-							<include>Animation_FocusTextureFade</include>
 							<visible>Control.HasFocus($PARAM[list_id])</visible>
 						</control>
 						<control type="image">
 							<width>347</width>
 							<height>120</height>
-							<texture colordiffuse="button_focus2">masks/categorywidget-unfocused.png</texture>
+							<texture colordiffuse="secondary_background">colors/white.png</texture>
 							<bordersize>20</bordersize>
 						</control>
 						<control type="image">
 							<top>23</top>
-							<left>113.5</left>
-							<width>120</width>
-							<height>$PARAM[icon_height]</height>
-							<texture colordiffuse="dialog_bg2" fallback="DefaultFolder.png">$PARAM[icon]</texture>
-							<aspectratio>scale</aspectratio>
+							<left>32</left>
+							<width>46</width>
+							<height>74</height>
+							<texture colordiffuse="accent_color" fallback="DefaultFolder.png">$PARAM[icon]</texture>
+							<aspectratio>keep</aspectratio>
 							<visible>!Skin.HasSetting(NoIconSilhouettes)</visible>
 						</control>
 						<control type="textbox">
-							<left>47</left>
+							<left>83</left>
 							<top>25</top>
-							<width>254</width>
+							<width>232</width>
 							<height>70</height>
 							<label>$INFO[ListItem.Label]</label>
 							<textcolor>unfocused_text</textcolor>
@@ -1400,20 +1396,18 @@
 						<align>center</align>
 						<onleft>9000</onleft>
 						<control type="button" id="$PARAM[button_id]">
-							<include>FocusBounce</include>
 							<width>auto</width>
 							<height>75</height>
 							<label>$PARAM[button_label]</label>
 							<textoffsetx>40</textoffsetx>
 							<onclick>$PARAM[button_onclick]</onclick>
 							<align>center</align>
-							<texturefocus border="3">skeleton-focus.png</texturefocus>
-							<texturenofocus border="40" colordiffuse="button_focus2">buttons/dnfo.png</texturenofocus>
+							<texturefocus border="4">skeleton-focus.png</texturefocus>
+							<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
 							<focusedcolor>focused_text</focusedcolor>
 							<visible>$PARAM[visible_1]</visible>
 						</control>
 						<control type="button" id="$PARAM[button_id]568">
-							<include>FocusBounce</include>
 							<width>auto</width>
 							<height>75</height>
 							<label>$PARAM[button2_label]</label>
@@ -1421,13 +1415,12 @@
 							<onclick>$PARAM[button2_onclick]</onclick>
 							<onclick>SetFocus(9000)</onclick>
 							<align>center</align>
-							<texturefocus border="3">skeleton-focus.png</texturefocus>
-							<texturenofocus border="40" colordiffuse="button_focus2" >buttons/dnfo.png</texturenofocus>
+							<texturefocus border="4">skeleton-focus.png</texturefocus>
+							<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
 							<focusedcolor>focused_text</focusedcolor>
 							<visible>$PARAM[visible_2] + Window.IsActive(home)</visible>
 						</control>
 						<control type="button" id="$PARAM[button_id]569">
-							<include>FocusBounce</include>
 							<width>auto</width>
 							<height>75</height>
 							<label>$PARAM[button3_label]</label>
@@ -1435,8 +1428,8 @@
 							<onclick>$PARAM[button3_onclick]</onclick>
 							<onclick>SetFocus(9000)</onclick>
 							<align>center</align>
-							<texturefocus border="3">skeleton-focus.png</texturefocus>
-							<texturenofocus border="40" colordiffuse="button_focus2" >buttons/dnfo.png</texturenofocus>
+							<texturefocus border="4">skeleton-focus.png</texturefocus>
+							<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
 							<focusedcolor>focused_text</focusedcolor>
 							<visible>$PARAM[visible_3] + Window.IsActive(1121)</visible>
 						</control>
@@ -1545,7 +1538,7 @@
 							<width>279</width>
 							<!-- 340 -->
 							<height>297</height>
-							<texture diffuse="masks/addons.png" colordiffuse="button_focus2">dialogs/dialog-bg-nobo.png</texture>
+							<texture colordiffuse="secondary_background">colors/white.png</texture>
 							<bordersize>20</bordersize>
 						</control>
 						<control type="image">
@@ -1634,18 +1627,16 @@
 							<visible>!Integer.IsEqual(ListItem.Progress,0)</visible>
 						</control>
 						<control type="image">
-							<include>FocusBounce</include>
 							<width>279</width>
 							<height>297</height>
-							<texture border="3">skeleton-focus.png</texture>
+							<texture border="4">skeleton-focus.png</texture>
 							<bordersize>15</bordersize>
-							<include>Animation_FocusTextureFade</include>
 							<visible>Control.HasFocus($PARAM[list_id])</visible>
 						</control>
 						<control type="image">
 							<width>279</width>
 							<height>297</height>
-							<texture diffuse="masks/addons.png" colordiffuse="button_focus2">dialogs/dialog-bg-nobo.png</texture>
+							<texture colordiffuse="secondary_background">colors/white.png</texture>
 							<bordersize>20</bordersize>
 						</control>
 						<control type="image">
@@ -1725,7 +1716,7 @@
 							<top>20</top>
 							<width>254</width>
 							<height>280</height>
-							<texture diffuse="masks/addons.png" colordiffuse="button_focus2">dialogs/dialog-bg-nobo.png</texture>
+							<texture colordiffuse="secondary_background">colors/white.png</texture>
 							<bordersize>20</bordersize>
 						</control>
 						<control type="image">
@@ -1765,22 +1756,20 @@
 						<left>70</left>
 						<depth>DepthContentPopout</depth>
 						<control type="image">
-							<include>FocusBounce</include>
 							<left>0</left>
 							<top>20</top>
 							<width>254</width>
 							<height>280</height>
-							<texture border="3">skeleton-focus.png</texture>
+							<texture border="4">skeleton-focus.png</texture>
 							<bordersize>15</bordersize>
 							<visible>Control.HasFocus($PARAM[list_id])</visible>
-							<include>Animation_FocusTextureFade</include>
 						</control>
 						<control type="image">
 							<left>0</left>
 							<top>20</top>
 							<width>254</width>
 							<height>280</height>
-							<texture diffuse="masks/addons.png" colordiffuse="button_focus2">dialogs/dialog-bg-nobo.png</texture>
+							<texture colordiffuse="secondary_background">colors/white.png</texture>
 							<bordersize>20</bordersize>
 						</control>
 						<control type="image">
@@ -2042,7 +2031,6 @@
 				<width>1820</width>
 				<height>920</height>
 				<texture colordiffuse="dialog_bg">colors/white.png</texture>
-				<bordertexture border="21" infill="false">overlays/shadow.png</bordertexture>
 				<bordersize>20</bordersize>
 			</control>
 			<control type="image" id="700$PARAM[item_id]2">
@@ -2067,7 +2055,7 @@
 				<top>858</top>
 				<width>340</width>
 				<height>100</height>
-				<texture border="21">buttons/button-nofo.png</texture>
+				<texture colordiffuse="secondary_background">colors/white.png</texture>
 			</control>
 			<control type="image" id="700$PARAM[item_id]5">
 				<left>1340</left>

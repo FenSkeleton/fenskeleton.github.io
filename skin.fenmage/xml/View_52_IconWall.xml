@@ -25,7 +25,7 @@
 						<control type="image">
 							<width>396</width>
 							<height>245</height>
-							<texture colordiffuse="button_focus2">masks/landscape-unfocused.png</texture>
+							<texture colordiffuse="secondary_background">colors/white.png</texture>
 							<!-- <bordertexture border="21" infill="false">overlays/shadow.png</bordertexture> -->
 							<bordersize>20</bordersize>
 						</control>
@@ -57,17 +57,15 @@
 						<depth>DepthContentPopout</depth>
 						<top>150</top>
 						<control type="image">
-							<include>FocusBounce</include>
 							<width>396</width>
 							<height>245</height>
-							<texture border="3">skeleton-focus.png</texture>
+							<texture border="4">skeleton-focus.png</texture>
 							<bordersize>15</bordersize>
-							<include>Animation_FocusTextureFade</include>
 						</control>
 						<control type="image">
 							<width>396</width>
 							<height>245</height>
-							<texture colordiffuse="dialog_bg">masks/landscape-unfocused.png</texture>
+							<texture colordiffuse="secondary_background">colors/white.png</texture>
 							<!-- <bordertexture border="21" infill="false">overlays/shadow.png</bordertexture> -->
 							<bordersize>20</bordersize>
 						</control>
@@ -100,7 +98,6 @@
 							<width>330</width>
 							<height>140</height>
 							<texture colordiffuse="dialog_bg">colors/white.png</texture>
-							<bordertexture border="21" infill="false">overlays/shadow.png</bordertexture>
 							<bordersize>20</bordersize>
 						</control>
 						<control type="textbox">
@@ -122,15 +119,13 @@
 							<width>330</width>
 							<height>140</height>
 							<texture colordiffuse="dialog_bg">colors/white.png</texture>
-							<bordertexture border="21" infill="false">overlays/shadow.png</bordertexture>
 							<bordersize>20</bordersize>
 						</control>
 						<control type="image">
 							<width>330</width>
 							<height>140</height>
-							<texture colordiffuse="button_focus2">colors/grey.png</texture>
+							<texture border="4">skeleton-focus.png</texture>
 							<bordersize>20</bordersize>
-							<include>Animation_FocusTextureFade</include>
 						</control>
 						<control type="textbox">
 							<left>30</left>

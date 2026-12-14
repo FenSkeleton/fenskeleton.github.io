@@ -62,7 +62,7 @@
 							<width>525</width>
 							<bottom>115</bottom>
 							<label>$VAR[InfoPanel]</label>
-							<textcolor>unfocused_text</textcolor>
+							<textcolor>white</textcolor>
 							<autoscroll delay="10000" time="3000" repeat="10000">Skin.HasSetting(autoscroll)</autoscroll>
 						</control>
 						<control type="textbox">
@@ -71,7 +71,7 @@
 							<width>525</width>
 							<bottom>105</bottom>
 							<label>$VAR[InfoPanelEpisode]</label>
-							<textcolor>unfocused_text</textcolor>
+							<textcolor>white</textcolor>
 							<autoscroll delay="10000" time="3000" repeat="10000">Skin.HasSetting(autoscroll)</autoscroll>
 						</control>
 						<control type="textbox">
@@ -94,7 +94,7 @@
 							<align>center</align>
 							<aligny>center</aligny>
 							<font>font27</font>
-							<textcolor>80FFFFFF</textcolor>
+							<textcolor>unfocused_text</textcolor>
 							<label>$LOCALIZE[19055]</label>
 							<visible>String.IsEmpty(Listitem.Plot) + String.IsEmpty(Listitem.Tagline) + !ListItem.IsCollection + !ListItem.IsParentFolder</visible>
 						</control>

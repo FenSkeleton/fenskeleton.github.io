@@ -39,7 +39,7 @@
                     <height>45</height>
                     <align>left</align>
                     <aspectratio aligny="top">keep</aspectratio>
-                    <texture colordiffuse="FF7DD3FC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
+                    <texture fallback="fenskeleton_common/brand.png">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
                 </control>
                 <control type="label">
                     <visible>!String.IsEqual(Window().Property(narrow_window),true)</visible>
@@ -136,7 +136,7 @@
                             <top>60</top>
                             <height>5</height>
                             <font>font12</font> <!-- Fenlight-Skeleton_26 -->
-                            <textcolor>FF94A3B8</textcolor>
+                            <textcolor>FFD5E2EF</textcolor>
                             <aligny>center</aligny>
                             <label>[UPPERCASE][I]$INFO[ListItem.Property(line2)][/I][/UPPERCASE]</label>
                             <scroll>false</scroll>

@@ -26,7 +26,7 @@
                 <height>45</height>
                 <align>left</align>
                 <aspectratio aligny="top">keep</aspectratio>
-                <texture colordiffuse="FF7DD3FC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
+                <texture fallback="fenskeleton_common/brand.png">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
             </control>
             <control type="label">
                 <width max="560">auto</width>

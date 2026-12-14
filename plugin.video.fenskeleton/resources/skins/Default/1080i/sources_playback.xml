@@ -20,7 +20,7 @@
                     <height>60</height>
                     <align>top</align>
                     <aspectratio aligny="top">keep</aspectratio>
-                    <texture colordiffuse="FF7DD3FC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
+                    <texture fallback="fenskeleton_common/brand.png">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
                 </control>
                 <control type="label">
                     <left>70</left>
@@ -542,7 +542,7 @@
                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
                     <align>center</align>
                     <aligny>bottom</aligny>
-                    <textcolor>FF94A3B8</textcolor>
+                    <textcolor>FFD5E2EF</textcolor>
                     <label>$INFO[Window.Property(text)]</label>
                 </control>
                 <control type="textbox" id="2002">
@@ -553,7 +553,7 @@
                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
                     <align>center</align>
                     <aligny>bottom</aligny>
-                    <textcolor>FF94A3B8</textcolor>
+                    <textcolor>FFD5E2EF</textcolor>
                 </control>
             </control>
             <!-- Resume -->

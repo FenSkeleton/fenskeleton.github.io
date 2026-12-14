@@ -84,11 +84,10 @@
 							<left>25</left>
 							<right>25</right>
 							<bottom>0</bottom>
-							<texture border="3">skeleton-focus.png</texture>
+							<texture border="4">skeleton-focus.png</texture>
 							<animation effect="fade" start="100" end="0" time="0" condition="!Control.HasFocus(9000)">Conditional</animation>
 						</control>
 						<control type="label">
-							<include>FocusBounce</include>
 							<left>65</left>
 							<bottom>0</bottom>
 							<right>10</right>
@@ -192,7 +191,6 @@
 				<onright>400</onright>
 				<usecontrolcoords>true</usecontrolcoords>
 				<control type="radiobutton" id="801">
-					<include>FocusBounce</include>
 					<width>120</width>
 					<height>120</height>
 					<align>right</align>
@@ -202,7 +200,7 @@
 					<label/>
 					<textoffsetx>40</textoffsetx>
 					<textwidth>230</textwidth>
-					<texturefocus border="3">skeleton-focus.png</texturefocus>
+					<texturefocus border="4">skeleton-focus.png</texturefocus>
 					<texturenofocus />
 					<radioposx>39</radioposx>
 					<radioposy>0</radioposy>
@@ -214,7 +212,6 @@
 					<textureradiooffnofocus colordiffuse="accent_color">icons/submenu/add-ons.png</textureradiooffnofocus>
 				</control>
 				<control type="radiobutton" id="802">
-					<include>FocusBounce</include>
 					<top>5</top>
 					<width>157</width>
 					<height>110</height>
@@ -225,7 +222,7 @@
 					<label/>
 					<textoffsetx>40</textoffsetx>
 					<textwidth>230</textwidth>
-					<texturefocus border="3">skeleton-focus.png</texturefocus>
+					<texturefocus border="4">skeleton-focus.png</texturefocus>
 					<texturenofocus />
 					<radioposx>35</radioposx>
 					<radioposy>0</radioposy>
@@ -240,7 +237,6 @@
 					<textureradiooffdisabled colordiffuse="disabled">icons/submenu/updatelibrary.png</textureradiooffdisabled>
 				</control>
 				<control type="radiobutton" id="803">
-					<include>FocusBounce</include>
 					<width>120</width>
 					<height>120</height>
 					<align>right</align>
@@ -250,7 +246,7 @@
 					<label/>
 					<textoffsetx>40</textoffsetx>
 					<textwidth>230</textwidth>
-					<texturefocus border="3">skeleton-focus.png</texturefocus>
+					<texturefocus border="4">skeleton-focus.png</texturefocus>
 					<texturenofocus />
 					<radioposx>40</radioposx>
 					<radioposy>0</radioposy>

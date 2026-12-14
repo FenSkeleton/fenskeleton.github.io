@@ -355,11 +355,35 @@
 		<value condition="Control.HasFocus(70054)">$LOCALIZE[590]: $LOCALIZE[16039]</value>
 		<value condition="Control.HasFocus(70055)">$LOCALIZE[24013]</value>
 	</variable>
+	<variable name="SettingsMovieLabel">
+		<value condition="!String.IsEmpty(Skin.String(MenuMovieLabel))">$INFO[Skin.String(MenuMovieLabel)]</value>
+		<value>Movies</value>
+	</variable>
+	<variable name="SettingsTVShowLabel">
+		<value condition="!String.IsEmpty(Skin.String(MenuTVShowLabel))">$INFO[Skin.String(MenuTVShowLabel)]</value>
+		<value>TV Shows</value>
+	</variable>
+	<variable name="SettingsCustom1Label">
+		<value condition="!String.IsEmpty(Skin.String(MenuCustom1Label))">$INFO[Skin.String(MenuCustom1Label)]</value>
+		<value>Custom 1</value>
+	</variable>
+	<variable name="SettingsCustom2Label">
+		<value condition="!String.IsEmpty(Skin.String(MenuCustom2Label))">$INFO[Skin.String(MenuCustom2Label)]</value>
+		<value>Custom 2</value>
+	</variable>
+	<variable name="SettingsCustom3Label">
+		<value condition="!String.IsEmpty(Skin.String(MenuCustom3Label))">$INFO[Skin.String(MenuCustom3Label)]</value>
+		<value>Custom 3</value>
+	</variable>
 	<variable name="SkinSettingsHelpTextVar">
-		<value condition="Container(9000).HasFocus(1)">$LOCALIZE[31129]</value>
-		<value condition="Container(9000).HasFocus(2)">$LOCALIZE[31130]</value>
-		<value condition="Container(9000).HasFocus(3)">$LOCALIZE[31169]</value>
-		<value condition="Container(9000).HasFocus(4)">$LOCALIZE[31171]</value>
+		<value condition="Container(9000).HasFocus(1)">Choose which items appear on Home and configure their menus and widgets.</value>
+		<value condition="Container(9000).HasFocus(2)">Set power-button behaviour, information panels and widget options.</value>
+		<value condition="Container(9000).HasFocus(3)">Choose a search provider and the sources shown in results.</value>
+		<value condition="Container(9000).HasFocus(4)">Configure ratings, trailer shortcuts and information panels.</value>
+		<value condition="Container(9000).HasFocus(5)">Adjust animations, touch controls, media flags and profile display.</value>
+		<value condition="Container(9000).HasFocus(6)">Manage saved artwork preferences. Skeleton TV uses a solid navigation background.</value>
+		<value condition="Container(9000).HasFocus(7)">Set how long playback controls remain on screen.</value>
+		<value condition="Container(9000).HasFocus(8)">Read the FenSkeleton changelog or open the setup guide.</value>
 	</variable>
 	<variable name="SkinSettingOSDAutoCloseTime">
 		<value condition="!String.IsEmpty(Skin.String(OSDAutoCloseTime))">$INFO[Skin.String(OSDAutoCloseTime)]</value>
