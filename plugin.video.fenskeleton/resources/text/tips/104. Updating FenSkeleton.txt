@@ -1,3 +1,6 @@
+[B][COLOR FF7DD3FC]Keep your setup when updating[/COLOR][/B]
+Close Kodi and back up your Kodi profile and any customised FenMage menu and widget XML files. Keep the backup outside the add-on folders. Install the matching FenSkeleton and FenMage updates over your existing copies. Keep the same Kodi profile and do not clear add-on data. After restarting Kodi, check your menu paths, widgets and watched progress before making changes.
+
 
 FenSkeleton has the ability to update itself. It no longer relies on a repository being installed to update.
 

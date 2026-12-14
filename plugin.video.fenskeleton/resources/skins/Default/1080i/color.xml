@@ -67,7 +67,7 @@
                             <top>0</top>
                             <width>44</width>
                             <height>44</height>
-                            <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                            <texture border="4">fenskeleton_common/flat-frame.png</texture>
                         </control>
                         <control type="image">
                             <left>2</left>
@@ -96,7 +96,7 @@
                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
                     <textcolor>FFFFFFFF</textcolor>
                     <focusedcolor>FFFFFFFF</focusedcolor>
-                    <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                    <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                     <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme_contrast)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                     <align>center</align>
                     <aligny>center</aligny>
@@ -114,7 +114,7 @@
                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
                     <textcolor>FFFFFFFF</textcolor>
                     <focusedcolor>FFFFFFFF</focusedcolor>
-                    <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                    <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                     <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme_contrast)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                     <align>center</align>
                     <aligny>center</aligny>
@@ -143,7 +143,7 @@
                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
                     <textcolor>FFFFFFFF</textcolor>
                     <focusedcolor>FFFFFFFF</focusedcolor>
-                    <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                    <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                     <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme_contrast)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                     <align>center</align>
                     <aligny>center</aligny>

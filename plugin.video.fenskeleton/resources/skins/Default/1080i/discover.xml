@@ -93,7 +93,7 @@
                     <control type="image">
                         <animation effect="fade" start="100" end="50" time="0" condition="!Control.HasFocus(2100)">Conditional</animation>
                         <width>1242</width>
-                        <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                        <texture border="4">fenskeleton_common/flat-frame.png</texture>
                     </control>
                     <control type="label">
                         <left>15</left>
@@ -178,7 +178,7 @@
                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
                     <textcolor>FFFFFFFF</textcolor>
                     <focusedcolor>FFFFFFFF</focusedcolor>
-                    <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                    <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                     <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme_contrast)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                     <align>center</align>
                     <aligny>center</aligny>
@@ -198,7 +198,7 @@
                     <font>font12</font> <!-- Fenlight-Skeleton_26 -->
                     <textcolor>FFFFFFFF</textcolor>
                     <focusedcolor>FFFFFFFF</focusedcolor>
-                    <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                    <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                     <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme_contrast)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                     <align>center</align>
                     <aligny>center</aligny>

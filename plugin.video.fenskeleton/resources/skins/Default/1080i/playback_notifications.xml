@@ -151,7 +151,7 @@
                         <font>font10</font> <!-- Fenlight-Skeleton_21 -->
                         <textcolor>FFFFFFFF</textcolor>
                         <focusedcolor>FFFFFFFF</focusedcolor>
-                        <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                        <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                         <texturenofocus colordiffuse="FF243649" border="30">fenskeleton_common/circle.png</texturenofocus>
                         <align>center</align>
                         <aligny>center</aligny>
@@ -166,7 +166,7 @@
                         <font>font10</font> <!-- Fenlight-Skeleton_21 -->
                         <textcolor>FFFFFFFF</textcolor>
                         <focusedcolor>FFFFFFFF</focusedcolor>
-                        <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                        <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                         <texturenofocus colordiffuse="FF243649" border="30">fenskeleton_common/circle.png</texturenofocus>
                         <align>center</align>
                         <aligny>center</aligny>
@@ -181,7 +181,7 @@
                         <font>font10</font> <!-- Fenlight-Skeleton_21 -->
                         <textcolor>FFFFFFFF</textcolor>
                         <focusedcolor>FFFFFFFF</focusedcolor>
-                        <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                        <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                         <texturenofocus colordiffuse="FF243649" border="30">fenskeleton_common/circle.png</texturenofocus>
                         <align>center</align>
                         <aligny>center</aligny>
@@ -222,7 +222,7 @@
                         <font>font10</font> <!-- Fenlight-Skeleton_21 -->
                         <textcolor>FFFFFFFF</textcolor>
                         <focusedcolor>FFFFFFFF</focusedcolor>
-                        <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                        <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                         <texturenofocus colordiffuse="FF243649" border="30">fenskeleton_common/circle.png</texturenofocus>
                         <align>center</align>
                         <aligny>center</aligny>
@@ -237,7 +237,7 @@
                         <font>font10</font> <!-- Fenlight-Skeleton_21 -->
                         <textcolor>FFFFFFFF</textcolor>
                         <focusedcolor>FFFFFFFF</focusedcolor>
-                        <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                        <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                         <texturenofocus colordiffuse="FF243649" border="30">fenskeleton_common/circle.png</texturenofocus>
                         <align>center</align>
                         <aligny>center</aligny>

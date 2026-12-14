@@ -478,7 +478,7 @@ def show_version_changelog_once(monitor=None):
 		last_seen = get_setting(marker_property, 'empty_setting')
 		if last_seen == version: return
 		if monitor and monitor.waitForAbort(5): return
-		text = 'FenSkeleton v%s[CR][CR]This update improves Simkl support and fixes several stability issues.[CR][CR]Highlights:[CR]- Better Simkl integration.[CR]- Fixed a Next Up timestamp bug.[CR]- Improved Kodi shutdown after playback.[CR]- General bug fixes and cleanup.[CR][CR]Thanks for testing FenSkeleton.' % version
+		text = 'FenSkeleton v%s[CR][CR]Menus now use ice-blue icons and brighter text on a navy background.[CR][CR]Open Tools and select Tips for Use for setup and upgrade guidance.' % version
 		xbmcgui.Dialog().ok('FenSkeleton Updated', text)
 		set_setting(marker_setting, version)
 	except Exception as e:

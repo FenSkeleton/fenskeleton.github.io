@@ -291,7 +291,7 @@
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -308,7 +308,7 @@
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>  
                             <align>center</align>
                             <aligny>center</aligny>
@@ -325,7 +325,7 @@
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>  
                             <align>center</align>
                             <aligny>center</aligny>
@@ -342,7 +342,7 @@
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>  
                             <align>center</align>
                             <aligny>center</aligny>
@@ -361,7 +361,7 @@
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus> 
                             <align>center</align>
                             <aligny>center</aligny>
@@ -378,7 +378,7 @@
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>                         <align>center</align>
                             <aligny>center</aligny>
                         </control>
@@ -394,7 +394,7 @@
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -411,7 +411,7 @@
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -438,7 +438,7 @@
                             <height>390</height>
                             <onup>14</onup>
                             <ondown>2051</ondown>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                         </control>
                         <control type="textbox">
@@ -523,7 +523,7 @@
 				                    <top>5</top>
 				                    <height>350</height>
 				                    <width>236</width>
-				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+				                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
 				                    <visible>Control.HasFocus(2051) | Control.HasFocus(4051)</visible>
 				                </control>
 				                <control type="image">
@@ -622,7 +622,7 @@
 				                    <top>5</top>
 				                    <height>350</height>
 				                    <width>236</width>
-				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+				                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
 				                    <visible>Control.HasFocus(2052) | Control.HasFocus(4052)</visible>
 				                </control>
 				                <control type="image">
@@ -721,7 +721,7 @@
 				                    <top>5</top>
 				                    <height>350</height>
 				                    <width>236</width>
-				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+				                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
 				                    <visible>Control.HasFocus(2053) | Control.HasFocus(4053)</visible>
 				                </control>
 				                <control type="image">
@@ -820,7 +820,7 @@
 				                    <top>5</top>
 				                    <height>350</height>
 				                    <width>236</width>
-				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+				                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
 				                    <visible>Control.HasFocus(2054) | Control.HasFocus(4054)</visible>
 				                </control>
 				                <control type="image">
@@ -919,7 +919,7 @@
 				                    <top>5</top>
 				                    <height>350</height>
 				                    <width>236</width>
-				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+				                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
 				                    <visible>Control.HasFocus(2055) | Control.HasFocus(4055)</visible>
 				                </control>
 				                <control type="image">
@@ -1009,7 +1009,7 @@
 				                <control type="image">
 				                    <height>360</height>
 				                    <width>580</width>
-				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+				                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
 				                </control>
 				                <control type="textbox">
 				                    <top>15</top>
@@ -1101,7 +1101,7 @@
 				                <control type="image">
 				                    <height>360</height>
 				                    <width>580</width>
-				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+				                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
 				                </control>
 				                <control type="textbox">
 				                    <top>15</top>
@@ -1193,7 +1193,7 @@
 				                <control type="image">
 				                    <height>360</height>
 				                    <width>580</width>
-				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+				                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
 				                </control>
 				                <control type="textbox">
 				                    <top>15</top>
@@ -1285,7 +1285,7 @@
 				                <control type="image">
 				                    <height>360</height>
 				                    <width>580</width>
-				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+				                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
 				                </control>
 				                <control type="textbox">
 				                    <top>15</top>
@@ -1396,7 +1396,7 @@
                                 <control type="image">
                                     <width>230</width>
                                     <height>360</height>
-                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
                                 </control>
                                 <control type="image">
                                     <left>6</left>
@@ -1487,7 +1487,7 @@
                                     <top>32</top>
                                     <height>296</height>
                                     <width>393</width>
-                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
                                     <visible>Control.HasFocus(2062) | Control.HasFocus(4062)</visible>
                                 </control>
                                 <control type="image">
@@ -1621,7 +1621,7 @@
                                     <top>5</top>
                                     <height>350</height>
                                     <width>236</width>
-                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
                                     <visible>Control.HasFocus(2066) | Control.HasFocus(4066)</visible>
                                 </control>
                                 <control type="image">
@@ -1732,7 +1732,7 @@
                                 <control type="image">
                                     <width>230</width>
                                     <height>360</height>
-                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
                                     <visible>Control.HasFocus(2061) | Control.HasFocus(4061)</visible>
                                     <animation effect="fade" start="100" end="60" condition="Control.HasFocus(4061)">Conditional</animation>
                                 </control>
@@ -1874,7 +1874,7 @@
 				                    <top>5</top>
 				                    <height>350</height>
 				                    <width>236</width>
-				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+				                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
 				                    <visible>Control.HasFocus(2063) | Control.HasFocus(4063)</visible>
 				                </control>
 				                <control type="image">
@@ -1973,7 +1973,7 @@
 				                    <top>5</top>
 				                    <height>350</height>
 				                    <width>236</width>
-				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+				                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
 				                    <visible>Control.HasFocus(2064) | Control.HasFocus(4064)</visible>
 				                </control>
 				                <control type="image">
@@ -2072,7 +2072,7 @@
 				                    <top>5</top>
 				                    <height>350</height>
 				                    <width>236</width>
-				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+				                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
 				                    <visible>Control.HasFocus(2065) | Control.HasFocus(4065)</visible>
 				                </control>
 				                <control type="image">

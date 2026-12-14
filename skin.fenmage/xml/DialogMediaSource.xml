@@ -56,7 +56,7 @@
 					<bottom>0</bottom>
 					<right>25</right>
 					<visible>Control.HasFocus(10)</visible>
-					<texture border="4">skeleton-focus.png</texture>
+					<texture border="5">flat-frame.png</texture>
 				</control>
 				<control type="label">
 					<left>10</left>

@@ -104,7 +104,7 @@
                                 <font>font14</font> <!-- Fenlight-Skeleton_33 -->
                                 <align>left</align>
                                 <aligny>bottom</aligny>
-                                <label>[COLOR $INFO[ListItem.Property(highlight)]][B]$INFO[ListItem.Property(quality)][/B][/COLOR]</label>
+                                <label>[COLOR $INFO[ListItem.Property(highlight_text)]][B]$INFO[ListItem.Property(quality)][/B][/COLOR]</label>
                                 <scroll>false</scroll>
                             </control>
                             <control type="label">
@@ -112,7 +112,7 @@
                                 <font>font10</font> <!-- Fenlight-Skeleton_21 -->
                                 <align>left</align>
                                 <aligny>top</aligny>
-                                <label>[COLOR $INFO[ListItem.Property(highlight)]][B]$INFO[ListItem.Property(provider)][/B][/COLOR]</label>
+                                <label>[COLOR $INFO[ListItem.Property(highlight_text)]][B]$INFO[ListItem.Property(provider)][/B][/COLOR]</label>
                                 <scroll>false</scroll>
                             </control>
                         </control>
@@ -127,7 +127,7 @@
                                 <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
-                                <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)][/UPPERCASE]</label>
+                                <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight_text)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight_text)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight_text)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)][/UPPERCASE]</label>
                                 <scroll>false</scroll>
                             </control>
                             <control type="label">
@@ -139,7 +139,7 @@
                                 <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
-                                <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
+                                <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight_text)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
                                 <scroll>false</scroll>
                             </control>
                             <control type="label">
@@ -151,7 +151,7 @@
                                 <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
-                                <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Title: [/B][/COLOR]$INFO[ListItem.Property(count)] $INFO[ListItem.Property(name)][/UPPERCASE]</label>
+                                <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight_text)]][B]Title: [/B][/COLOR]$INFO[ListItem.Property(count)] $INFO[ListItem.Property(name)][/UPPERCASE]</label>
                                 <scroll>false</scroll>
                             </control>
                         </control>
@@ -189,11 +189,14 @@
                                 <animation effect="fade" start="100" end="60" time="0" condition="!Control.HasFocus(2000)">Conditional</animation>
                                 <control type="image">
                                     <width>1180</width>
-                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
                                 </control>
                                 <control type="image">
-                                    <width>200</width>
-                                    <texture colordiffuse="$INFO[ListItem.Property(highlight)]" border="30">fenskeleton_common/left-circle.png</texture>
+                                    <left>7</left>
+                                    <top>9</top>
+                                    <width>6</width>
+                                    <height>92</height>
+                                    <texture colordiffuse="$INFO[ListItem.Property(highlight)]">fenskeleton_common/white.png</texture>
                                 </control>
                             </control>
                             <control type="group">
@@ -228,7 +231,7 @@
                                     <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
-                                    <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)][/UPPERCASE]</label>
+                                    <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight_text)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight_text)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight_text)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)][/UPPERCASE]</label>
                                     <scroll>Control.HasFocus(2000)</scroll>
                                 </control>
                                 <control type="label">
@@ -240,7 +243,7 @@
                                     <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
-                                    <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
+                                    <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight_text)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
                                     <scroll>Control.HasFocus(2000)</scroll>
                                 </control>
                                 <control type="label">
@@ -252,7 +255,7 @@
                                     <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
-                                    <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Title: [/B][/COLOR]$INFO[ListItem.Property(count)] $INFO[ListItem.Property(name)][/UPPERCASE]</label>
+                                    <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight_text)]][B]Title: [/B][/COLOR]$INFO[ListItem.Property(count)] $INFO[ListItem.Property(name)][/UPPERCASE]</label>
                                     <scroll>Control.HasFocus(2000)</scroll>
                                 </control>
                             </control>
@@ -375,7 +378,7 @@
                                     <font>font14</font> <!-- Fenlight-Skeleton_33 -->
                                     <align>left</align>
                                     <aligny>bottom</aligny>
-                                    <label>[COLOR $INFO[ListItem.Property(highlight)]][B]$INFO[ListItem.Property(quality)][/B][/COLOR]</label>
+                                    <label>[COLOR $INFO[ListItem.Property(highlight_text)]][B]$INFO[ListItem.Property(quality)][/B][/COLOR]</label>
                                     <scroll>false</scroll>
                                 </control>
                                 <control type="label">
@@ -383,7 +386,7 @@
                                     <font>font10</font> <!-- Fenlight-Skeleton_21 -->
                                     <align>left</align>
                                     <aligny>top</aligny>
-                                    <label>[COLOR $INFO[ListItem.Property(highlight)]][B]$INFO[ListItem.Property(provider)][/B][/COLOR]</label>
+                                    <label>[COLOR $INFO[ListItem.Property(highlight_text)]][B]$INFO[ListItem.Property(provider)][/B][/COLOR]</label>
                                     <scroll>false</scroll>
                                 </control>
                             </control>
@@ -396,7 +399,7 @@
                                 <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
-                                <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)][/UPPERCASE]</label>
+                                <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight_text)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight_text)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight_text)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)][/UPPERCASE]</label>
                                 <scroll>false</scroll>
                             </control>
                             <control type="label">
@@ -408,7 +411,7 @@
                                 <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
-                                <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
+                                <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight_text)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
                                 <scroll>false</scroll>
                             </control>
                             <control type="label">
@@ -420,7 +423,7 @@
                                 <textcolor>FFFFFFFF</textcolor>
                                 <align>left</align>
                                 <aligny>center</aligny>
-                                <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Title: [/B][/COLOR]$INFO[ListItem.Property(count)] $INFO[ListItem.Property(name)][/UPPERCASE]</label>
+                                <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight_text)]][B]Title: [/B][/COLOR]$INFO[ListItem.Property(count)] $INFO[ListItem.Property(name)][/UPPERCASE]</label>
                                 <scroll>false</scroll>
                             </control>
                         </control>
@@ -458,11 +461,14 @@
                                 <height>110</height>
                                 <control type="image">
                                     <width>925</width>
-                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
                                 </control>
                                 <control type="image">
-                                    <width>175</width>
-                                    <texture colordiffuse="$INFO[ListItem.Property(highlight)]" border="30">fenskeleton_common/left-circle.png</texture>
+                                    <left>7</left>
+                                    <top>9</top>
+                                    <width>6</width>
+                                    <height>92</height>
+                                    <texture colordiffuse="$INFO[ListItem.Property(highlight)]">fenskeleton_common/white.png</texture>
                                 </control>
                             </control>
                             <control type="group">
@@ -497,7 +503,7 @@
                                     <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
-                                    <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)][/UPPERCASE]</label>
+                                    <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight_text)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight_text)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight_text)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)][/UPPERCASE]</label>
                                     <scroll>Control.HasFocus(2001)</scroll>
                                 </control>
                                 <control type="label">
@@ -509,7 +515,7 @@
                                     <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
-                                    <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
+                                    <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight_text)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
                                     <scroll>Control.HasFocus(2001)</scroll>
                                 </control>
                                 <control type="label">
@@ -521,7 +527,7 @@
                                     <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
-                                    <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Title: [/B][/COLOR]$INFO[ListItem.Property(count)] $INFO[ListItem.Property(name)][/UPPERCASE]</label>
+                                    <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight_text)]][B]Title: [/B][/COLOR]$INFO[ListItem.Property(count)] $INFO[ListItem.Property(name)][/UPPERCASE]</label>
                                     <scroll>Control.HasFocus(2001)</scroll>
                                 </control>
                             </control>
@@ -648,7 +654,7 @@
                                     <font>font14</font> <!-- Fenlight-Skeleton_33 -->
                                     <align>left</align>
                                     <aligny>bottom</aligny>
-                                    <label>[COLOR $INFO[ListItem.Property(highlight)]][B]$INFO[ListItem.Property(quality)][/B][/COLOR]</label>
+                                    <label>[COLOR $INFO[ListItem.Property(highlight_text)]][B]$INFO[ListItem.Property(quality)][/B][/COLOR]</label>
                                     <scroll>false</scroll>
                                 </control>
                                 <control type="label">
@@ -656,7 +662,7 @@
                                     <font>font10</font> <!-- Fenlight-Skeleton_21 -->
                                     <align>left</align>
                                     <aligny>top</aligny>
-                                    <label>[COLOR $INFO[ListItem.Property(highlight)]][B]$INFO[ListItem.Property(provider)][/B][/COLOR]</label>
+                                    <label>[COLOR $INFO[ListItem.Property(highlight_text)]][B]$INFO[ListItem.Property(provider)][/B][/COLOR]</label>
                                     <scroll>false</scroll>
                                 </control>
                             </control>
@@ -670,7 +676,7 @@
                                 <align>left</align>
                                 <aligny>center</aligny>
                                 <scroll>false</scroll>
-                                <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
+                                <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight_text)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight_text)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight_text)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)]     [COLOR $INFO[ListItem.Property(highlight_text)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
                             </control>
                             <control type="label">
                                 <top>80</top>
@@ -718,11 +724,14 @@
                                 <height>110</height>
                                 <control type="image">
                                     <width>1700</width>
-                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
                                 </control>
                                 <control type="image">
-                                    <width>200</width>
-                                    <texture colordiffuse="$INFO[ListItem.Property(highlight)]" border="30">fenskeleton_common/left-circle.png</texture>
+                                    <left>7</left>
+                                    <top>9</top>
+                                    <width>6</width>
+                                    <height>92</height>
+                                    <texture colordiffuse="$INFO[ListItem.Property(highlight)]">fenskeleton_common/white.png</texture>
                                 </control>
                             </control>
                             <control type="group">
@@ -757,7 +766,7 @@
                                     <textcolor>FFFFFFFF</textcolor>
                                     <align>left</align>
                                     <aligny>center</aligny>
-                                    <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)]     [COLOR $INFO[ListItem.Property(highlight)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
+                                    <label>[UPPERCASE][COLOR $INFO[ListItem.Property(highlight_text)]][B]Size: [/B][/COLOR]$INFO[ListItem.Property(size_label)]     [COLOR $INFO[ListItem.Property(highlight_text)]][B]Hoster: [/B][/COLOR]$INFO[ListItem.Property(source_type)]     [COLOR $INFO[ListItem.Property(highlight_text)]][B]Site: [/B][/COLOR]$INFO[ListItem.Property(source_site)]     [COLOR $INFO[ListItem.Property(highlight_text)]][B]Info: [/B][/COLOR]$INFO[ListItem.Property(extraInfo)][/UPPERCASE]</label>
                                     <scroll>Control.HasFocus(2002)</scroll>
                                 </control>
                                 <control type="label">
@@ -917,7 +926,7 @@
                     <control type="image">
                         <animation effect="fade" start="100" end="50" time="0" condition="!Control.HasFocus(2100)">Conditional</animation>
                         <width>750</width>
-                        <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                        <texture border="4">fenskeleton_common/flat-frame.png</texture>
                     </control>
                     <control type="label">
                         <left>70</left>

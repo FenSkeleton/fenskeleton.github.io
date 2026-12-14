@@ -210,7 +210,7 @@
 							<top>-10</top>
 							<width>595</width>
 							<height>100</height>
-							<texture border="4">skeleton-focus.png</texture>
+							<texture border="5">flat-frame.png</texture>
 						</control>
 						<control type="label">
 							<left>40</left>
@@ -250,7 +250,7 @@
 								<top>-10</top>
 								<width>595</width>
 								<height>100</height>
-								<texture border="4">skeleton-focus.png</texture>
+								<texture border="5">flat-frame.png</texture>
 							</control>
 							<control type="label">
 								<left>40</left>
@@ -342,7 +342,7 @@
 								<top>6</top>
 								<width>218</width>
 								<height>280</height>
-								<texture border="4">skeleton-focus.png</texture>
+								<texture border="5">flat-frame.png</texture>
 								<animation effect="fade" start="100" end="0" time="200">Unfocus</animation>
 							</control>
 						</control>
@@ -469,7 +469,7 @@
 									<top>1</top>
 									<width>446</width>
 									<height>33</height>
-									<texture border="4">skeleton-focus.png</texture>
+									<texture border="5">flat-frame.png</texture>
 									<visible>Control.HasFocus(41)</visible>
 								</control>
 								<control type="label">

@@ -72,7 +72,7 @@
                         <height>85</height>
                         <control type="image">
                             <width>300</width>
-                            <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                            <texture border="4">fenskeleton_common/flat-frame.png</texture>
                         </control>
                     </control>
                     <control type="label">
@@ -145,7 +145,7 @@
                         <visible>Control.HasFocus(2101)</visible>
                         <height>85</height>
                         <width>1160</width>
-                        <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                        <texture border="4">fenskeleton_common/flat-frame.png</texture>
                     </control>
                     <!-- LABEL -->
                     <control type="group">

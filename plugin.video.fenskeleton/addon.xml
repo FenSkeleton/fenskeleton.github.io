@@ -12,17 +12,19 @@
   <extension point="xbmc.python.module" library="resources/lib/" />
   <extension point="xbmc.addon.metadata">
     <reuselanguageinvoker>false</reuselanguageinvoker>
-    <summary lang="en">FenSkeleton - lean multi-debrid resolver for TMDbHelper</summary>
-    <description lang="en">Fast, minimal debrid resolver built on the stable v0.1.10 engine. Pairs with TMDbHelper for browsing. Supports Real-Debrid, AllDebrid, Premiumize, TorBox and Easynews. External scraper modules such as CocoScrapers and Magneto are supported. Works with Fen-Mage skin.</description>
+    <summary lang="en">FenSkeleton for films, TV shows and watched progress</summary>
+    <description lang="en">Browse movies and TV shows, search for a title and follow your watched progress in Kodi. Use Because You Watched to find related titles or Random Next Up to rotate through eligible shows. Works with FenMage and TMDbHelper. Open Tools, then Tips for Use for setup and update guidance.</description>
     <platform>all</platform>
     <email>fenskeleton@gmail.com</email>
     <disclaimer lang="en">The author of this addon does not host any content. For personal use with content you have the right to access only.</disclaimer>
     <license>GNU GENERAL PUBLIC LICENSE Version 2.0</license>
     <assets>
-      <icon>icon.png</icon>
+      <icon>resources/media/skull-navy.png</icon>
       <fanart>fanart.jpg</fanart>
     </assets>
-    <news>v0.0.25 - Source Failover Playback: manual selection, Autoplay, Random Next Up and scraped Next Episode playback now advance through the existing ordered source list when a source fails, without re-scraping or looping back.
+    <news>0.0.26 preview - Higher contrast menus, line icons and clearer programme descriptions.
+
+v0.0.25 - Source Failover Playback: manual selection, Autoplay, Random Next Up and scraped Next Episode playback now advance through the existing ordered source list when a source fails, without re-scraping or looping back.
 v0.0.24 - Full standalone Simkl test build: native Simkl history, progress, Next Episodes and list reads; activity-gated incremental refresh; complete playback scrobbling; Simkl-only indicators; manual migration and repair tools; removes the heavy automatic Trakt startup import; and reduces repeated Next Episodes work.
 v0.0.23 - Fixed Simkl QR image caching so authorization displays the current Simkl code instead of a stale Trakt QR.
 v0.0.22 - Android-safe WatchState and auth groundwork: delays local Trakt cache sync until Kodi is idle, avoids blocking scraping/playback, fixes Trakt device activation polling so the code window stays open correctly, and adds the first read-only Simkl authorization skeleton.

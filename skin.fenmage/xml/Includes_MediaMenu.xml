@@ -10,9 +10,9 @@
 		<textcolor>unfocused_text</textcolor>
 		<focusedcolor>focused_text</focusedcolor>
 		<invalidcolor>invalid</invalidcolor>
-		<texturefocus border="4">skeleton-focus.png</texturefocus>
+		<texturefocus border="5">flat-frame.png</texturefocus>
 		<texturenofocus />
-		<alttexturefocus border="4">skeleton-focus.png</alttexturefocus>
+		<alttexturefocus border="5">flat-frame.png</alttexturefocus>
 		<alttexturenofocus></alttexturenofocus>
 	</include>
 	<include name="PVRQuickNavItemsCommon">
@@ -24,7 +24,7 @@
 				<align>center</align>
 				<aligny>center</aligny>
 				<font></font>
-				<texturefocus border="4">skeleton-focus.png</texturefocus>
+				<texturefocus border="5">flat-frame.png</texturefocus>
 				<texturenofocus />
 				<radioposx>26</radioposx>
 				<radioposy>0</radioposy>

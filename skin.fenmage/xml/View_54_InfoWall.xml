@@ -16,7 +16,7 @@
 				<left>-4</left>
 				<width>384</width>
 				<height>388</height>
-				<texture border="4">skeleton-focus.png</texture>
+				<texture border="5">flat-frame.png</texture>
 				<bordersize>20</bordersize>
 				<visible>$PARAM[focused]</visible>
 			</control>
@@ -54,7 +54,7 @@
 				<left>-4</left>
 				<width>288</width>
 				<height>288</height>
-				<texture border="4">skeleton-focus.png</texture>
+				<texture border="5">flat-frame.png</texture>
 				<bordersize>19</bordersize>
 				<visible>$PARAM[focused] + [Control.IsVisible(54) | Control.IsVisible(500)]</visible>
 			</control>
@@ -63,7 +63,7 @@
 				<left>-4</left>
 				<width>288</width>
 				<height>288</height>
-				<texture border="4">skeleton-focus.png</texture>
+				<texture border="5">flat-frame.png</texture>
 				<bordersize>19</bordersize>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 			</control>
@@ -72,7 +72,7 @@
 				<left>-4</left>
 				<width>288</width>
 				<height>288</height>
-				<texture border="4">skeleton-focus.png</texture>
+				<texture border="5">flat-frame.png</texture>
 				<bordersize>19</bordersize>
 				<visible>$PARAM[focused] + [Control.HasFocus(14100) | ControlGroup(400).HasFocus | Control.HasFocus(450)]</visible>
 			</control>
@@ -162,7 +162,7 @@
 				<left>-4</left>
 				<width>355</width>
 				<height>291</height>
-				<texture border="4">skeleton-focus.png</texture>
+				<texture border="5">flat-frame.png</texture>
 				<bordersize>19</bordersize>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 			</control>
@@ -431,7 +431,7 @@
 				<left>-4</left>
 				<width>461</width>
 				<height>352</height>
-				<texture border="4">skeleton-focus.png</texture>
+				<texture border="5">flat-frame.png</texture>
 				<bordersize>17</bordersize>
 				<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 			</control>
@@ -691,7 +691,7 @@
 					<top>-14</top>
 					<width>243</width>
 					<height>332</height>
-					<texture border="4">skeleton-focus.png</texture>
+					<texture border="5">flat-frame.png</texture>
 					<bordersize>19</bordersize>
 					<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 				</control>
@@ -700,7 +700,7 @@
 					<top>-14</top>
 					<width>243</width>
 					<height>332</height>
-					<texture border="4">skeleton-focus.png</texture>
+					<texture border="5">flat-frame.png</texture>
 					<bordersize>19</bordersize>
 					<visible>$PARAM[focused] + [Control.IsVisible(54) | Control.IsVisible(500)]</visible>
 				</control>
@@ -762,7 +762,7 @@
 					<top>-14</top>
 					<width>243</width>
 					<height>332</height>
-					<texture border="4">skeleton-focus.png</texture>
+					<texture border="5">flat-frame.png</texture>
 					<bordersize>19</bordersize>
 					<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 				</control>
@@ -771,7 +771,7 @@
 					<top>-14</top>
 					<width>243</width>
 					<height>332</height>
-					<texture border="4">skeleton-focus.png</texture>
+					<texture border="5">flat-frame.png</texture>
 					<bordersize>19</bordersize>
 					<visible>$PARAM[focused] + [Control.IsVisible(54) | Control.IsVisible(500)]</visible>
 				</control>
@@ -929,7 +929,7 @@
 					<top>-14</top>
 					<width>283</width>
 					<height>387</height>
-					<texture border="4">skeleton-focus.png</texture>
+					<texture border="5">flat-frame.png</texture>
 					<bordersize>17</bordersize>
 					<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 				</control>
@@ -938,7 +938,7 @@
 					<top>-14</top>
 					<width>283</width>
 					<height>387</height>
-					<texture border="4">skeleton-focus.png</texture>
+					<texture border="5">flat-frame.png</texture>
 					<bordersize>17</bordersize>
 					<visible>$PARAM[focused] + [Control.IsVisible(54) | Control.IsVisible(500)]</visible>
 				</control>
@@ -1001,7 +1001,7 @@
 					<top>-14</top>
 					<width>283</width>
 					<height>387</height>
-					<texture border="4">skeleton-focus.png</texture>
+					<texture border="5">flat-frame.png</texture>
 					<bordersize>17</bordersize>
 					<visible>$PARAM[focused] + Control.HasFocus($PARAM[list_id])</visible>
 				</control>
@@ -1010,7 +1010,7 @@
 					<top>-14</top>
 					<width>283</width>
 					<height>387</height>
-					<texture border="4">skeleton-focus.png</texture>
+					<texture border="5">flat-frame.png</texture>
 					<bordersize>17</bordersize>
 					<visible>$PARAM[focused] + [Control.IsVisible(54) | Control.IsVisible(500)]</visible>
 				</control>

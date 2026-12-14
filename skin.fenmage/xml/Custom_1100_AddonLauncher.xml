@@ -84,7 +84,7 @@
 							<left>25</left>
 							<right>25</right>
 							<bottom>0</bottom>
-							<texture border="4">skeleton-focus.png</texture>
+							<texture border="5">flat-frame.png</texture>
 							<animation effect="fade" start="100" end="0" time="0" condition="!Control.HasFocus(9000)">Conditional</animation>
 						</control>
 						<control type="label">
@@ -200,7 +200,7 @@
 					<label/>
 					<textoffsetx>40</textoffsetx>
 					<textwidth>230</textwidth>
-					<texturefocus border="4">skeleton-focus.png</texturefocus>
+					<texturefocus border="5">flat-frame.png</texturefocus>
 					<texturenofocus />
 					<radioposx>39</radioposx>
 					<radioposy>0</radioposy>
@@ -222,7 +222,7 @@
 					<label/>
 					<textoffsetx>40</textoffsetx>
 					<textwidth>230</textwidth>
-					<texturefocus border="4">skeleton-focus.png</texturefocus>
+					<texturefocus border="5">flat-frame.png</texturefocus>
 					<texturenofocus />
 					<radioposx>35</radioposx>
 					<radioposy>0</radioposy>
@@ -246,7 +246,7 @@
 					<label/>
 					<textoffsetx>40</textoffsetx>
 					<textwidth>230</textwidth>
-					<texturefocus border="4">skeleton-focus.png</texturefocus>
+					<texturefocus border="5">flat-frame.png</texturefocus>
 					<texturenofocus />
 					<radioposx>40</radioposx>
 					<radioposy>0</radioposy>

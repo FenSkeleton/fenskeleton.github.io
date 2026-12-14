@@ -9,6 +9,19 @@ from modules.settings import provider_sort_ranks, avoid_episode_spoilers, max_th
 from modules.kodi_utils import get_icon, kodi_dialog, hide_busy_dialog, addon_fanart, select_dialog, ok_dialog, notification
 # from modules.kodi_utils import logger
 
+# Presentation only. Keep the original swatch and the user's saved colours.
+_SOURCE_TEXT = {
+	'FF01662A': 'FF6EE7B7', 'FF3C9900': 'FFBEF264', 'FF7C7C7C': 'FFCBD5E1',
+	'FF7A01CC': 'FFD8B4FE', 'FF3233FF': 'FFA5B4FC', 'FF0166FF': 'FF93C5FD',
+	'FF008EB2': 'FF7DD3FC', 'FFB36B00': 'FFFDBA74', 'FFFF3300': 'FFFF997F',
+	'GREEN': 'FF6EE7B7', 'DARKGREEN': 'FF6EE7B7'
+}
+
+
+def source_text_color(color):
+	return _SOURCE_TEXT.get(str(color).upper(), color)
+
+
 class SourcesResults(BaseDialog):
 	def __init__(self, *args, **kwargs):
 		BaseDialog.__init__(self, *args)
@@ -158,7 +171,7 @@ class SourcesResults(BaseDialog):
 					if 'Uncached' in item['cache_provider']:
 						if 'seeders' in item: set_properties({'source_type': 'UNCACHED (%d SEEDERS)' % get('seeders', 0)})
 						else: set_properties({'source_type': 'UNCACHED'})
-						set_properties({'highlight': 'FF7C7C7C'})
+						highlight = 'FF7C7C7C'
 					else:
 						if provider in ('REAL-DEBRID', 'ALLDEBRID'):
 							if self.external_cache_check: cache_flag = '[B]CACHED[/B]'
@@ -166,7 +179,7 @@ class SourcesResults(BaseDialog):
 						else: cache_flag = '[B]CACHED[/B]'
 						if highlight_type == 0: key = provider_lower
 						else: key = basic_quality
-						set_properties({'highlight': self.info_highlights_dict[key]})
+						highlight = self.info_highlights_dict[key]
 						if pack: set_properties({'source_type': '%s [B]PACK[/B]' % cache_flag})
 						else: set_properties({'source_type': '%s' % cache_flag})
 					set_properties({'provider': provider})
@@ -175,7 +188,9 @@ class SourcesResults(BaseDialog):
 					provider, provider_icon = self.get_provider_and_path(source.lower())
 					if highlight_type == 0: key = provider
 					else: key = basic_quality
-					set_properties({'highlight': self.info_highlights_dict[key], 'source_type': 'DIRECT', 'provider': provider.upper()})
+					highlight = self.info_highlights_dict[key]
+					set_properties({'source_type': 'DIRECT', 'provider': provider.upper()})
+				set_properties({'highlight': highlight, 'highlight_text': source_text_color(highlight)})
 				set_properties({'name': name.upper(), 'source_site': source_site, 'provider_icon': provider_icon, 'quality_icon': quality_icon, 'count': '%02d.' % count,
 						'size_label': get('size_label', 'N/A'), 'extraInfo': extraInfo, 'quality': quality.upper(), 'hash': get('hash', 'N/A'), 'source': json.dumps(item)})	
 				item_list.append((listitem, count))
@@ -412,7 +427,7 @@ class SourcesInfo(BaseDialog):
 		self.setProperty('source_site', self.item_get_property('source_site'))
 		self.setProperty('size_label', self.item_get_property('size_label'))
 		self.setProperty('extraInfo', self.item_get_property('extraInfo'))
-		self.setProperty('highlight', self.item_get_property('highlight'))
+		self.setProperty('highlight', source_text_color(self.item_get_property('highlight')))
 		self.setProperty('hash', self.item_get_property('hash'))
 		self.setProperty('provider', self.item_get_property('provider').lower())
 		self.setProperty('quality', self.item_get_property('quality').lower())

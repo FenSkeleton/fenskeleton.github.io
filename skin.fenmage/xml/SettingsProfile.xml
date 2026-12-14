@@ -98,7 +98,7 @@
 							<top>5</top>
 							<width>320</width>
 							<height>380</height>
-							<texture border="4">skeleton-focus.png</texture>
+							<texture border="5">flat-frame.png</texture>
 							<bordersize>20</bordersize>
 						</control>
 						<control type="image">
@@ -198,7 +198,7 @@
 					<control type="image">
 						<right>50</right>
 						<bottom>0</bottom>
-						<texture border="4">skeleton-focus.png</texture>
+						<texture border="5">flat-frame.png</texture>
 						<animation effect="fade" start="100" end="50" time="40" condition="!Control.HasFocus(9000)">Conditional</animation>
 					</control>
 					<control type="label">

@@ -1,3 +1,11 @@
+FenMage 0.0.11 preview
+- The Skeleton TV preview brings nine shortcuts and a channel chooser to Home.
+- Existing users can opt in under Skin settings, then Main menu items.
+- Next Up, Random Next Up and Because You Watched use the existing FenSkeleton actions.
+- Updated FenMage navigation with slate-blue panels, ice-blue icons and yellow focus borders.
+- Made menu labels and programme descriptions easier to read on a television.
+- Added help for all eight Skin Settings categories.
+
 FenMage v0.0.10
 - Replace the three-second branded startup splash with a quiet one-second black transition.
 - Update setup wording so CocoScrapers is no longer implied as the forced first-boot choice.

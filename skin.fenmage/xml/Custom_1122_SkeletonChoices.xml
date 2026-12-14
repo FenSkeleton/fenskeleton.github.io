@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window type="dialog" id="1122">
+	<defaultcontrol always="true">101</defaultcontrol>
+	<zorder>10</zorder>
+	<controls>
+		<control type="image">
+			<left>0</left>
+			<top>0</top>
+			<width>1920</width>
+			<height>1080</height>
+			<texture colordiffuse="dialog_tint">colors/white.png</texture>
+		</control>
+		<control type="label">
+			<left>584</left>
+			<top>264</top>
+			<width>790</width>
+			<height>78</height>
+			<label>Skeleton TV</label>
+			<font>font45_title</font>
+			<textcolor>accent_color</textcolor>
+			<aligny>center</aligny>
+		</control>
+		<control type="button" id="101">
+			<left>580</left>
+			<top>366</top>
+			<width>760</width>
+			<height>92</height>
+			<label>Next Up</label>
+			<font>font32_title</font>
+			<textcolor>white</textcolor>
+			<focusedcolor>white</focusedcolor>
+			<align>left</align>
+			<aligny>center</aligny>
+			<textoffsetx>30</textoffsetx>
+			<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+			<texturenofocus border="14">tiles/tile.png</texturenofocus>
+			<onleft>104</onleft>
+			<onright>102</onright>
+			<onup>104</onup>
+			<ondown>102</ondown>
+			<onclick>Dialog.Close(1122)</onclick>
+			<onclick>ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=build_next_episode,return)</onclick>
+			<onback>Dialog.Close(1122)</onback>
+		</control>
+		<control type="button" id="102">
+			<left>580</left>
+			<top>474</top>
+			<width>760</width>
+			<height>92</height>
+			<label>Random Next Up</label>
+			<font>font32_title</font>
+			<textcolor>white</textcolor>
+			<focusedcolor>white</focusedcolor>
+			<align>left</align>
+			<aligny>center</aligny>
+			<textoffsetx>30</textoffsetx>
+			<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+			<texturenofocus border="14">tiles/tile.png</texturenofocus>
+			<onleft>101</onleft>
+			<onright>103</onright>
+			<onup>101</onup>
+			<ondown>103</ondown>
+			<onclick>Dialog.Close(1122)</onclick>
+			<onclick>RunPlugin(plugin://plugin.video.fenskeleton/?mode=play_random_next_up)</onclick>
+			<onback>Dialog.Close(1122)</onback>
+		</control>
+		<control type="button" id="103">
+			<left>580</left>
+			<top>582</top>
+			<width>760</width>
+			<height>92</height>
+			<label>Because You Watched</label>
+			<font>font32_title</font>
+			<textcolor>white</textcolor>
+			<focusedcolor>white</focusedcolor>
+			<align>left</align>
+			<aligny>center</aligny>
+			<textoffsetx>30</textoffsetx>
+			<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+			<texturenofocus border="14">tiles/tile.png</texturenofocus>
+			<onleft>102</onleft>
+			<onright>104</onright>
+			<onup>102</onup>
+			<ondown>104</ondown>
+			<onclick>Dialog.Close(1122)</onclick>
+			<onclick>ActivateWindow(1123)</onclick>
+			<onback>Dialog.Close(1122)</onback>
+		</control>
+		<control type="button" id="104">
+			<left>580</left>
+			<top>690</top>
+			<width>760</width>
+			<height>92</height>
+			<label>Back</label>
+			<font>font32_title</font>
+			<textcolor>white</textcolor>
+			<focusedcolor>white</focusedcolor>
+			<align>left</align>
+			<aligny>center</aligny>
+			<textoffsetx>30</textoffsetx>
+			<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+			<texturenofocus border="14">tiles/tile.png</texturenofocus>
+			<onleft>103</onleft>
+			<onright>101</onright>
+			<onup>103</onup>
+			<ondown>101</ondown>
+			<onclick>Dialog.Close(1122)</onclick>
+			<onback>Dialog.Close(1122)</onback>
+		</control>
+	</controls>
+</window>

@@ -470,7 +470,7 @@ class ExtrasUtils:
 				                    <top>5</top>
 				                    <height>350</height>
 				                    <width>236</width>
-				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+				                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
 				                    <visible>Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})</visible>
 				                </control>
 				                <control type="image">
@@ -564,7 +564,7 @@ class ExtrasUtils:
 				                <control type="image">
 				                    <height>360</height>
 				                    <width>580</width>
-				                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+				                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
 				                </control>
 				                <control type="textbox">
 				                    <top>15</top>
@@ -634,7 +634,7 @@ class ExtrasUtils:
                             <height>390</height>
                             <onup>{p_container_no}</onup>
                             <ondown>{n_container_no}</ondown>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                         </control>
                         <control type="textbox">
@@ -693,7 +693,7 @@ class ExtrasUtils:
                     <width>60</width>
                     <height>60</height>
                     <aspectratio aligny="top">keep</aspectratio>
-                    <texture colordiffuse="FF7DD3FC">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
+                    <texture fallback="fenskeleton_common/brand.png">$INFO[Window(10000).Property(fenskeleton.addon_icon_mini)]</texture>
                 </control>
                 <control type="group">
                     <visible>String.IsEqual(ListItem.Property(info_alert),)</visible>
@@ -963,7 +963,7 @@ class ExtrasUtils:
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -980,7 +980,7 @@ class ExtrasUtils:
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -997,7 +997,7 @@ class ExtrasUtils:
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -1014,7 +1014,7 @@ class ExtrasUtils:
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -1033,7 +1033,7 @@ class ExtrasUtils:
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -1050,7 +1050,7 @@ class ExtrasUtils:
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>                         <align>center</align>
                             <aligny>center</aligny>
                         </control>
@@ -1066,7 +1066,7 @@ class ExtrasUtils:
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -1083,7 +1083,7 @@ class ExtrasUtils:
                             <font>font13</font> <!-- Fenlight-Skeleton_30 -->
                             <textcolor>FFFFFFFF</textcolor>
                             <focusedcolor>FFFFFFFF</focusedcolor>
-                            <texturefocus border="3">fenskeleton_common/skeleton-focus.png</texturefocus>
+                            <texturefocus border="4">fenskeleton_common/flat-frame.png</texturefocus>
                             <texturenofocus colordiffuse="$INFO[Window(10000).Property(fenskeleton.window_theme.extras)]" border="30">fenskeleton_common/circle.png</texturenofocus>
                             <align>center</align>
                             <aligny>center</aligny>
@@ -1193,7 +1193,7 @@ class ExtrasUtils:
                                     <top>5</top>
                                     <height>350</height>
                                     <width>236</width>
-                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
                                     <visible>Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})</visible>
                                 </control>
                                 <control type="image">
@@ -1294,7 +1294,7 @@ class ExtrasUtils:
                                     <top>32</top>
                                     <height>296</height>
                                     <width>393</width>
-                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
                                     <visible>Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})</visible>
                                 </control>
                                 <control type="image">
@@ -1410,7 +1410,7 @@ class ExtrasUtils:
                                 <control type="image">
                                     <width>230</width>
                                     <height>360</height>
-                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
                                     <visible>Control.HasFocus({container_no}) | Control.HasFocus({scrollbar_no})</visible>
                                     <animation effect="fade" start="100" end="60" condition="Control.HasFocus({scrollbar_no})">Conditional</animation>
                                 </control>
@@ -1566,7 +1566,7 @@ class ExtrasUtils:
                                 <control type="image">
                                     <width>230</width>
                                     <height>360</height>
-                                    <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                                    <texture border="4">fenskeleton_common/flat-frame.png</texture>
                                 </control>
                                 <control type="image">
                                     <left>6</left>

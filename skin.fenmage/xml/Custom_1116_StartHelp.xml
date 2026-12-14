@@ -35,7 +35,7 @@
 				<onclick condition="!Skin.HasSetting(firsttimerun)">Skin.ToggleSetting(firsttimerun)</onclick>
 				<onclick>back</onclick>
 				<align>center</align>
-				<texturefocus border="4">skeleton-focus.png</texturefocus>
+				<texturefocus border="5">flat-frame.png</texturefocus>
 				<texturenofocus border="40" colordiffuse="button_focus2">buttons/dialogbutton-nofo.png</texturenofocus>
 			</control>
 		</control>

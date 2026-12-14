@@ -78,7 +78,7 @@
 						<onleft>4000</onleft>
 						<onright>4000</onright>
 						<ondown>5000</ondown>
-						<texturefocus border="4">skeleton-focus.png</texturefocus>
+						<texturefocus border="5">flat-frame.png</texturefocus>
 						<texturenofocus colordiffuse="button_focus2" border="21">masks/landscape-unfocused.png</texturenofocus>
 						<visible>Integer.IsGreater(Container(4000).NumItems,0)</visible>
 					</control>
@@ -350,7 +350,7 @@
 								<top>15</top>
 								<width>196</width>
 								<height>287</height>
-								<texture border="4">skeleton-focus.png</texture>
+								<texture border="5">flat-frame.png</texture>
 							</control>
 							<control type="image">
 								<top>20</top>
@@ -482,7 +482,7 @@
 								<top>16</top>
 								<width>190</width>
 								<height>285</height>
-								<texture border="4">skeleton-focus.png</texture>
+								<texture border="5">flat-frame.png</texture>
 							</control>
 						</control>
 					</focusedlayout>

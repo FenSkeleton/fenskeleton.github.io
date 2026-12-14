@@ -2,6 +2,7 @@
 <includes>
 	<include file="Defaults.xml" />
 	<include file="Includes_Home.xml" />
+	<include file="Includes_SkeletonHome.xml" />
 	<include file="Includes_Animations.xml" />
 	<include file="Includes_Games.xml" />
 	<include file="Includes_MediaMenu.xml" />
@@ -293,7 +294,7 @@
 					<top>0</top>
 					<right>25</right>
 					<bottom>0</bottom>
-					<texture border="4">skeleton-focus.png</texture>
+					<texture border="5">flat-frame.png</texture>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
 				</control>
 				<control type="group">
@@ -499,7 +500,7 @@
 						<top>0</top>
 						<right>25</right>
 						<bottom>0</bottom>
-						<texture border="4">skeleton-focus.png</texture>
+						<texture border="5">flat-frame.png</texture>
 						<animation effect="fade" start="100" end="0" time="0" condition="!Control.HasFocus($PARAM[list_id])">Conditional</animation>
 					</control>
 					<control type="image">
@@ -874,6 +875,7 @@
 		</control>
 	</include>
 	<include name="TopBar">
+		<param name="bar_height">130</param>
 		<param name="sublabel">$INFO[Container.SortMethod,$LOCALIZE[31022]: ,  ∙  ]$INFO[Container.CurrentItem,, / ]$INFO[Container.NumItems]</param>
 		<definition>
 			<control type="group">
@@ -884,7 +886,7 @@
 					<left>0</left>
 					<top>0</top>
 					<width>110%</width>
-					<height>130</height>
+					<height>$PARAM[bar_height]</height>
 					<texture colordiffuse="dialog_tint">colors/white.png</texture>
 					<animation effect="fade" start="100" end="0" time="300" condition="Window.Next(screencalibration)">WindowClose</animation>
 				</control>
@@ -1416,7 +1418,7 @@
 					<height>120</height>
 					<label></label>
 					<onclick>ActivateWindow(1103)</onclick>
-					<texturefocus border="4">skeleton-focus.png</texturefocus>
+					<texturefocus border="5">flat-frame.png</texturefocus>
 					<texturenofocus />
 				</control>
 				<control type="image">
@@ -1446,7 +1448,7 @@
 			<onclick>Action(Back)</onclick>
 			<animation effect="fade" start="0" end="100" time="400" condition="Window.Previous(home)">WindowOpen</animation>
 			<animation effect="fade" start="100" end="0" time="300" condition="Window.Next(home)">WindowClose</animation>
-			<texturefocus border="4">skeleton-focus.png</texturefocus>
+			<texturefocus border="5">flat-frame.png</texturefocus>
 			<texturenofocus />
 			<radioposx>30</radioposx>
 			<radiowidth>60</radiowidth>
@@ -1467,7 +1469,7 @@
 			<aligny>center</aligny>
 			<onclick>Dialog.Close(all,true)</onclick>
 			<onclick>Action(FullScreen)</onclick>
-			<texturefocus border="4">skeleton-focus.png</texturefocus>
+			<texturefocus border="5">flat-frame.png</texturefocus>
 			<texturenofocus />
 			<radioposx>30</radioposx>
 			<radiowidth>60</radiowidth>
@@ -1488,7 +1490,7 @@
 			<align>center</align>
 			<aligny>center</aligny>
 			<onfocus>Action(Back)</onfocus>
-			<texturefocus border="4">skeleton-focus.png</texturefocus>
+			<texturefocus border="5">flat-frame.png</texturefocus>
 			<texturenofocus />
 			<radioposx>30</radioposx>
 			<radiowidth>60</radiowidth>
@@ -1545,7 +1547,7 @@
 					<left>-5</left>
 					<width>410</width>
 					<height>270</height>
-					<texture border="4">skeleton-focus.png</texture>
+					<texture border="5">flat-frame.png</texture>
 					<bordersize>20</bordersize>
 				</control>
 				<control type="image">

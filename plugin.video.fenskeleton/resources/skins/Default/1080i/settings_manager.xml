@@ -76,7 +76,7 @@
                         <animation effect="fade" start="100" end="50" time="0" condition="!Control.HasFocus(2000)">Conditional</animation>
                         <height>85</height>
                         <width>470</width>
-                        <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                        <texture border="4">fenskeleton_common/flat-frame.png</texture>
                     </control>
                     <control type="label">
                         <left>40</left>
@@ -237,7 +237,7 @@
                         <visible>Control.HasFocus(2100)</visible>
                         <height>85</height>
                         <width>1160</width>
-                        <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                        <texture border="4">fenskeleton_common/flat-frame.png</texture>
                     </control>
                     <!-- SEPARATOR -->
                     <control type="group">

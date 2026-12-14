@@ -7,7 +7,7 @@
 		<textureradiooffnofocus colordiffuse="unfocused_text">$PARAM[texture]</textureradiooffnofocus>
 		<textureradioondisabled colordiffuse="disabled">$PARAM[texture]</textureradioondisabled>
 		<textureradiooffdisabled colordiffuse="disabled">$PARAM[texture]</textureradiooffdisabled>
-		<texturefocus border="4">skeleton-focus.png</texturefocus>
+		<texturefocus border="5">flat-frame.png</texturefocus>
 		<width>76</width>
 		<animation center="38,38" effect="zoom" end="100" reversible="false" start="95" time="480" tween="back">Focus</animation>
 		<height>76</height>
@@ -32,8 +32,8 @@
 				<font>font12</font>
 				<textcolor>unfocused_text</textcolor>
 				<focusedcolor>focused_text</focusedcolor>
-				<texturefocus border="4">skeleton-focus.png</texturefocus>
-				<alttexturefocus border="4">skeleton-focus.png</alttexturefocus>
+				<texturefocus border="5">flat-frame.png</texturefocus>
+				<alttexturefocus border="5">flat-frame.png</alttexturefocus>
 				<texturenofocus />
 				<alttexturenofocus />
 				<onclick>noop</onclick>
@@ -62,7 +62,7 @@
 			<font>font32</font>
 			<textcolor>unfocused_text</textcolor>
 			<focusedcolor>focused_text</focusedcolor>
-			<texturefocus border="4">skeleton-focus.png</texturefocus>
+			<texturefocus border="5">flat-frame.png</texturefocus>
 			<texturenofocus />
 		</definition>
 	</include>
@@ -81,7 +81,7 @@
 			<font>font37</font>
 			<invalidcolor>invalid</invalidcolor>
 			<selectedcolor>selected</selectedcolor>
-			<texturefocus border="4">skeleton-focus.png</texturefocus>
+			<texturefocus border="5">flat-frame.png</texturefocus>
 			<texturenofocus />
 		</definition>
 	</include>
@@ -96,7 +96,7 @@
 			<font>font14</font>
 			<invalidcolor>invalid</invalidcolor>
 			<selectedcolor>selected</selectedcolor>
-			<texturefocus border="4">skeleton-focus.png</texturefocus>
+			<texturefocus border="5">flat-frame.png</texturefocus>
 			<texturenofocus colordiffuse="00FFFFFF">colors/white.png</texturenofocus>
 		</definition>
 	</include>
@@ -112,11 +112,11 @@
 	</include>
 	<include name="SettingsItemCommon">
 		<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
-		<texturefocus border="4">skeleton-focus.png</texturefocus>
+		<texturefocus border="5">flat-frame.png</texturefocus>
 		<height>100</height>
 		<aligny>center</aligny>
 		<textoffsetx>40</textoffsetx>
-		<alttexturefocus border="4">skeleton-focus.png</alttexturefocus>
+		<alttexturefocus border="5">flat-frame.png</alttexturefocus>
 		<alttexturenofocus colordiffuse="secondary_background">colors/white.png</alttexturenofocus>
 	</include>
 	<include name="SettingsLabelCommon">
@@ -145,7 +145,7 @@
 				<align>center</align>
 				<textcolor>unfocused_text</textcolor>
 				<focusedcolor>focused_text</focusedcolor>
-				<texturefocus border="4">skeleton-focus.png</texturefocus>
+				<texturefocus border="5">flat-frame.png</texturefocus>
 				<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
 				<visible>$PARAM[visible]</visible>
 			</control>
@@ -155,7 +155,7 @@
 		<width>120</width>
 		<height>120</height>
 		<textoffsety>27</textoffsety>
-		<texturefocus border="4">skeleton-focus.png</texturefocus>
+		<texturefocus border="5">flat-frame.png</texturefocus>
 		<texturenofocus />
 		<align>center</align>
 		<aligny>top</aligny>
@@ -169,7 +169,7 @@
 				<height>110</height>
 				<align>left</align>
 				<aligny>top</aligny>
-				<texturefocus border="4">skeleton-focus.png</texturefocus>
+				<texturefocus border="5">flat-frame.png</texturefocus>
 				<texturenofocus />
 				<textoffsetx>40</textoffsetx>
 				<textoffsety>35</textoffsety>
@@ -181,10 +181,13 @@
 	</include>
 	<include name="IconButton">
 		<param name="height">120</param>
+		<param name="width">120</param>
+		<param name="glyph_left">40</param>
+		<param name="glyph_top">0</param>
 		<param name="visible">true</param>
 		<definition>
 			<control type="radiobutton" id="$PARAM[control_id]">
-				<width>120</width>
+				<width>$PARAM[width]</width>
 				<height>$PARAM[height]</height>
 				<align>center</align>
 				<aligny>center</aligny>
@@ -192,10 +195,10 @@
 				<onclick>$PARAM[onclick_2]</onclick>
 				<font></font>
 				<label>$PARAM[label]</label>
-				<texturefocus border="4">skeleton-focus.png</texturefocus>
+				<texturefocus border="5">flat-frame.png</texturefocus>
 				<texturenofocus />
-				<radioposx>40</radioposx>
-				<radioposy>0</radioposy>
+				<radioposx>$PARAM[glyph_left]</radioposx>
+				<radioposy>$PARAM[glyph_top]</radioposy>
 				<radiowidth>40</radiowidth>
 				<radioheight>40</radioheight>
 				<textureradioonfocus colordiffuse="accent_color">$PARAM[icon]</textureradioonfocus>
@@ -217,7 +220,7 @@
 				<onclick>$PARAM[onclick]</onclick>
 				<font></font>
 				<label>$PARAM[label]</label>
-				<texturefocus border="4">skeleton-focus.png</texturefocus>
+				<texturefocus border="5">flat-frame.png</texturefocus>
 				<texturenofocus />
 				<radioposx>40</radioposx>
 				<radioposy>0</radioposy>
@@ -240,7 +243,7 @@
 			<aligny>top</aligny>
 			<textcolor>unfocused_text</textcolor>
 			<focusedcolor>focused_text</focusedcolor>
-			<texturefocus border="4">skeleton-focus.png</texturefocus>
+			<texturefocus border="5">flat-frame.png</texturefocus>
 			<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
 			<textoffsetx>22</textoffsetx>
 			<textoffsety>78</textoffsety>
@@ -270,7 +273,7 @@
 				<aligny>top</aligny>
 				<textcolor>unfocused_text</textcolor>
 				<focusedcolor>focused_text</focusedcolor>
-				<texturefocus border="4">skeleton-focus.png</texturefocus>
+				<texturefocus border="5">flat-frame.png</texturefocus>
 				<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
 				<textoffsetx>22</textoffsetx>
 				<textoffsety>78</textoffsety>
@@ -303,7 +306,7 @@
 				<aligny>top</aligny>
 				<textcolor>unfocused_text</textcolor>
 				<focusedcolor>focused_text</focusedcolor>
-				<texturefocus border="4">skeleton-focus.png</texturefocus>
+				<texturefocus border="5">flat-frame.png</texturefocus>
 				<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
 				<textoffsetx>35</textoffsetx>
 				<textoffsety>78</textoffsety>
@@ -354,7 +357,7 @@
 				<top>25</top>
 				<width>550</width>
 				<height>70</height>
-				<texture border="4">skeleton-focus.png</texture>
+				<texture border="5">flat-frame.png</texture>
 			</control>
 			<control type="label">
 				<left>0</left>

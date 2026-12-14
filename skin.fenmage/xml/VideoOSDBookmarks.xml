@@ -106,7 +106,7 @@
 							<top>5</top>
 							<width>330</width>
 							<height>250</height>
-							<texture border="4">skeleton-focus.png</texture>
+							<texture border="5">flat-frame.png</texture>
 							<visible>Control.HasFocus(11)</visible>
 						</control>
 						<control type="image">

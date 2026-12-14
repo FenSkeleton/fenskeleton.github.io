@@ -92,7 +92,7 @@
                             <top>0</top>
                             <width>320</width>
                             <height>320</height>
-                            <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                            <texture border="4">fenskeleton_common/flat-frame.png</texture>
                         </control>
                         <control type="image">
                             <left>10</left>

@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <includes>
   <include name="Changelog">
-    <label>[B][COLOR accent_color]Welcome to FenSkeleton[/COLOR][/B]
+    <label>[B][COLOR accent_color]FenMage 0.0.11 and FenSkeleton 0.0.26 preview[/COLOR][/B]
 
+
+- The Skeleton TV preview brings nine shortcuts and a channel chooser to Home.
+- Existing users can opt in under Skin settings, then Main menu items.
+- Next Up, Random Next Up and Because You Watched use the existing FenSkeleton actions.
+- Updated FenMage navigation with slate-blue panels, ice-blue icons and yellow focus borders.
+- Made menu labels and programme descriptions easier to read on a television.
+- Added help for all eight Skin Settings categories.
+- Updated FenSkeleton menus with ice-blue line icons and a midnight navy background.
+- Increased contrast for menu labels and programme descriptions.
+- Kept movie and TV posters, episode thumbnails and clearlogos in the browsing views.
 
 [B][COLOR accent_color]Version 0.1.10[/COLOR][/B]
 - Cut down version of FenLight, rebuilt around the Fen-Mage skin.
@@ -20,60 +30,29 @@
 
 
   <include name="SetupGuide">
-    <label>[B][COLOR accent_color]FenSkeleton — Setup Guide[/COLOR][/B]
+    <label>[B][COLOR FF7DD3FC]Getting around FenMage[/COLOR][/B]
+Use the directional pad to move the yellow outline. Press OK to open the highlighted item and Back to return. On the classic home screen, move right from a menu item to browse its widgets. Move left to return to the menu.
 
-Fen-Mage is the skin built for FenSkeleton. Big thanks to Ivar Brandt for FenMage (Estuary MOD) — the foundation this skin is built on.
+[B][COLOR FF7DD3FC]Skeleton TV preview[/COLOR][/B]
+On the tiled home screen, use the arrow keys to move between the banner and the nine shortcuts. Select the banner to choose Next Up, Random Next Up or Because You Watched. Choose Menus &amp; widgets to reach the classic home screen. From its main menu, press Back to return to the tiles.
 
+If you already use the classic home screen, open Settings, then Skin settings and Main menu items. Turn on Use Skeleton TV tiled home to try the new layout. Turn it off to return to the classic layout.
 
-[B][COLOR accent_color]First Install — Empty Home Screen[/COLOR][/B]
+[B][COLOR FF7DD3FC]Pick a show or find something similar[/COLOR][/B]
+Next Up uses watched progress to find the next episode. Random Next Up picks from eligible series and favours a different series for the following episode. During continuous playback the existing next-episode settings still apply. Hidden shows are excluded. If no episode is available, check your progress and hidden shows.
 
-On first install the home screen will be empty. The Movie and TV Show sections will be missing from the main menu. Follow the steps below to get everything set up.
+Because You Watched opens a choice of Movies or TV Shows. Choose a recently watched title to request recommendations from your selected provider. The TV list groups episodes by show. A new profile needs watched history before it can offer personal suggestions.
 
+[B][COLOR FF7DD3FC]Keep your setup when updating[/COLOR][/B]
+Close Kodi and back up your Kodi profile and any customised FenMage menu and widget XML files. Keep the backup outside the add-on folders. Install the matching FenSkeleton and FenMage updates over your existing copies. Keep the same Kodi profile and do not clear add-on data. After restarting Kodi, check your menu paths, widgets and watched progress before making changes.
 
-[B][COLOR accent_color]Step 1 — Show the Movie / TV Show Sections[/COLOR][/B]
+[B][COLOR FF7DD3FC]Set up classic menus and widgets[/COLOR][/B]
+Open Settings, then Skin settings and Main menu items. Check the Movies and TV Shows switches. Use Set main menu path to choose what opens when you select a section. Use Set widgets to add rows and choose their source, label and display type.
 
-From the home screen go to:
-[B]Settings » Interface » Skin section » Configure skin... » Main menu items[/B]
+[B][COLOR FF7DD3FC]Tips for Use[/COLOR][/B]
+Give each row a short name such as Trending. Choose Poster for movies and Landscape for episode thumbnails. To change an existing row, select it in Set widgets and choose Rename, Rearrange, Remake or Remove. Check the saved path before rebuilding anything.
 
-Click a menu item to toggle it on or off. Toggle [B]Movies[/B] and [B]TV Shows[/B] to ON.
-
-[B]NOTE:[/B] Even with these toggled on, they won't appear on the home screen until you set a main menu path for them (see Step 2).
-
-
-[B][COLOR accent_color]Step 2 — Set the Main Menu Path[/COLOR][/B]
-
-After toggling a section on, a couple of sub-items will drop down.
-
-Click [B]"Set main menu path"[/B] and choose a path from within FenSkeleton — for example your Trakt Movie or TV Show collection.
-
-
-[B][COLOR accent_color]Step 3 — Set Up Widgets[/COLOR][/B]
-
-Click [B]"Set widgets"[/B] to configure up to:
-
-  • 10 Movie widgets
-  • 10 TV Show widgets
-
-For each widget you can set:
-
-  • The source path
-  • A label
-  • Display type: [B]Poster[/B], [B]Landscape[/B], [B]LandscapeInfo[/B], or [B]Category[/B]
-
-If you choose [B]Category[/B] you can also set it up as a stacked widget and choose its display type.
-
-
-[B][COLOR accent_color]Step 4 — Editing Widgets After Setup[/COLOR][/B]
-
-Click any existing widget to get a list of options:
-
-  • Rearrange
-  • Rename
-  • Remake (change path or display type)
-  • Remove
-
-You can also rename, remake, or remove main menu items themselves.
-
+In FenSkeleton, open Tools and select Tips for Use for more help.
 
 [B][COLOR accent_color]Reporting Issues[/COLOR][/B]
 

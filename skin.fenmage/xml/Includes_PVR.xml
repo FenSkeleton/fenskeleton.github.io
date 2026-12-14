@@ -132,7 +132,7 @@
 					<top>0</top>
 					<right>25</right>
 					<animation effect="fade" start="100" end="0" time="0">UnFocus</animation>
-					<texture border="4">skeleton-focus.png</texture>
+					<texture border="5">flat-frame.png</texture>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
 				</control>
 				<control type="progress">
@@ -220,7 +220,7 @@
 					<left>0</left>
 					<right>0</right>
 					<bottom>0</bottom>
-					<texture border="4">skeleton-focus.png</texture>
+					<texture border="5">flat-frame.png</texture>
 					<visible>Control.HasFocus($PARAM[list_id])</visible>
 				</control>
 				<control type="image">
@@ -655,7 +655,7 @@
 						<left>2</left>
 						<width>54</width>
 						<height>54</height>
-						<texture border="4">skeleton-focus.png</texture>
+						<texture border="5">flat-frame.png</texture>
 						<visible>Control.HasFocus($PARAM[control_id])</visible>
 					</control>
 					<!-- unfocused grid (back) -->

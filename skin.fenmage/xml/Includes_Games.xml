@@ -52,7 +52,7 @@
 					<align>center</align>
 					<aligny>center</aligny>
 					<font>font25_title</font>
-					<texturefocus border="4">skeleton-focus.png</texturefocus>
+					<texturefocus border="5">flat-frame.png</texturefocus>
 					<texturenofocus />
 				</control>
 			</control>
@@ -102,7 +102,7 @@
 					<align>center</align>
 					<aligny>center</aligny>
 					<font>font27</font>
-					<texturefocus border="4">skeleton-focus.png</texturefocus>
+					<texturefocus border="5">flat-frame.png</texturefocus>
 					<texturenofocus />
 				</control>
 				<control type="label" id="8">

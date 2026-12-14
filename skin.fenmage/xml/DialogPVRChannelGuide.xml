@@ -54,7 +54,7 @@
 							<left>0</left>
 							<width>730</width>
 							<bottom>0</bottom>
-							<texture border="4">skeleton-focus.png</texture>
+							<texture border="5">flat-frame.png</texture>
 							<visible>Control.HasFocus(11)</visible>
 							<animation effect="fade" start="100" end="0" time="0">UnFocus</animation>
 						</control>

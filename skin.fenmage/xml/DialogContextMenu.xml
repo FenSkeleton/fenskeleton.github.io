@@ -50,7 +50,7 @@
 				<align>center</align>
 				<textcolor>unfocused_text</textcolor>
 				<focusedcolor>focused_text</focusedcolor>
-				<texturefocus border="4">skeleton-focus.png</texturefocus>
+				<texturefocus border="5">flat-frame.png</texturefocus>
 				<texturenofocus />
 			</control>
 		</control>

@@ -99,7 +99,7 @@
 				<textoffsetx>40</textoffsetx>
 				<aligny>center</aligny>
 				<font>font37</font>
-				<texturefocus border="4">skeleton-focus.png</texturefocus>
+				<texturefocus border="5">flat-frame.png</texturefocus>
 				<texturenofocus />
 			</control>
 		</control>
@@ -141,7 +141,7 @@
 				<onclick>SettingsLevelChange</onclick>
 				<textoffsetx>100</textoffsetx>
 				<textoffsety>0</textoffsety>
-				<texturefocus border="4">skeleton-focus.png</texturefocus>
+				<texturefocus border="5">flat-frame.png</texturefocus>
 				<texturenofocus />
 				<radioposx>40</radioposx>
 				<radioposy>0</radioposy>

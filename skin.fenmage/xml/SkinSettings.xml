@@ -18,6 +18,13 @@
 				<pagecontrol>60</pagecontrol>
 				<ondown>610</ondown>
 				<visible>Container(9000).HasFocus(1)</visible>
+				<control type="radiobutton" id="9798">
+					<label>Use Skeleton TV tiled home</label>
+					<include content="DefaultSettingButton" />
+					<selected>Skin.HasSetting(SkeletonTiles)</selected>
+					<onclick>Skin.ToggleSetting(SkeletonTiles)</onclick>
+					<onclick>ClearProperty(SkeletonClassic,home)</onclick>
+				</control>
 				<control type="button" id="624">
 					<label>Remake menus and widgets</label>
 					<include content="DefaultSettingButton" />
@@ -721,7 +728,7 @@
 						<left>25</left>
 						<width>445</width>
 						<height>85</height>
-						<texture border="4">skeleton-focus.png</texture>
+						<texture border="5">flat-frame.png</texture>
 						<visible>Control.HasFocus(9000)</visible>
 					</control>
 					<control type="label">

@@ -97,7 +97,7 @@
 						<top>0</top>
 						<right>25</right>
 						<bottom>0</bottom>
-						<texture border="4">skeleton-focus.png</texture>
+						<texture border="5">flat-frame.png</texture>
 						<visible>Control.HasFocus(6)</visible>
 					</control>
 					<control type="image">
@@ -262,7 +262,7 @@
 						</itemlayout>
 						<focusedlayout width="408" height="374">
 							<control type="image">
-								<texture border="4">skeleton-focus.png</texture>
+								<texture border="5">flat-frame.png</texture>
 								<visible>Control.HasFocus(3)</visible>
 							</control>
 							<control type="image">
@@ -478,7 +478,7 @@
 						<control type="image">
 							<width>444</width>
 							<height>250</height>
-							<texture border="4">skeleton-focus.png</texture>
+							<texture border="5">flat-frame.png</texture>
 							<visible>Control.HasFocus(10811)</visible>
 						</control>
 					</control>
@@ -584,7 +584,7 @@
 						<control type="image">
 							<width>444</width>
 							<height>250</height>
-							<texture border="4">skeleton-focus.png</texture>
+							<texture border="5">flat-frame.png</texture>
 							<visible>Control.HasFocus(10811)</visible>
 						</control>
 					</control>
@@ -691,7 +691,7 @@
 						<control type="image">
 							<width>444</width>
 							<height>250</height>
-							<texture border="4">skeleton-focus.png</texture>
+							<texture border="5">flat-frame.png</texture>
 						</control>
 					</control>
 				</focusedlayout>

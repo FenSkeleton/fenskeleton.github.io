@@ -31,7 +31,10 @@
 					<itemgap>30</itemgap>
 					<control type="label">
 						<width max="1350">auto</width>
-						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]</label>
+						<font>font30_title</font>
+						<height>48</height>
+						<aligny>center</aligny>
+						<label>[COLOR FF7DD3FC]$PARAM[label][/COLOR]</label>
 						<textcolor>white</textcolor>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
@@ -40,16 +43,22 @@
 					<!-- RATINGS VISIBLE -->
 					<control type="label">
 						<width max="695">auto</width>
-						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus]</label>
+						<font>font30_title</font>
+						<height>48</height>
+						<aligny>center</aligny>
+						<label>[COLOR FF7DD3FC]$PARAM[label][/COLOR]$PARAM[label_focus]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<scrollspeed>100</scrollspeed>
-						<visible>!String.IsEqual(ListItem.DBType,episode) + Control.HasFocus($PARAM[list_id])</visible>
+						<visible>!String.IsEqual(ListItem.DBType,episode) + ![String.IsEqual(ListItem.DBtype,movie) + String.IsEmpty(ListItem.Genre)] + Control.HasFocus($PARAM[list_id])</visible>
 						<visible>![String.IsEmpty(Skin.String(mdblist_api_key)) | Skin.HasSetting(Disable.WidgetLabelRatings)]</visible>
 					</control>
 					<control type="label">
 						<width max="695">auto</width>
-						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus_episodes]</label>
+						<font>font30_title</font>
+						<height>48</height>
+						<aligny>center</aligny>
+						<label>[COLOR FF7DD3FC]$PARAM[label][/COLOR]$PARAM[label_focus_episodes]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<scrollspeed>100</scrollspeed>
@@ -58,7 +67,10 @@
 					</control>
 					<control type="label">
 						<width max="1350">auto</width>
-						<label>$PARAM[label_focus_collections]</label>
+						<font>font30_title</font>
+						<height>48</height>
+						<aligny>center</aligny>
+						<label>[COLOR FF7DD3FC]$PARAM[label][/COLOR]$PARAM[label_focus_collections]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<scrollspeed>100</scrollspeed>
@@ -68,16 +80,22 @@
 					<!-- RATINGS NOT VISIBLE -->
 					<control type="label">
 						<width max="1350">auto</width>
-						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus]</label>
+						<font>font30_title</font>
+						<height>48</height>
+						<aligny>center</aligny>
+						<label>[COLOR FF7DD3FC]$PARAM[label][/COLOR]$PARAM[label_focus]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<scrollspeed>100</scrollspeed>
-						<visible>!String.IsEqual(ListItem.DBType,episode) + Control.HasFocus($PARAM[list_id])</visible>
+						<visible>!String.IsEqual(ListItem.DBType,episode) + ![String.IsEqual(ListItem.DBtype,movie) + String.IsEmpty(ListItem.Genre)] + Control.HasFocus($PARAM[list_id])</visible>
 						<visible>[String.IsEmpty(Skin.String(mdblist_api_key)) | Skin.HasSetting(Disable.WidgetLabelRatings)]</visible>
 					</control>
 					<control type="label">
 						<width max="1350">auto</width>
-						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus_episodes]</label>
+						<font>font30_title</font>
+						<height>48</height>
+						<aligny>center</aligny>
+						<label>[COLOR FF7DD3FC]$PARAM[label][/COLOR]$PARAM[label_focus_episodes]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<scrollspeed>100</scrollspeed>
@@ -86,7 +104,10 @@
 					</control>
 					<control type="label">
 						<width max="1350">auto</width>
-						<label>$PARAM[label_focus_collections]</label>
+						<font>font30_title</font>
+						<height>48</height>
+						<aligny>center</aligny>
+						<label>[COLOR FF7DD3FC]$PARAM[label][/COLOR]$PARAM[label_focus_collections]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<scrollspeed>100</scrollspeed>
@@ -254,7 +275,10 @@
 					<control type="label" id="$PARAM[list_id]666">
 						<visible>!Container($PARAM[list_id]).IsUpdating</visible>
 						<width max="1350">auto</width>
-						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]</label>
+						<font>font30_title</font>
+						<height>48</height>
+						<aligny>center</aligny>
+						<label>[COLOR FF7DD3FC]$PARAM[label][/COLOR]</label>
 						<textcolor>white</textcolor>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
@@ -266,18 +290,24 @@
 					<control type="label" id="$PARAM[list_id]667">
 						<visible>!Container($PARAM[list_id]).IsUpdating</visible>
 						<width max="695">auto</width>
-						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus]</label>
+						<font>font30_title</font>
+						<height>48</height>
+						<aligny>center</aligny>
+						<label>[COLOR FF7DD3FC]$PARAM[label][/COLOR]$PARAM[label_focus]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<scrollspeed>100</scrollspeed>
 						<visible>$PARAM[visible]</visible>
-						<visible>!String.IsEqual(ListItem.DBType,episode) + Control.HasFocus($PARAM[list_id])</visible>
+						<visible>!String.IsEqual(ListItem.DBType,episode) + ![String.IsEqual(ListItem.DBtype,movie) + String.IsEmpty(ListItem.Genre)] + Control.HasFocus($PARAM[list_id])</visible>
 						<visible>![String.IsEmpty(Skin.String(mdblist_api_key)) | Skin.HasSetting(Disable.WidgetLabelRatings)]</visible>
 					</control>
 					<control type="label" id="$PARAM[list_id]668">
 						<visible>!Container($PARAM[list_id]).IsUpdating</visible>
 						<width max="695">auto</width>
-						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus_episodes]</label>
+						<font>font30_title</font>
+						<height>48</height>
+						<aligny>center</aligny>
+						<label>[COLOR FF7DD3FC]$PARAM[label][/COLOR]$PARAM[label_focus_episodes]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<visible>$PARAM[visible]</visible>
 						<scroll>true</scroll>
@@ -288,7 +318,10 @@
 					<control type="label" id="$PARAM[list_id]669">
 						<visible>!Container($PARAM[list_id]).IsUpdating</visible>
 						<width max="1350">auto</width>
-						<label>$PARAM[label_focus_collections]</label>
+						<font>font30_title</font>
+						<height>48</height>
+						<aligny>center</aligny>
+						<label>[COLOR FF7DD3FC]$PARAM[label][/COLOR]$PARAM[label_focus_collections]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<visible>$PARAM[visible]</visible>
 						<scroll>true</scroll>
@@ -300,18 +333,24 @@
 					<control type="label" id="$PARAM[list_id]670">
 						<visible>!Container($PARAM[list_id]).IsUpdating</visible>
 						<width max="1350">auto</width>
-						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus]</label>
+						<font>font30_title</font>
+						<height>48</height>
+						<aligny>center</aligny>
+						<label>[COLOR FF7DD3FC]$PARAM[label][/COLOR]$PARAM[label_focus]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<scroll>true</scroll>
 						<scrollspeed>100</scrollspeed>
 						<visible>$PARAM[visible]</visible>
-						<visible>!String.IsEqual(ListItem.DBType,episode) + Control.HasFocus($PARAM[list_id])</visible>
+						<visible>!String.IsEqual(ListItem.DBType,episode) + ![String.IsEqual(ListItem.DBtype,movie) + String.IsEmpty(ListItem.Genre)] + Control.HasFocus($PARAM[list_id])</visible>
 						<visible>[String.IsEmpty(Skin.String(mdblist_api_key)) | Skin.HasSetting(Disable.WidgetLabelRatings)]</visible>
 					</control>
 					<control type="label" id="$PARAM[list_id]671">
 						<visible>!Container($PARAM[list_id]).IsUpdating</visible>
 						<width max="1350">auto</width>
-						<label>[B][COLOR FF7DD3FC]$PARAM[label][/COLOR][/B]$PARAM[label_focus_episodes]</label>
+						<font>font30_title</font>
+						<height>48</height>
+						<aligny>center</aligny>
+						<label>[COLOR FF7DD3FC]$PARAM[label][/COLOR]$PARAM[label_focus_episodes]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<visible>$PARAM[visible]</visible>
 						<scroll>true</scroll>
@@ -322,7 +361,10 @@
 					<control type="label" id="$PARAM[list_id]672">
 						<visible>!Container($PARAM[list_id]).IsUpdating</visible>
 						<width max="1350">auto</width>
-						<label>$PARAM[label_focus_collections]</label>
+						<font>font30_title</font>
+						<height>48</height>
+						<aligny>center</aligny>
+						<label>[COLOR FF7DD3FC]$PARAM[label][/COLOR]$PARAM[label_focus_collections]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 						<visible>$PARAM[visible]</visible>
 						<scroll>true</scroll>
@@ -1204,7 +1246,7 @@
 						<control type="image">
 							<width>347</width>
 							<height>120</height>
-							<texture border="4">skeleton-focus.png</texture>
+							<texture border="5">flat-frame.png</texture>
 							<bordersize>17</bordersize>
 							<visible>Control.HasFocus($PARAM[list_id])</visible>
 						</control>
@@ -1322,7 +1364,7 @@
 						<control type="image">
 							<width>347</width>
 							<height>120</height>
-							<texture border="4">skeleton-focus.png</texture>
+							<texture border="5">flat-frame.png</texture>
 							<bordersize>17</bordersize>
 							<visible>Control.HasFocus($PARAM[list_id])</visible>
 						</control>
@@ -1402,7 +1444,7 @@
 							<textoffsetx>40</textoffsetx>
 							<onclick>$PARAM[button_onclick]</onclick>
 							<align>center</align>
-							<texturefocus border="4">skeleton-focus.png</texturefocus>
+							<texturefocus border="5">flat-frame.png</texturefocus>
 							<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
 							<focusedcolor>focused_text</focusedcolor>
 							<visible>$PARAM[visible_1]</visible>
@@ -1415,7 +1457,7 @@
 							<onclick>$PARAM[button2_onclick]</onclick>
 							<onclick>SetFocus(9000)</onclick>
 							<align>center</align>
-							<texturefocus border="4">skeleton-focus.png</texturefocus>
+							<texturefocus border="5">flat-frame.png</texturefocus>
 							<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
 							<focusedcolor>focused_text</focusedcolor>
 							<visible>$PARAM[visible_2] + Window.IsActive(home)</visible>
@@ -1428,7 +1470,7 @@
 							<onclick>$PARAM[button3_onclick]</onclick>
 							<onclick>SetFocus(9000)</onclick>
 							<align>center</align>
-							<texturefocus border="4">skeleton-focus.png</texturefocus>
+							<texturefocus border="5">flat-frame.png</texturefocus>
 							<texturenofocus colordiffuse="secondary_background">colors/white.png</texturenofocus>
 							<focusedcolor>focused_text</focusedcolor>
 							<visible>$PARAM[visible_3] + Window.IsActive(1121)</visible>
@@ -1629,7 +1671,7 @@
 						<control type="image">
 							<width>279</width>
 							<height>297</height>
-							<texture border="4">skeleton-focus.png</texture>
+							<texture border="5">flat-frame.png</texture>
 							<bordersize>15</bordersize>
 							<visible>Control.HasFocus($PARAM[list_id])</visible>
 						</control>
@@ -1760,7 +1802,7 @@
 							<top>20</top>
 							<width>254</width>
 							<height>280</height>
-							<texture border="4">skeleton-focus.png</texture>
+							<texture border="5">flat-frame.png</texture>
 							<bordersize>15</bordersize>
 							<visible>Control.HasFocus($PARAM[list_id])</visible>
 						</control>

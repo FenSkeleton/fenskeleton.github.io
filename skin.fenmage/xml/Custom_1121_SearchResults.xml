@@ -110,6 +110,7 @@
 				</control>
 			</control>
 			<include content="TopBar">
+				<param name="bar_height" value="72" />
 				<param name="breadcrumbs_label" value="" />
 			</include>
 			<include>BottomBar</include>
@@ -193,7 +194,7 @@
 					<control type="grouplist" id="700">
 						<visible>String.IsEmpty(Skin.String(DatabaseStatus))</visible>
 						<orientation>horizontal</orientation>
-						<itemgap>0</itemgap>
+						<itemgap>8</itemgap>
             <left>17</left>
 						<width>380</width>
 						<height>110</height>
@@ -201,20 +202,32 @@
 						<onup>SetFocus(9000,99,absolute)</onup>
 						<ondown>SetFocus(9000,0,absolute)</ondown>
 						<onright>SetFocus(2000)</onright>
-						<align>justify</align>
+						<align>center</align>
 						<include content="IconButton">
+							<param name="width" value="86" />
+							<param name="height" value="86" />
+							<param name="glyph_left" value="23" />
+							<param name="glyph_top" value="23" />
 							<param name="control_id" value="801" />
 							<param name="onclick" value="$VAR[TRAKTButtonActionsVar]" />
 							<param name="icon" value="icons/trakt-icon-white.png" />
 							<param name="label" value="TRAKT Lists" />
 						</include>
 						<include content="IconButton">
+							<param name="width" value="86" />
+							<param name="height" value="86" />
+							<param name="glyph_left" value="23" />
+							<param name="glyph_top" value="23" />
 							<param name="control_id" value="802" />
 							<param name="onclick" value="$VAR[CurrentSearchProviderToggleVar]" />
 							<param name="icon" value="icons/infodialogs/configure.png" />
 							<param name="label" value="Switch Search Provider" />
 						</include>
 						<include content="IconButton">
+							<param name="width" value="86" />
+							<param name="height" value="86" />
+							<param name="glyph_left" value="23" />
+							<param name="glyph_top" value="23" />
 							<param name="control_id" value="803" />
 
 							<param name="onclick" value="RunScript(special://home/addons/plugin.video.fenskeleton/resources/lib/fenskeleton.py,mode=search_input)" />
@@ -222,6 +235,10 @@
 							<param name="label" value="$LOCALIZE[137]" />
 						</include>
 						<include content="IconButton">
+							<param name="width" value="86" />
+							<param name="height" value="86" />
+							<param name="glyph_left" value="23" />
+							<param name="glyph_top" value="23" />
 							<param name="control_id" value="804" />
 							<param name="onclick" value="Fullscreen" />
 							<param name="icon" value="icons/now-playing/fullscreen.png" />

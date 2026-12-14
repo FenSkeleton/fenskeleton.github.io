@@ -75,7 +75,7 @@
 							<top>13</top>
 							<width>834</width>
 							<height>169.5</height>
-							<texture border="4">skeleton-focus.png</texture>
+							<texture border="5">flat-frame.png</texture>
 						</control>
 						<control type="image">
 							<left>0</left>

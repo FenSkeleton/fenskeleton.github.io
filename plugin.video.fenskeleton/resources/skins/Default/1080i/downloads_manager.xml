@@ -422,7 +422,7 @@
                     <control type="image">
                         <animation effect="fade" start="100" end="50" time="0" condition="!Control.HasFocus(2500)">Conditional</animation>
                         <width>890</width>
-                        <texture border="3">fenskeleton_common/skeleton-focus.png</texture>
+                        <texture border="4">fenskeleton_common/flat-frame.png</texture>
                     </control>
                     <control type="label">
                         <width max="820">auto</width>
