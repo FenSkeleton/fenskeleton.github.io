@@ -8,6 +8,28 @@
 		<include>DefaultBackground</include>
 		<control type="group">
 			<animation effect="fade" start="100" end="0" time="200" tween="sine" condition="$EXP[infodialog_active]">Conditional</animation>
+			<control type="group">
+				<visible>Control.IsVisible(50) + String.IsEqual(Container.PluginName,plugin.video.fenskeleton)</visible>
+				<include content="ContentPanel">
+					<param name="width" value="630" />
+				</include>
+				<control type="image">
+					<left>30</left><top>140</top><width>520</width><height>130</height>
+					<texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+					<aspectratio>keep</aspectratio>
+				</control>
+				<control type="textbox">
+					<left>30</left><top>285</top><width>525</width><height>110</height>
+					<font>font36_title</font>
+					<label>$VAR[FenListTitle]</label>
+				</control>
+				<control type="textbox">
+					<left>30</left><top>405</top><width>525</width><bottom>115</bottom>
+					<textcolor>white</textcolor>
+					<label>$INFO[ListItem.TVShowTitle,,[CR]]$INFO[ListItem.Year,,   ]$INFO[ListItem.Duration,,   ]$INFO[ListItem.Rating,Rating ,]$INFO[ListItem.Genre,[CR],][CR][CR]$VAR[FenListPlot]</label>
+					<autoscroll delay="10000" time="3000" repeat="10000">Skin.HasSetting(autoscroll)</autoscroll>
+				</control>
+			</control>
 			<include>View_50_List</include>
 			<include>View_51_Poster</include>
 			<include>View_52_IconWall</include>
@@ -29,7 +51,7 @@
 			<control type="group">
 				<depth>DepthContentPanel</depth>
 				<include>OpenClose_Left</include>
-				<visible>Control.IsVisible(50) | Control.Isvisible(54) | Control.Isvisible(56) | [Control.IsVisible(501) + String.IsEqual(Skin.AspectRatio,21:9)]</visible>
+				<visible>[Control.IsVisible(50) + !String.IsEqual(Container.PluginName,plugin.video.fenskeleton)] | Control.Isvisible(54) | Control.Isvisible(56) | [Control.IsVisible(501) + String.IsEqual(Skin.AspectRatio,21:9)]</visible>
 				<include>Visible_Left</include>
 				<include content="ContentPanel">
 					<param name="width" value="1106" />

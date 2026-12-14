@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <window>
+	<!-- Initialise only once, before the original setup and widget loaders set their defaults. -->
+	<onload condition="!Skin.HasSetting(SkeletonHomeChecked) + String.IsEmpty(Skin.String(current_search_provider)) + String.IsEmpty(Skin.String(DefaultBackgroundBrightness)) + String.IsEmpty(Skin.String(MenuMovieLabel)) + String.IsEmpty(Skin.String(MenuTVShowLabel)) + String.IsEmpty(Skin.String(MenuCustom1Label)) + String.IsEmpty(Skin.String(MenuCustom2Label)) + String.IsEmpty(Skin.String(MenuCustom3Label))">Skin.SetBool(SkeletonTiles)</onload>
+	<onload condition="!Skin.HasSetting(SkeletonHomeChecked)">Skin.SetBool(SkeletonHomeChecked)</onload>
     <onload>AlarmClock(FenMageStartup,ReplaceWindow($INFO[System.StartupWindow]),00:01,silent)</onload>
     <controls>
         <control type="image">

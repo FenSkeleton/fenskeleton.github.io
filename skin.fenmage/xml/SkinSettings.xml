@@ -23,7 +23,11 @@
 					<include content="DefaultSettingButton" />
 					<selected>Skin.HasSetting(SkeletonTiles)</selected>
 					<onclick>Skin.ToggleSetting(SkeletonTiles)</onclick>
-					<onclick>ClearProperty(SkeletonClassic,home)</onclick>
+				</control>
+				<control type="button" id="9797">
+					<label>Tiled home - visibility and order</label>
+					<include content="DefaultSettingButton" />
+					<onclick>RunScript(special://home/addons/plugin.video.fenskeleton/resources/lib/dashboard_layout.py)</onclick>
 				</control>
 				<control type="button" id="624">
 					<label>Remake menus and widgets</label>

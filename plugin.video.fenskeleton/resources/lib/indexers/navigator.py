@@ -241,7 +241,7 @@ class Navigator:
                 if get_setting('fenskeleton.external_scraper.module') not in ('empty_setting', ''):
                         self.add({'mode': 'open_external_scraper_settings', 'isFolder': 'false'}, 'External Scraper Settings', 'settings')
                 self.add({'mode': 'navigator.tips'}, 'Tips for Use', 'settings2')
-                if get_setting('fenskeleton.use_viewtypes', 'true') == 'true' and not get_setting('fenskeleton.manual_viewtypes', 'false') == 'true':
+                if k.current_skin() == 'skin.fenmage' or (get_setting('fenskeleton.use_viewtypes', 'true') == 'true' and get_setting('fenskeleton.manual_viewtypes', 'false') != 'true'):
                         self.add({'mode': 'navigator.set_view_modes'}, 'Set Views', 'settings2')
                 self.add({'mode': 'navigator.changelog_utils'}, 'Changelog & Log Utils', 'settings2')
                 self.add({'mode': 'simkl.simkl_refresh', 'isFolder': 'false'}, 'Refresh Simkl Watch State', 'settings2')
@@ -295,7 +295,17 @@ class Navigator:
                 self.add({'mode': 'navigator.choose_view', 'view_type': 'view.episodes', 'content': 'episodes'}, 'Set Episodes', 'next_episodes')
                 self.add({'mode': 'navigator.choose_view', 'view_type': 'view.episodes_single', 'content': 'episodes', 'name': 'episode lists'}, 'Set Episode Lists', 'calender')
                 self.add({'mode': 'navigator.choose_view', 'view_type': 'view.premium', 'content': 'files', 'name': 'premium files'}, 'Set Premium Files', 'premium')
+                if k.current_skin() == 'skin.fenmage':
+                        self.add({'mode': 'navigator.reset_views', 'isFolder': 'false'}, 'Reset to Recommended Views', 'settings2')
                 self.end_directory()
+
+        def reset_views(self):
+                from modules.fenmage_views import CATEGORIES, LIST
+                if k.current_skin() != 'skin.fenmage': return
+                if not k.confirm_dialog(text='Enable Set Views and reset all FenSkeleton categories to List, including saved folder choices?', ok_label='Reset', cancel_label='Cancel', default_control=11): return
+                for category in CATEGORIES: set_setting(category, LIST)
+                set_setting('use_viewtypes', 'true')
+                k.notification('Recommended List views restored')
 
         def update_utils(self):
                 self.add({'mode': 'updater.update_check', 'isFolder': 'false'}, 'Check For Updates', 'github')

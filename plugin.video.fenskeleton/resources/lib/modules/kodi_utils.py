@@ -167,6 +167,11 @@ def end_directory(handle, cacheToDisc=True):
 
 def set_view_mode(view_type, content='files', is_external=None):
 	if not get_property('fenskeleton.use_viewtypes') == 'true': return
+	if current_skin() == 'skin.fenmage':
+		from modules.fenmage_views import initialize
+		try: initialize(view_type, content, get_property('fenskeleton.%s' % view_type) or '')
+		except Exception as exc: xbmc.log('FenMage view initialization: %s' % exc, xbmc.LOGWARNING)
+		return
 	if is_external == None: is_external = external()
 	if is_external: return
 	view_id = get_property('fenskeleton.%s' % view_type) or None

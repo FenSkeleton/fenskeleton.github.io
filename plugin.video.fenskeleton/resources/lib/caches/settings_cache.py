@@ -77,6 +77,9 @@ settings_cache = SettingsCache()
 
 def set_setting(setting_id, value):
 	settings_cache.set(setting_id, value)
+	if setting_id.startswith('view.') and kodi_utils.current_skin() == 'skin.fenmage':
+		from modules.fenmage_views import changed
+		changed(setting_id)
 
 def get_setting(setting_id, fallback=''):
 	return kodi_utils.get_property(setting_id) or settings_cache.get(setting_id) or fallback
@@ -208,6 +211,8 @@ def default_setting_values(setting_id):
 	return next((i for i in d_settings if i['setting_id'] == setting_id), None)
 
 def default_settings():
+	from modules.fenmage_views import LIST
+	fenmage = kodi_utils.current_skin() == 'skin.fenmage'
 	return [
 #===============================================================================#
 #====================================GENERAL====================================#
@@ -285,13 +290,13 @@ def default_settings():
 {'setting_id': 'meta_filter', 'setting_type': 'boolean', 'setting_default': 'false'},
 {'setting_id': 'use_viewtypes', 'setting_type': 'boolean', 'setting_default': 'true'},
 {'setting_id': 'manual_viewtypes', 'setting_type': 'boolean', 'setting_default': 'false'},
-{'setting_id': 'view.main', 'setting_type': 'string', 'setting_default': '55'},
-{'setting_id': 'view.movies', 'setting_type': 'string', 'setting_default': '500'},
-{'setting_id': 'view.tvshows', 'setting_type': 'string', 'setting_default': '500'},
-{'setting_id': 'view.seasons', 'setting_type': 'string', 'setting_default': '55'},
-{'setting_id': 'view.episodes', 'setting_type': 'string', 'setting_default': '55'},
-{'setting_id': 'view.episodes_single', 'setting_type': 'string', 'setting_default': '55'},
-{'setting_id': 'view.premium', 'setting_type': 'string', 'setting_default': '55'},
+{'setting_id': 'view.main', 'setting_type': 'string', 'setting_default': LIST if fenmage else '55'},
+{'setting_id': 'view.movies', 'setting_type': 'string', 'setting_default': LIST if fenmage else '500'},
+{'setting_id': 'view.tvshows', 'setting_type': 'string', 'setting_default': LIST if fenmage else '500'},
+{'setting_id': 'view.seasons', 'setting_type': 'string', 'setting_default': LIST if fenmage else '55'},
+{'setting_id': 'view.episodes', 'setting_type': 'string', 'setting_default': LIST if fenmage else '55'},
+{'setting_id': 'view.episodes_single', 'setting_type': 'string', 'setting_default': LIST if fenmage else '55'},
+{'setting_id': 'view.premium', 'setting_type': 'string', 'setting_default': LIST if fenmage else '55'},
 #==================== Contents Sort Order For Watched Progress
 {'setting_id': 'sort.progress', 'setting_type': 'action', 'setting_default': '0', 'settings_options': {'0': 'Title', '1': 'Recently Watched'}},
 {'setting_id': 'sort.watched', 'setting_type': 'action', 'setting_default': '0', 'settings_options': {'0': 'Title', '1': 'Recently Watched'}},

@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window id="1125">
+	<defaultcontrol>9000</defaultcontrol>
+	<backgroundcolor>background</backgroundcolor>
+	<controls>
+		<include>DefaultBackground</include>
+		<control type="image">
+			<left>50</left>
+			<top>37</top>
+			<width>58</width>
+			<height>58</height>
+			<texture colordiffuse="accent_color">tiles/tv.png</texture>
+		</control>
+		<control type="label">
+			<left>127</left>
+			<top>25</top>
+			<width>395</width>
+			<height>80</height>
+			<label>TV SHOWS</label>
+			<font>font40_title</font>
+			<textcolor>accent_color</textcolor>
+			<aligny>center</aligny>
+		</control>
+		<control type="image">
+			<left>44</left>
+			<top>137</top>
+			<width>474</width>
+			<height>884</height>
+			<texture border="14">tiles/tile.png</texture>
+		</control>
+		<control type="button" id="9000">
+			<left>60</left>
+			<top>152</top>
+			<width>442</width>
+			<height>78</height>
+			<label>Home</label>
+			<font>font32_title</font>
+			<textcolor>white</textcolor>
+			<focusedcolor>white</focusedcolor>
+			<align>left</align>
+			<aligny>center</aligny>
+			<textoffsetx>82</textoffsetx>
+			<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+			<texturenofocus border="14">tiles/feature.png</texturenofocus>
+			<onleft>9000</onleft>
+			<onright>22001</onright>
+			<onup>9009</onup>
+			<ondown>9001</ondown>
+			<onclick>ActivateWindow(home)</onclick>
+			<onback>ActivateWindow(home)</onback>
+		</control>
+		<control type="button" id="9001">
+			<left>60</left>
+			<top>237</top>
+			<width>442</width>
+			<height>78</height>
+			<label>Browse TV Shows</label>
+			<font>font32_title</font>
+			<textcolor>white</textcolor>
+			<focusedcolor>white</focusedcolor>
+			<align>left</align>
+			<aligny>center</aligny>
+			<textoffsetx>23</textoffsetx>
+			<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+			<texturenofocus border="14">tiles/tile.png</texturenofocus>
+			<onleft>9000</onleft>
+			<onright>22001</onright>
+			<onup>9000</onup>
+			<ondown>9002</ondown>
+			<onclick>ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=navigator.main&amp;action=TVShowList,return)</onclick>
+			<onback>ActivateWindow(home)</onback>
+		</control>
+		<control type="button" id="9002">
+			<left>60</left>
+			<top>322</top>
+			<width>442</width>
+			<height>78</height>
+			<label>Trending</label>
+			<font>font13</font>
+			<textcolor>white</textcolor>
+			<focusedcolor>white</focusedcolor>
+			<align>left</align>
+			<aligny>center</aligny>
+			<textoffsetx>23</textoffsetx>
+			<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+			<texturenofocus border="14">tiles/tile.png</texturenofocus>
+			<onleft>9000</onleft>
+			<onright>22001</onright>
+			<onup>9001</onup>
+			<ondown>9003</ondown>
+			<onclick>ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=build_tvshow_list&amp;action=trakt_tv_trending,return)</onclick>
+			<onback>ActivateWindow(home)</onback>
+		</control>
+		<control type="button" id="9003">
+			<left>60</left>
+			<top>407</top>
+			<width>442</width>
+			<height>78</height>
+			<label>Popular</label>
+			<font>font13</font>
+			<textcolor>white</textcolor>
+			<focusedcolor>white</focusedcolor>
+			<align>left</align>
+			<aligny>center</aligny>
+			<textoffsetx>23</textoffsetx>
+			<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+			<texturenofocus border="14">tiles/tile.png</texturenofocus>
+			<onleft>9000</onleft>
+			<onright>22001</onright>
+			<onup>9002</onup>
+			<ondown>9004</ondown>
+			<onclick>ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=build_tvshow_list&amp;action=tmdb_tv_popular,return)</onclick>
+			<onback>ActivateWindow(home)</onback>
+		</control>
+		<control type="button" id="9004">
+			<left>60</left>
+			<top>492</top>
+			<width>442</width>
+			<height>78</height>
+			<label>Next Up</label>
+			<font>font13</font>
+			<textcolor>white</textcolor>
+			<focusedcolor>white</focusedcolor>
+			<align>left</align>
+			<aligny>center</aligny>
+			<textoffsetx>23</textoffsetx>
+			<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+			<texturenofocus border="14">tiles/tile.png</texturenofocus>
+			<onleft>9000</onleft>
+			<onright>22001</onright>
+			<onup>9003</onup>
+			<ondown>9005</ondown>
+			<onclick>ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=build_next_episode,return)</onclick>
+			<onback>ActivateWindow(home)</onback>
+		</control>
+		<control type="button" id="9005">
+			<left>60</left>
+			<top>577</top>
+			<width>442</width>
+			<height>78</height>
+			<label>In Progress</label>
+			<font>font13</font>
+			<textcolor>white</textcolor>
+			<focusedcolor>white</focusedcolor>
+			<align>left</align>
+			<aligny>center</aligny>
+			<textoffsetx>23</textoffsetx>
+			<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+			<texturenofocus border="14">tiles/tile.png</texturenofocus>
+			<onleft>9000</onleft>
+			<onright>22001</onright>
+			<onup>9004</onup>
+			<ondown>9006</ondown>
+			<onclick>ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=build_tvshow_list&amp;action=in_progress_tvshows,return)</onclick>
+			<onback>ActivateWindow(home)</onback>
+		</control>
+		<control type="button" id="9006">
+			<left>60</left>
+			<top>662</top>
+			<width>442</width>
+			<height>78</height>
+			<label>Because You Watched</label>
+			<font>font13</font>
+			<textcolor>white</textcolor>
+			<focusedcolor>white</focusedcolor>
+			<align>left</align>
+			<aligny>center</aligny>
+			<textoffsetx>23</textoffsetx>
+			<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+			<texturenofocus border="14">tiles/tile.png</texturenofocus>
+			<onleft>9000</onleft>
+			<onright>22001</onright>
+			<onup>9005</onup>
+			<ondown>9007</ondown>
+			<onclick>ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=navigator.because_you_watched&amp;menu_type=tvshow,return)</onclick>
+			<onback>ActivateWindow(home)</onback>
+		</control>
+		<control type="button" id="9007">
+			<left>60</left>
+			<top>747</top>
+			<width>442</width>
+			<height>78</height>
+			<label>Genres</label>
+			<font>font13</font>
+			<textcolor>white</textcolor>
+			<focusedcolor>white</focusedcolor>
+			<align>left</align>
+			<aligny>center</aligny>
+			<textoffsetx>23</textoffsetx>
+			<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+			<texturenofocus border="14">tiles/tile.png</texturenofocus>
+			<onleft>9000</onleft>
+			<onright>22001</onright>
+			<onup>9006</onup>
+			<ondown>9008</ondown>
+			<onclick>ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=navigator.genres&amp;menu_type=tvshow,return)</onclick>
+			<onback>ActivateWindow(home)</onback>
+		</control>
+		<control type="button" id="9008">
+			<left>60</left>
+			<top>832</top>
+			<width>442</width>
+			<height>78</height>
+			<label>Search</label>
+			<font>font13</font>
+			<textcolor>white</textcolor>
+			<focusedcolor>white</focusedcolor>
+			<align>left</align>
+			<aligny>center</aligny>
+			<textoffsetx>23</textoffsetx>
+			<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+			<texturenofocus border="14">tiles/tile.png</texturenofocus>
+			<onleft>9000</onleft>
+			<onright>22001</onright>
+			<onup>9007</onup>
+			<ondown>9009</ondown>
+			<onclick>ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=navigator.search,return)</onclick>
+			<onback>ActivateWindow(home)</onback>
+		</control>
+		<control type="button" id="9009">
+			<left>60</left>
+			<top>917</top>
+			<width>442</width>
+			<height>78</height>
+			<label>Widget settings</label>
+			<font>font13</font>
+			<textcolor>white</textcolor>
+			<focusedcolor>white</focusedcolor>
+			<align>left</align>
+			<aligny>center</aligny>
+			<textoffsetx>23</textoffsetx>
+			<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+			<texturenofocus border="14">tiles/tile.png</texturenofocus>
+			<onleft>9000</onleft>
+			<onright>22001</onright>
+			<onup>9008</onup>
+			<ondown>9000</ondown>
+			<onclick>ActivateWindow(skinsettings)</onclick>
+			<onback>ActivateWindow(home)</onback>
+		</control>
+		<control type="image">
+			<left>82</left>
+			<top>170</top>
+			<width>42</width>
+			<height>42</height>
+			<texture colordiffuse="selected">tiles/home.png</texture>
+		</control>
+		<control type="grouplist" id="22001">
+			<left>540</left>
+			<top>30</top>
+			<width>1380</width>
+			<height>1020</height>
+			<include>WidgetGroupListCommon</include>
+			<onleft>9000</onleft>
+			<onback>9000</onback>
+			<onup>9000</onup>
+			<ondown>9000</ondown>
+			<include content="TVShowWidgets" />
+		</control>
+	</controls>
+</window>

@@ -1,18 +1,105 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <includes>
+	<include name="SkeletonSlotActions">
+		<definition>
+			<onclick condition="String.IsEqual(Skin.String(SkeletonSlot$PARAM[id]Icon),movies)">ActivateWindow(1124)</onclick>
+			<onclick condition="String.IsEqual(Skin.String(SkeletonSlot$PARAM[id]Icon),tv)">ActivateWindow(1125)</onclick>
+			<onclick condition="String.IsEqual(Skin.String(SkeletonSlot$PARAM[id]Icon),next)">ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=build_next_episode,return)</onclick>
+			<onclick condition="String.IsEqual(Skin.String(SkeletonSlot$PARAM[id]Icon),random)">RunPlugin(plugin://plugin.video.fenskeleton/?mode=play_random_next_up)</onclick>
+			<onclick condition="String.IsEqual(Skin.String(SkeletonSlot$PARAM[id]Icon),spark)">ActivateWindow(1123)</onclick>
+			<onclick condition="String.IsEqual(Skin.String(SkeletonSlot$PARAM[id]Icon),bookmark)">ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=navigator.my_content,return)</onclick>
+			<onclick condition="String.IsEqual(Skin.String(SkeletonSlot$PARAM[id]Icon),search)">ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=navigator.search,return)</onclick>
+			<onclick condition="String.IsEqual(Skin.String(SkeletonSlot$PARAM[id]Icon),compass)">ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=navigator.discover,return)</onclick>
+			<onclick condition="String.IsEmpty(Skin.String(SkeletonSlot$PARAM[id]Icon))">$PARAM[default_action]</onclick>
+		</definition>
+	</include>
+	<variable name="Slot9701Title">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9701Title))">$INFO[Skin.String(SkeletonSlot9701Title)]</value>
+		<value>Movies</value>
+	</variable>
+	<variable name="Slot9701Icon">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9701Icon))">$INFO[Skin.String(SkeletonSlot9701Icon),tiles/,.png]</value>
+		<value>tiles/movies.png</value>
+	</variable>
+	<variable name="Slot9701Hint">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9701Hint))">$INFO[Skin.String(SkeletonSlot9701Hint)]</value>
+		<value>Movie widgets and discovery</value>
+	</variable>
+	<variable name="Slot9702Title">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9702Title))">$INFO[Skin.String(SkeletonSlot9702Title)]</value>
+		<value>TV Shows</value>
+	</variable>
+	<variable name="Slot9702Icon">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9702Icon))">$INFO[Skin.String(SkeletonSlot9702Icon),tiles/,.png]</value>
+		<value>tiles/tv.png</value>
+	</variable>
+	<variable name="Slot9702Hint">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9702Hint))">$INFO[Skin.String(SkeletonSlot9702Hint)]</value>
+		<value>Series widgets and discovery</value>
+	</variable>
+	<variable name="Slot9703Title">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9703Title))">$INFO[Skin.String(SkeletonSlot9703Title)]</value>
+		<value>Next Up</value>
+	</variable>
+	<variable name="Slot9703Icon">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9703Icon))">$INFO[Skin.String(SkeletonSlot9703Icon),tiles/,.png]</value>
+		<value>tiles/next.png</value>
+	</variable>
+	<variable name="Slot9704Title">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9704Title))">$INFO[Skin.String(SkeletonSlot9704Title)]</value>
+		<value>Random Next Up</value>
+	</variable>
+	<variable name="Slot9704Icon">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9704Icon))">$INFO[Skin.String(SkeletonSlot9704Icon),tiles/,.png]</value>
+		<value>tiles/random.png</value>
+	</variable>
+	<variable name="Slot9705Title">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9705Title))">$INFO[Skin.String(SkeletonSlot9705Title)]</value>
+		<value>Because You Watched</value>
+	</variable>
+	<variable name="Slot9705Icon">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9705Icon))">$INFO[Skin.String(SkeletonSlot9705Icon),tiles/,.png]</value>
+		<value>tiles/spark.png</value>
+	</variable>
+	<variable name="Slot9706Title">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9706Title))">$INFO[Skin.String(SkeletonSlot9706Title)]</value>
+		<value>My Lists</value>
+	</variable>
+	<variable name="Slot9706Icon">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9706Icon))">$INFO[Skin.String(SkeletonSlot9706Icon),tiles/,.png]</value>
+		<value>tiles/bookmark.png</value>
+	</variable>
+	<variable name="Slot9707Title">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9707Title))">$INFO[Skin.String(SkeletonSlot9707Title)]</value>
+		<value>Search</value>
+	</variable>
+	<variable name="Slot9707Icon">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9707Icon))">$INFO[Skin.String(SkeletonSlot9707Icon),tiles/,.png]</value>
+		<value>tiles/search.png</value>
+	</variable>
+	<variable name="Slot9708Title">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9708Title))">$INFO[Skin.String(SkeletonSlot9708Title)]</value>
+		<value>Discover</value>
+	</variable>
+	<variable name="Slot9708Icon">
+		<value condition="!String.IsEmpty(Skin.String(SkeletonSlot9708Icon))">$INFO[Skin.String(SkeletonSlot9708Icon),tiles/,.png]</value>
+		<value>tiles/compass.png</value>
+	</variable>
+
 	<include name="SkeletonTile">
 		<definition>
 			<control type="group">
+				<visible>!String.IsEqual(Skin.String(SkeletonSlot$PARAM[id]Icon),hidden)</visible>
 				<left>$PARAM[x]</left>
 				<top>$PARAM[y]</top>
 				<width>568</width>
-				<height>172</height>
+				<height>154</height>
 				<control type="button" id="$PARAM[id]">
 					<left>0</left>
 					<top>0</top>
 					<width>568</width>
-					<height>172</height>
-					<label>$PARAM[title]</label>
+					<height>154</height>
+					<label>$VAR[Slot$PARAM[id]Title]</label>
 					<font>font36_title</font>
 					<textcolor>white</textcolor>
 					<focusedcolor>white</focusedcolor>
@@ -25,8 +112,8 @@
 					<onright>$PARAM[right]</onright>
 					<onup>$PARAM[up]</onup>
 					<ondown>$PARAM[down]</ondown>
-					<onclick>$PARAM[action]</onclick>
-					<textoffsety>94</textoffsety>
+					<include content="SkeletonSlotActions"><param name="id" value="$PARAM[id]" /><param name="default_action" value="$PARAM[action]" /></include>
+					<textoffsety>83</textoffsety>
 					<onback>9700</onback>
 				</control>
 				<control type="image">
@@ -34,14 +121,14 @@
 					<top>21</top>
 					<width>58</width>
 					<height>58</height>
-					<texture colordiffuse="accent_color">tiles/$PARAM[icon].png</texture>
+					<texture colordiffuse="accent_color">$VAR[Slot$PARAM[id]Icon]</texture>
 				</control>
 			</control>
 		</definition>
 	</include>
 	<include name="SkeletonHome">
 		<control type="group" id="9799">
-			<visible>Skin.HasSetting(SkeletonTiles) + String.IsEmpty(Window(Home).Property(SkeletonClassic))</visible>
+			<visible>Skin.HasSetting(SkeletonTiles)</visible>
 			<defaultcontrol>9700</defaultcontrol>
 			<control type="image">
 				<left>82</left>
@@ -117,119 +204,11 @@
 				<height>112</height>
 				<texture colordiffuse="selected">tiles/tv.png</texture>
 			</control>
-			<include content="SkeletonTile">
-				<param name="id" value="9701" />
-				<param name="x" value="84" />
-				<param name="y" value="394" />
-				<param name="title" value="Movies" />
-				<param name="icon" value="movies" />
-				<param name="action" value="ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=navigator.main&amp;action=MovieList,return)" />
-				<param name="left" value="9703" />
-				<param name="right" value="9702" />
-				<param name="up" value="9700" />
-				<param name="down" value="9704" />
-			</include>
-			<include content="SkeletonTile">
-				<param name="id" value="9702" />
-				<param name="x" value="676" />
-				<param name="y" value="394" />
-				<param name="title" value="TV Shows" />
-				<param name="icon" value="tv" />
-				<param name="action" value="ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=navigator.main&amp;action=TVShowList,return)" />
-				<param name="left" value="9701" />
-				<param name="right" value="9703" />
-				<param name="up" value="9700" />
-				<param name="down" value="9705" />
-			</include>
-			<include content="SkeletonTile">
-				<param name="id" value="9703" />
-				<param name="x" value="1268" />
-				<param name="y" value="394" />
-				<param name="title" value="Next Up" />
-				<param name="icon" value="next" />
-				<param name="action" value="ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=build_next_episode,return)" />
-				<param name="left" value="9702" />
-				<param name="right" value="9701" />
-				<param name="up" value="9700" />
-				<param name="down" value="9706" />
-			</include>
-			<include content="SkeletonTile">
-				<param name="id" value="9704" />
-				<param name="x" value="84" />
-				<param name="y" value="586" />
-				<param name="title" value="Random Next Up" />
-				<param name="icon" value="random" />
-				<param name="action" value="RunPlugin(plugin://plugin.video.fenskeleton/?mode=play_random_next_up)" />
-				<param name="left" value="9706" />
-				<param name="right" value="9705" />
-				<param name="up" value="9701" />
-				<param name="down" value="9707" />
-			</include>
-			<include content="SkeletonTile">
-				<param name="id" value="9705" />
-				<param name="x" value="676" />
-				<param name="y" value="586" />
-				<param name="title" value="Because You Watched" />
-				<param name="icon" value="spark" />
-				<param name="action" value="ActivateWindow(1123)" />
-				<param name="left" value="9704" />
-				<param name="right" value="9706" />
-				<param name="up" value="9702" />
-				<param name="down" value="9708" />
-			</include>
-			<include content="SkeletonTile">
-				<param name="id" value="9706" />
-				<param name="x" value="1268" />
-				<param name="y" value="586" />
-				<param name="title" value="My Lists" />
-				<param name="icon" value="bookmark" />
-				<param name="action" value="ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=navigator.my_content,return)" />
-				<param name="left" value="9705" />
-				<param name="right" value="9704" />
-				<param name="up" value="9703" />
-				<param name="down" value="9709" />
-			</include>
-			<include content="SkeletonTile">
-				<param name="id" value="9707" />
-				<param name="x" value="84" />
-				<param name="y" value="778" />
-				<param name="title" value="Search" />
-				<param name="icon" value="search" />
-				<param name="action" value="ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=navigator.search,return)" />
-				<param name="left" value="9709" />
-				<param name="right" value="9708" />
-				<param name="up" value="9704" />
-				<param name="down" value="9710" />
-			</include>
-			<include content="SkeletonTile">
-				<param name="id" value="9708" />
-				<param name="x" value="676" />
-				<param name="y" value="778" />
-				<param name="title" value="Discover" />
-				<param name="icon" value="compass" />
-				<param name="action" value="ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=navigator.discover,return)" />
-				<param name="left" value="9707" />
-				<param name="right" value="9709" />
-				<param name="up" value="9705" />
-				<param name="down" value="9710" />
-			</include>
-			<include content="SkeletonTile">
-				<param name="id" value="9709" />
-				<param name="x" value="1268" />
-				<param name="y" value="778" />
-				<param name="title" value="Settings" />
-				<param name="icon" value="settings" />
-				<param name="action" value="ActivateWindow(settings)" />
-				<param name="left" value="9708" />
-				<param name="right" value="9707" />
-				<param name="up" value="9706" />
-				<param name="down" value="9711" />
-			</include>
 			<control type="button" id="9710">
 				<left>84</left>
-				<top>976</top>
+				<top>980</top>
 				<width>376</width>
-				<height>64</height>
+				<height>66</height>
 				<label>Menus &amp; widgets</label>
 				<font>font27</font>
 				<textcolor>white</textcolor>
@@ -240,18 +219,17 @@
 				<texturefocus border="14">tiles/tile-focus.png</texturefocus>
 				<texturenofocus border="14">tiles/tile.png</texturenofocus>
 				<onleft>9711</onleft>
-				<onright>9711</onright>
-				<onup>9707</onup>
+				<onright>9709</onright>
+				<onup>9706</onup>
 				<ondown>9700</ondown>
-				<onclick>SetProperty(SkeletonClassic,true,home)</onclick>
-				<onclick>SetFocus(9000)</onclick>
+				<onclick>ActivateWindow(1126)</onclick>
 				<onback>9700</onback>
 			</control>
 			<control type="button" id="9711">
 				<left>1624</left>
-				<top>976</top>
+				<top>980</top>
 				<width>212</width>
-				<height>64</height>
+				<height>66</height>
 				<label>Power</label>
 				<font>font27</font>
 				<textcolor>white</textcolor>
@@ -261,12 +239,184 @@
 				<textoffsetx>30</textoffsetx>
 				<texturefocus border="14">tiles/tile-focus.png</texturefocus>
 				<texturenofocus border="14">tiles/tile.png</texturenofocus>
-				<onleft>9710</onleft>
+				<onleft>9709</onleft>
 				<onright>9710</onright>
-				<onup>9709</onup>
+				<onup>9708</onup>
 				<ondown>9700</ondown>
 				<onclick>ActivateWindow(shutdownmenu)</onclick>
 				<onback>9700</onback>
+			</control>
+			<control type="group">
+				<visible>!String.IsEqual(Skin.String(SkeletonSlot9701Icon),hidden)</visible>
+				<control type="button" id="9701">
+					<left>84</left>
+					<top>390</top>
+					<width>864</width>
+					<height>208</height>
+					<label>$VAR[Slot9701Title]</label>
+					<font>font40_title</font>
+					<textcolor>white</textcolor>
+					<focusedcolor>white</focusedcolor>
+					<align>left</align>
+					<aligny>top</aligny>
+					<textoffsetx>32</textoffsetx>
+					<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+					<texturenofocus border="14">tiles/tile.png</texturenofocus>
+					<onleft>9702</onleft>
+					<onright>9702</onright>
+					<onup>9700</onup>
+					<ondown>9703</ondown>
+					<include content="SkeletonSlotActions"><param name="id" value="9701" /><param name="default_action" value="ActivateWindow(1124)" /></include>
+					<textoffsety>81</textoffsety>
+					<onback>9700</onback>
+				</control>
+				<control type="image">
+					<left>114</left>
+					<top>410</top>
+					<width>58</width>
+					<height>58</height>
+					<texture colordiffuse="accent_color">$VAR[Slot9701Icon]</texture>
+				</control>
+				<control type="label">
+					<left>116</left>
+					<top>530</top>
+					<width>780</width>
+					<height>52</height>
+					<label>$VAR[Slot9701Hint]</label>
+					<font>font27</font>
+					<textcolor>unfocused_text</textcolor>
+					<aligny>center</aligny>
+				</control>
+			</control>
+			<control type="group">
+				<visible>!String.IsEqual(Skin.String(SkeletonSlot9702Icon),hidden)</visible>
+				<control type="button" id="9702">
+					<left>972</left>
+					<top>390</top>
+					<width>864</width>
+					<height>208</height>
+					<label>$VAR[Slot9702Title]</label>
+					<font>font40_title</font>
+					<textcolor>white</textcolor>
+					<focusedcolor>white</focusedcolor>
+					<align>left</align>
+					<aligny>top</aligny>
+					<textoffsetx>32</textoffsetx>
+					<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+					<texturenofocus border="14">tiles/tile.png</texturenofocus>
+					<onleft>9701</onleft>
+					<onright>9701</onright>
+					<onup>9700</onup>
+					<ondown>9705</ondown>
+					<include content="SkeletonSlotActions"><param name="id" value="9702" /><param name="default_action" value="ActivateWindow(1125)" /></include>
+					<textoffsety>81</textoffsety>
+					<onback>9700</onback>
+				</control>
+				<control type="image">
+					<left>1002</left>
+					<top>410</top>
+					<width>58</width>
+					<height>58</height>
+					<texture colordiffuse="accent_color">$VAR[Slot9702Icon]</texture>
+				</control>
+				<control type="label">
+					<left>1004</left>
+					<top>530</top>
+					<width>780</width>
+					<height>52</height>
+					<label>$VAR[Slot9702Hint]</label>
+					<font>font27</font>
+					<textcolor>unfocused_text</textcolor>
+					<aligny>center</aligny>
+				</control>
+			</control>
+			<include content="SkeletonTile">
+				<param name="id" value="9703" />
+				<param name="x" value="84" />
+				<param name="y" value="618" />
+				<param name="action" value="ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=build_next_episode,return)" />
+				<param name="left" value="9705" />
+				<param name="right" value="9704" />
+				<param name="up" value="9701" />
+				<param name="down" value="9706" />
+			</include>
+			<include content="SkeletonTile">
+				<param name="id" value="9704" />
+				<param name="x" value="676" />
+				<param name="y" value="618" />
+				<param name="action" value="RunPlugin(plugin://plugin.video.fenskeleton/?mode=play_random_next_up)" />
+				<param name="left" value="9703" />
+				<param name="right" value="9705" />
+				<param name="up" value="9701" />
+				<param name="down" value="9707" />
+			</include>
+			<include content="SkeletonTile">
+				<param name="id" value="9705" />
+				<param name="x" value="1268" />
+				<param name="y" value="618" />
+				<param name="action" value="ActivateWindow(1123)" />
+				<param name="left" value="9704" />
+				<param name="right" value="9703" />
+				<param name="up" value="9702" />
+				<param name="down" value="9708" />
+			</include>
+			<include content="SkeletonTile">
+				<param name="id" value="9706" />
+				<param name="x" value="84" />
+				<param name="y" value="794" />
+				<param name="action" value="ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=navigator.my_content,return)" />
+				<param name="left" value="9708" />
+				<param name="right" value="9707" />
+				<param name="up" value="9703" />
+				<param name="down" value="9710" />
+			</include>
+			<include content="SkeletonTile">
+				<param name="id" value="9707" />
+				<param name="x" value="676" />
+				<param name="y" value="794" />
+				<param name="action" value="ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=navigator.search,return)" />
+				<param name="left" value="9706" />
+				<param name="right" value="9708" />
+				<param name="up" value="9704" />
+				<param name="down" value="9709" />
+			</include>
+			<include content="SkeletonTile">
+				<param name="id" value="9708" />
+				<param name="x" value="1268" />
+				<param name="y" value="794" />
+				<param name="action" value="ActivateWindow(Videos,plugin://plugin.video.fenskeleton/?mode=navigator.discover,return)" />
+				<param name="left" value="9707" />
+				<param name="right" value="9706" />
+				<param name="up" value="9705" />
+				<param name="down" value="9711" />
+			</include>
+			<control type="button" id="9709">
+				<left>785</left>
+				<top>980</top>
+				<width>350</width>
+				<height>66</height>
+				<label>Settings</label>
+				<font>font27</font>
+				<textcolor>white</textcolor>
+				<focusedcolor>white</focusedcolor>
+				<align>left</align>
+				<aligny>center</aligny>
+				<textoffsetx>84</textoffsetx>
+				<texturefocus border="14">tiles/tile-focus.png</texturefocus>
+				<texturenofocus border="14">tiles/tile.png</texturenofocus>
+				<onleft>9710</onleft>
+				<onright>9711</onright>
+				<onup>9707</onup>
+				<ondown>9700</ondown>
+				<onclick>ActivateWindow(settings)</onclick>
+				<onback>9700</onback>
+			</control>
+			<control type="image">
+				<left>807</left>
+				<top>993</top>
+				<width>40</width>
+				<height>40</height>
+				<texture colordiffuse="accent_color">tiles/settings.png</texture>
 			</control>
 		</control>
 	</include>
